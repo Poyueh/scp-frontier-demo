@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "game_version": "0.0.11",
-  "revision": 240,
-  "updated": "2026-10-31",
-  "content_sha256": "025588aa89cfa6e5889c94d071f3b6d3f844f683119675123e5d794e30fce89a",
+  "game_version": "0.0.12",
+  "revision": 241,
+  "updated": "2026-11-01",
+  "content_sha256": "b477a353295f34c6b73bbe280800ca44dc559c0ff0acd5fd8c1d917032cd21f6",
   "files": {
-    "index.html": "1ac46052ba0e09301806833765ac9ead1269a4ab520b42cbd8e488ef4a391a5e",
+    "index.html": "feaa4d24cfbc55be4a3c8c2d755cb9bba727f99148f0d78786d9db484bc44754",
     "reader.js": "6cc33a6ae719d50267acced5b925c88847b45550adfa92b61b9200a10fec7a4d",
     "style.css": "db898ef6d830f3adb0dd712ae7f57c6148a9ed2d2a5a002dd0a0b26ad89d30ef"
   }

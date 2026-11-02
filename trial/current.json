@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "0.0.11",
+  "version": "0.0.12",
   "baseline_tag": "v0.0.85",
   "baseline_repository": "Poyueh/cyber-kingdom-demo",
   "baseline_files": {
@@ -86,11 +86,11 @@
       "payload_sha256": "ebd49813ff723efd83651bd08ce44e96536a492af79e494c8e03a64f3748406a"
     },
     "README.txt": {
-      "size": 1631,
-      "sha256": "d5a7a67afdb0fa653d3378729da3e29e4ce5c38d80f94e0bccbc093d2c5a6534",
+      "size": 1760,
+      "sha256": "0818abc6f84ae82f1372b0251e183e68b0c0f87a2d5052519cc95d0402da2366",
       "mode": "file",
       "payload": "payload/README.txt",
-      "payload_sha256": "d5a7a67afdb0fa653d3378729da3e29e4ce5c38d80f94e0bccbc093d2c5a6534"
+      "payload_sha256": "0818abc6f84ae82f1372b0251e183e68b0c0f87a2d5052519cc95d0402da2366"
     },
     "credits.html": {
       "size": 2486,
@@ -122,37 +122,37 @@
       "payload_sha256": "120e10c1f9922f569cf5904b93ec217ff9341b867a1118c41240266dffa8e6f5"
     },
     "guide.html": {
-      "size": 44150,
-      "sha256": "2bb0d5d8c0f7a30f473d64ffb8294d4bca91251e8552b034c499f057ccdefdb4",
+      "size": 40460,
+      "sha256": "729a19e33088c327802f403b0a871002028386eefe47ec3adde5a39a951d75bb",
       "mode": "file",
       "payload": "payload/guide.html",
-      "payload_sha256": "2bb0d5d8c0f7a30f473d64ffb8294d4bca91251e8552b034c499f057ccdefdb4"
+      "payload_sha256": "729a19e33088c327802f403b0a871002028386eefe47ec3adde5a39a951d75bb"
     },
-    "index-v0.0.11.pck": {
-      "size": 83578532,
-      "sha256": "d36511246d403757374921cdd5d2a2ca999acefa5fc843a2393215e0e7c921ea",
+    "index-v0.0.12.pck": {
+      "size": 83612408,
+      "sha256": "554be5a38ae3467d2488d7ef46b6b016d7e4c825fe126fffe92f9a1b9e5b002e",
       "mode": "delta",
       "source": "index.pck",
       "payloads": [
         {
-          "path": "payload/index-v0.0.11.pck.delta.json.part000",
-          "sha256": "1ec9e99f99f7b236b0a3d63994e39bc4e98ecb9c97f7b01bc1363f777f2b93be"
+          "path": "payload/index-v0.0.12.pck.delta.json.part000",
+          "sha256": "1133359b2cd8ea5601f9cc1ba4856178954ddc5bae9aafac8d2abfac2b4935e5"
         },
         {
-          "path": "payload/index-v0.0.11.pck.delta.json.part001",
-          "sha256": "e40173f3844c74c0575aea757d126d9647f981049f39716c9b4b88d094a118ce"
+          "path": "payload/index-v0.0.12.pck.delta.json.part001",
+          "sha256": "d30a67b9448d6af149fa3ba69552ec3ae150e38b7c7f0cdf10cbcbd7c25a0b3b"
         },
         {
-          "path": "payload/index-v0.0.11.pck.delta.json.part002",
-          "sha256": "c029ac6c89d5a88a3bbbb82e640ae4f953662b2f1d023fc5d5bdd3a683c7d984"
+          "path": "payload/index-v0.0.12.pck.delta.json.part002",
+          "sha256": "11fe1846b276a525ba115b941278d2d4de988b2ca7c31a159fc9cf4214767327"
         },
         {
-          "path": "payload/index-v0.0.11.pck.delta.json.part003",
-          "sha256": "de1b9bd51fb6a4d924cee8fb7a45c786e4654a95fe97ec3d0208b208e347146d"
+          "path": "payload/index-v0.0.12.pck.delta.json.part003",
+          "sha256": "bd1d42ac9248cc46a27b669c7c27f5460de79e5468bac8e0d885668b232202dd"
         },
         {
-          "path": "payload/index-v0.0.11.pck.delta.json.part004",
-          "sha256": "770077105d4edfd4063fa20aeb4649881a70e53ce785e982f4fa8d8b5377d8c0"
+          "path": "payload/index-v0.0.12.pck.delta.json.part004",
+          "sha256": "6b96e613380685ec9aacd2a9b0bb172f67ba655f873abe3d725875f7e04ef73e"
         }
       ]
     },
@@ -175,10 +175,10 @@
     },
     "index.html": {
       "size": 7757,
-      "sha256": "d8b09aaaf275dde5cc54bb1c22bc8e2aa23e7ecf7acfed8e2afaaa2b88c56f7a",
+      "sha256": "15bb1e35d5d40150c7cb1d8f593d2634011ff13640b19d1f74e34a332d290b92",
       "mode": "file",
       "payload": "payload/index.html",
-      "payload_sha256": "d8b09aaaf275dde5cc54bb1c22bc8e2aa23e7ecf7acfed8e2afaaa2b88c56f7a"
+      "payload_sha256": "15bb1e35d5d40150c7cb1d8f593d2634011ff13640b19d1f74e34a332d290b92"
     },
     "index.icon.png": {
       "size": 5616,
@@ -234,18 +234,18 @@
       "payload_sha256": "aecb68975af10e993670b8793ec615643db0d8c100594f5077cc4054455a9952"
     },
     "spec/index.html": {
-      "size": 38512,
-      "sha256": "1ac46052ba0e09301806833765ac9ead1269a4ab520b42cbd8e488ef4a391a5e",
+      "size": 25226,
+      "sha256": "feaa4d24cfbc55be4a3c8c2d755cb9bba727f99148f0d78786d9db484bc44754",
       "mode": "file",
       "payload": "payload/spec-index.html",
-      "payload_sha256": "1ac46052ba0e09301806833765ac9ead1269a4ab520b42cbd8e488ef4a391a5e"
+      "payload_sha256": "feaa4d24cfbc55be4a3c8c2d755cb9bba727f99148f0d78786d9db484bc44754"
     },
     "spec/manifest.json": {
       "size": 453,
-      "sha256": "21159711bc7770872ec4be4a1a530d084cecc414eb4edecfa8c046d4b31094e5",
+      "sha256": "b05c8eb52cda9d04e8b737c3757089bf1f723b1de94e8f5e67e9fdf5c0fe8903",
       "mode": "file",
       "payload": "payload/spec-manifest.json",
-      "payload_sha256": "21159711bc7770872ec4be4a1a530d084cecc414eb4edecfa8c046d4b31094e5"
+      "payload_sha256": "b05c8eb52cda9d04e8b737c3757089bf1f723b1de94e8f5e67e9fdf5c0fe8903"
     },
     "spec/reader.js": {
       "size": 2706,
@@ -275,6 +275,5 @@
     "size": 93308072,
     "sha256": "bf8dfb8cfef06bd9e12ff97b119c871b678f13245c21c8bd19d5eb4e442b550e"
   },
-  "source_commit": "02f6bd3af15a3b4199637a16f0d2c31dce2bc173",
-  "export_archive_sha256": "882711a0e19e432416d99586bc36efc3c72c968eded4027e9b27f091d054de49"
+  "export_archive_sha256": "862a810e9984367209d48ace4126b8ff59c1bf81b7de68f16173d0c53404799d"
 }
