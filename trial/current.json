@@ -1,279 +1,214 @@
 {
   "format": 1,
-  "version": "0.0.12",
-  "baseline_tag": "v0.0.85",
-  "baseline_repository": "Poyueh/cyber-kingdom-demo",
+  "version": "0.0.14",
+  "baseline_repository": "Poyueh/scp-frontier-demo",
+  "baseline_tag": "v0.0.14",
+  "baseline_archive": {
+    "name": "SCP-Frontier-Web-0.0.14.zip",
+    "size": 88971714,
+    "sha256": "d51dbddadd9ea3e8ef874fa92f70fa2bdd0cfb0458cdfae679f742cef62c0777"
+  },
+  "export_archive_sha256": "d51dbddadd9ea3e8ef874fa92f70fa2bdd0cfb0458cdfae679f742cef62c0777",
   "baseline_files": {
+    "CC-BY-SA-3.0.txt": "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f",
+    "DEJAVU-LICENSE.txt": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
     "FONT-LICENSE.txt": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-    "README.txt": "8dc472cef657ad769b6b422869a83b6f4b4474557ac1f9d0516b05374b1a9d6d",
-    "frame-pacing.js": "6cca948c379080fc1a56d5644904629c2ec606e2e06f8662ad7aff93ec3f2e1e",
+    "FONT-LICENSES.txt": "c562cfc32839659e744154c5432d38af232dc5f79e2d639aa6df8b172fae17c0",
+    "GODOT-NOTICES.txt": "3ffe1d3b19a3e2bcdeb9e0607046170d610c0016403534a3eeb720166b2d690c",
+    "LICENSE.txt": "c358936fe7116c8acd933217c4cf8e6a5305ba3a033961def13f32fd2bdab399",
+    "README.txt": "f20e3b1f433066601b1ec39db4fe878de472d3660ce15d0473457e73cbcd75b2",
+    "credits.html": "28a28ddfde434b709cab38ff1c3b6ec00647545fa1e7bf34027b680526ec94cf",
+    "frame-pacing.js": "4e97ca8b7351c5c0b1576e49590eed3d5c94056ec26eeeb3995b79aa2d9b8ef0",
     "fullscreen.js": "d09585acd74c5a0d598dcf9773d701185fad7e84b9d372ca581db07ad87ade32",
     "guide-reader.css": "ef1b454dda28e6ddc8752566f1db78b5f305859365dad63f8c427d0f886d0056",
-    "guide-reader.js": "8d621053cf1659a1fa51252bb12733962fccadcf26d83de24953b8ed9c1699be",
-    "guide.html": "005ccfb77e82cf68fef2eb44da9f1e18b5b47130a1a09763e842acfbecefa63a",
-    "index.apple-touch-icon.png": "e897c283312c594efcc72737fd3652971a914651b0c1980b61998155d1e16afb",
+    "guide-reader.js": "120e10c1f9922f569cf5904b93ec217ff9341b867a1118c41240266dffa8e6f5",
+    "guide.html": "323c562eb5bbcab00286163b11b23b77fc2b0d28b793862708b6335ba132ba6c",
+    "index-v0.0.14.pck": "cbde2797fe5ea828a3bfed1c99fa27342dd06aeca95bcd528838932b0ce52b8a",
+    "index.apple-touch-icon.png": "8b27baa71165048c2755ac552c56747af770c0c404a33c2de5894a3ee8c99818",
     "index.audio.position.worklet.js": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8",
     "index.audio.worklet.js": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3",
-    "index.html": "f954b3a3be3e3fe21704bf68ed1f20505d15309ccba4d60e755e65018836001c",
-    "index.icon.png": "156c0c98a2f251765922f2835f8c386239914f05f7e57b25f49c77727c292618",
+    "index.html": "c8b7c4e8aa3ffa4955a329e988e954e54f34f75e0d235cf44c160e29d51354a0",
+    "index.icon.png": "de594d7f200721789d3d43c5bbeb633fbd8ca8cb11bc0bab69b88e361582470e",
     "index.js": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba",
-    "index.pck": "3e25e40fe819d7d6fdd307b6dda79e23bfcfe0cc8c58cf71dcf37192668a88e3",
-    "index.png": "73267fe9e3f9c45de24cc1085dbf9854285c87995234f9119e4f065d25de7f74",
+    "index.png": "1d6f02efc53ad765123b93c78956d21e1a875d48cc4f1608c2ef4967a06242b8",
     "index.wasm": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0",
-    "loading-illustration.css": "bd69db7db2cfef080ed27e5653e963b0ae7e92e17f21029d6bf23dda735cf5ee",
+    "loading-illustration.css": "2640082ea303c7cc6923136e73a52d7211ba85aaa14ffb9af1071dff082c1d62",
     "orientation.css": "804cf01b26b54d07555998aaa401973ab487718c09a82e6f88bcea13af5e0baa",
     "orientation.js": "fd72fabc4cca096d00b1e5125442c7fc34621ec3f49da3de9369ce83642e9523",
     "phone-display.js": "d7a4c88afedaa4d3f04138309a91ad2ddae059c11a99a1db10316667c174460f",
-    "social/forest-companion-v59.png": "5f346e975fc33385c8c527d8df9cdc130dbf402f05c914c72bfb331f50e0a615",
-    "spec/assets/26559190e8-attendant-work.webp": "26559190e8feb73f2a2c74a1325120c459b1adb7ed7e4bd72aa7381286f2f3ea",
-    "spec/assets/30d8c59ac7-dragon-counterattack.webp": "30d8c59ac76bdd08d82ac67e3fd46b4b4afa487053fcb44425982a54f1ab537a",
-    "spec/assets/628eb68e7c-mysterious-menu.png": "628eb68e7c4cb68d7d7efff875a1132bb7ba984bfec4538aa73de3a454493410",
-    "spec/assets/6fb0311681-planet-levels.webp": "6fb03116815310292109c85fe5dcaf38e3e229cfe46fbbe1a9c47688716dd2cd",
-    "spec/assets/9dbca9b182-cinematic-dragon.png": "9dbca9b182ae166f1270165e9850c67bf410bf60d67e9174fa7698a4cc8bd23d",
-    "spec/assets/ade86e08e4-early-exploration.webp": "ade86e08e490493610fa615f0614f43d0128585f6c086cd85b2b72b371df64a4",
-    "spec/assets/b05e076d18-gait.webp": "b05e076d182978912191fd920e97c92f0ef10ccaa777cb97be57df1b5a88b20a",
-    "spec/assets/b85bb967aa-motorcycle-expedition.png": "b85bb967aa1f3a58d954a33fc35eb6b5688759cf453e625706b843d6b754f6a9",
-    "spec/assets/d4f1036c94-settlement-inhabitants.webp": "d4f1036c945064f097e18c5d8f8db4f10f846a5aeed4520260ab3223cb6c2aca",
-    "spec/assets/d5df6b3c90-devourers.webp": "d5df6b3c90806ec5425ef10dd966b76a28e5fbcca5d4c21b5565f793bd6ef4cf",
-    "spec/assets/d84847ebc0-combo.webp": "d84847ebc04f51b58f067ebf04213dbfc6fb22da2d66c3e2f02bbccd573e65b1",
-    "spec/assets/da0b1cfc0a-star-chart.webp": "da0b1cfc0ae6d0ca0b6cc3f056f5b01d3c0a08ce773694ae8b2bd1bed05002e6",
-    "spec/index.html": "6287e879f1fb478a87f0aa8c8d05739dad752f070786f9dd08c0ff1cfa3284c3",
-    "spec/manifest.json": "518a443750de29861a6797f54c100ae192689b89be68f0cba3ede9409f397118",
+    "social/scp-frontier-brand.png": "aecb68975af10e993670b8793ec615643db0d8c100594f5077cc4054455a9952",
+    "spec/index.html": "62ccf949c1fd7aa889271d8a86c9fb4ec688aa07cef1ce8903d7b8c2885bf8cf",
+    "spec/manifest.json": "a084f0bf522be7c2576eaf4b3011a73795b64388d7e53c716da33219f9e619b4",
     "spec/reader.js": "6cc33a6ae719d50267acced5b925c88847b45550adfa92b61b9200a10fec7a4d",
-    "spec/style.css": "4ab246c449276ab11259ef4615bc86f4a3f136408fd74579ca5ce73e9f690172",
+    "spec/style.css": "db898ef6d830f3adb0dd712ae7f57c6148a9ed2d2a5a002dd0a0b26ad89d30ef",
     "touch-guard.css": "4521dadc9ae7fa48b7220e1062a7c546a3736ee92b58f9b7a54e8426f6d308d8",
     "touch-guard.js": "dc541ee252d0382ede2dff3d2ae1c5da503bf9ce80c428689052fd8a9f92979e"
   },
   "files": {
     "CC-BY-SA-3.0.txt": {
+      "mode": "keep",
       "size": 22240,
-      "sha256": "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f",
-      "mode": "file",
-      "payload": "payload/CC-BY-SA-3.0.txt",
-      "payload_sha256": "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f"
+      "sha256": "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f"
     },
     "DEJAVU-LICENSE.txt": {
+      "mode": "keep",
       "size": 3859,
-      "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
-      "mode": "file",
-      "payload": "payload/DEJAVU-LICENSE.txt",
-      "payload_sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9"
+      "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9"
     },
     "FONT-LICENSE.txt": {
+      "mode": "keep",
       "size": 4301,
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "mode": "keep"
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
     },
     "FONT-LICENSES.txt": {
+      "mode": "keep",
       "size": 12537,
-      "sha256": "c562cfc32839659e744154c5432d38af232dc5f79e2d639aa6df8b172fae17c0",
-      "mode": "file",
-      "payload": "payload/FONT-LICENSES.txt",
-      "payload_sha256": "c562cfc32839659e744154c5432d38af232dc5f79e2d639aa6df8b172fae17c0"
+      "sha256": "c562cfc32839659e744154c5432d38af232dc5f79e2d639aa6df8b172fae17c0"
     },
     "GODOT-NOTICES.txt": {
+      "mode": "keep",
       "size": 98267,
-      "sha256": "3ffe1d3b19a3e2bcdeb9e0607046170d610c0016403534a3eeb720166b2d690c",
-      "mode": "file",
-      "payload": "payload/GODOT-NOTICES.txt",
-      "payload_sha256": "3ffe1d3b19a3e2bcdeb9e0607046170d610c0016403534a3eeb720166b2d690c"
+      "sha256": "3ffe1d3b19a3e2bcdeb9e0607046170d610c0016403534a3eeb720166b2d690c"
     },
     "LICENSE.txt": {
-      "size": 2011,
-      "sha256": "ebd49813ff723efd83651bd08ce44e96536a492af79e494c8e03a64f3748406a",
-      "mode": "file",
-      "payload": "payload/LICENSE.txt",
-      "payload_sha256": "ebd49813ff723efd83651bd08ce44e96536a492af79e494c8e03a64f3748406a"
+      "mode": "keep",
+      "size": 2274,
+      "sha256": "c358936fe7116c8acd933217c4cf8e6a5305ba3a033961def13f32fd2bdab399"
     },
     "README.txt": {
-      "size": 1760,
-      "sha256": "0818abc6f84ae82f1372b0251e183e68b0c0f87a2d5052519cc95d0402da2366",
-      "mode": "file",
-      "payload": "payload/README.txt",
-      "payload_sha256": "0818abc6f84ae82f1372b0251e183e68b0c0f87a2d5052519cc95d0402da2366"
+      "mode": "keep",
+      "size": 2024,
+      "sha256": "f20e3b1f433066601b1ec39db4fe878de472d3660ce15d0473457e73cbcd75b2"
     },
     "credits.html": {
-      "size": 2486,
-      "sha256": "4d2792b235869bf7bb8867d7d8e501166f78c8c4c9a5909ac3f08d2e04e16964",
-      "mode": "file",
-      "payload": "payload/credits.html",
-      "payload_sha256": "4d2792b235869bf7bb8867d7d8e501166f78c8c4c9a5909ac3f08d2e04e16964"
+      "mode": "keep",
+      "size": 2754,
+      "sha256": "28a28ddfde434b709cab38ff1c3b6ec00647545fa1e7bf34027b680526ec94cf"
     },
     "frame-pacing.js": {
-      "size": 848,
-      "sha256": "6cca948c379080fc1a56d5644904629c2ec606e2e06f8662ad7aff93ec3f2e1e",
-      "mode": "keep"
+      "mode": "keep",
+      "size": 1790,
+      "sha256": "4e97ca8b7351c5c0b1576e49590eed3d5c94056ec26eeeb3995b79aa2d9b8ef0"
     },
     "fullscreen.js": {
+      "mode": "keep",
       "size": 1000,
-      "sha256": "d09585acd74c5a0d598dcf9773d701185fad7e84b9d372ca581db07ad87ade32",
-      "mode": "keep"
+      "sha256": "d09585acd74c5a0d598dcf9773d701185fad7e84b9d372ca581db07ad87ade32"
     },
     "guide-reader.css": {
+      "mode": "keep",
       "size": 1750,
-      "sha256": "ef1b454dda28e6ddc8752566f1db78b5f305859365dad63f8c427d0f886d0056",
-      "mode": "keep"
+      "sha256": "ef1b454dda28e6ddc8752566f1db78b5f305859365dad63f8c427d0f886d0056"
     },
     "guide-reader.js": {
+      "mode": "keep",
       "size": 2968,
-      "sha256": "120e10c1f9922f569cf5904b93ec217ff9341b867a1118c41240266dffa8e6f5",
-      "mode": "file",
-      "payload": "payload/guide-reader.js",
-      "payload_sha256": "120e10c1f9922f569cf5904b93ec217ff9341b867a1118c41240266dffa8e6f5"
+      "sha256": "120e10c1f9922f569cf5904b93ec217ff9341b867a1118c41240266dffa8e6f5"
     },
     "guide.html": {
-      "size": 40460,
-      "sha256": "729a19e33088c327802f403b0a871002028386eefe47ec3adde5a39a951d75bb",
-      "mode": "file",
-      "payload": "payload/guide.html",
-      "payload_sha256": "729a19e33088c327802f403b0a871002028386eefe47ec3adde5a39a951d75bb"
+      "mode": "keep",
+      "size": 53445,
+      "sha256": "323c562eb5bbcab00286163b11b23b77fc2b0d28b793862708b6335ba132ba6c"
     },
-    "index-v0.0.12.pck": {
-      "size": 83612408,
-      "sha256": "554be5a38ae3467d2488d7ef46b6b016d7e4c825fe126fffe92f9a1b9e5b002e",
-      "mode": "delta",
-      "source": "index.pck",
-      "payloads": [
-        {
-          "path": "payload/index-v0.0.12.pck.delta.json.part000",
-          "sha256": "1133359b2cd8ea5601f9cc1ba4856178954ddc5bae9aafac8d2abfac2b4935e5"
-        },
-        {
-          "path": "payload/index-v0.0.12.pck.delta.json.part001",
-          "sha256": "d30a67b9448d6af149fa3ba69552ec3ae150e38b7c7f0cdf10cbcbd7c25a0b3b"
-        },
-        {
-          "path": "payload/index-v0.0.12.pck.delta.json.part002",
-          "sha256": "11fe1846b276a525ba115b941278d2d4de988b2ca7c31a159fc9cf4214767327"
-        },
-        {
-          "path": "payload/index-v0.0.12.pck.delta.json.part003",
-          "sha256": "bd1d42ac9248cc46a27b669c7c27f5460de79e5468bac8e0d885668b232202dd"
-        },
-        {
-          "path": "payload/index-v0.0.12.pck.delta.json.part004",
-          "sha256": "6b96e613380685ec9aacd2a9b0bb172f67ba655f873abe3d725875f7e04ef73e"
-        }
-      ]
+    "index-v0.0.14.pck": {
+      "mode": "keep",
+      "size": 80011776,
+      "sha256": "cbde2797fe5ea828a3bfed1c99fa27342dd06aeca95bcd528838932b0ce52b8a"
     },
     "index.apple-touch-icon.png": {
+      "mode": "keep",
       "size": 8574,
-      "sha256": "8b27baa71165048c2755ac552c56747af770c0c404a33c2de5894a3ee8c99818",
-      "mode": "file",
-      "payload": "payload/index.apple-touch-icon.png",
-      "payload_sha256": "8b27baa71165048c2755ac552c56747af770c0c404a33c2de5894a3ee8c99818"
+      "sha256": "8b27baa71165048c2755ac552c56747af770c0c404a33c2de5894a3ee8c99818"
     },
     "index.audio.position.worklet.js": {
+      "mode": "keep",
       "size": 2973,
-      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8",
-      "mode": "keep"
+      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
     },
     "index.audio.worklet.js": {
+      "mode": "keep",
       "size": 7298,
-      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3",
-      "mode": "keep"
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
     },
     "index.html": {
+      "mode": "keep",
       "size": 7757,
-      "sha256": "15bb1e35d5d40150c7cb1d8f593d2634011ff13640b19d1f74e34a332d290b92",
-      "mode": "file",
-      "payload": "payload/index.html",
-      "payload_sha256": "15bb1e35d5d40150c7cb1d8f593d2634011ff13640b19d1f74e34a332d290b92"
+      "sha256": "c8b7c4e8aa3ffa4955a329e988e954e54f34f75e0d235cf44c160e29d51354a0"
     },
     "index.icon.png": {
+      "mode": "keep",
       "size": 5616,
-      "sha256": "de594d7f200721789d3d43c5bbeb633fbd8ca8cb11bc0bab69b88e361582470e",
-      "mode": "file",
-      "payload": "payload/index.icon.png",
-      "payload_sha256": "de594d7f200721789d3d43c5bbeb633fbd8ca8cb11bc0bab69b88e361582470e"
+      "sha256": "de594d7f200721789d3d43c5bbeb633fbd8ca8cb11bc0bab69b88e361582470e"
     },
     "index.js": {
+      "mode": "keep",
       "size": 279815,
-      "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba",
-      "mode": "keep"
+      "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
     },
     "index.png": {
+      "mode": "keep",
       "size": 24561,
-      "sha256": "1d6f02efc53ad765123b93c78956d21e1a875d48cc4f1608c2ef4967a06242b8",
-      "mode": "file",
-      "payload": "payload/index.png",
-      "payload_sha256": "1d6f02efc53ad765123b93c78956d21e1a875d48cc4f1608c2ef4967a06242b8"
+      "sha256": "1d6f02efc53ad765123b93c78956d21e1a875d48cc4f1608c2ef4967a06242b8"
     },
     "index.wasm": {
+      "mode": "keep",
       "size": 39514754,
-      "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0",
-      "mode": "keep"
+      "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
     },
     "loading-illustration.css": {
+      "mode": "keep",
       "size": 978,
-      "sha256": "2640082ea303c7cc6923136e73a52d7211ba85aaa14ffb9af1071dff082c1d62",
-      "mode": "file",
-      "payload": "payload/loading-illustration.css",
-      "payload_sha256": "2640082ea303c7cc6923136e73a52d7211ba85aaa14ffb9af1071dff082c1d62"
+      "sha256": "2640082ea303c7cc6923136e73a52d7211ba85aaa14ffb9af1071dff082c1d62"
     },
     "orientation.css": {
+      "mode": "keep",
       "size": 2044,
-      "sha256": "804cf01b26b54d07555998aaa401973ab487718c09a82e6f88bcea13af5e0baa",
-      "mode": "keep"
+      "sha256": "804cf01b26b54d07555998aaa401973ab487718c09a82e6f88bcea13af5e0baa"
     },
     "orientation.js": {
+      "mode": "keep",
       "size": 3523,
-      "sha256": "fd72fabc4cca096d00b1e5125442c7fc34621ec3f49da3de9369ce83642e9523",
-      "mode": "keep"
+      "sha256": "fd72fabc4cca096d00b1e5125442c7fc34621ec3f49da3de9369ce83642e9523"
     },
     "phone-display.js": {
+      "mode": "keep",
       "size": 529,
-      "sha256": "d7a4c88afedaa4d3f04138309a91ad2ddae059c11a99a1db10316667c174460f",
-      "mode": "keep"
+      "sha256": "d7a4c88afedaa4d3f04138309a91ad2ddae059c11a99a1db10316667c174460f"
     },
     "social/scp-frontier-brand.png": {
+      "mode": "keep",
       "size": 27799,
-      "sha256": "aecb68975af10e993670b8793ec615643db0d8c100594f5077cc4054455a9952",
-      "mode": "file",
-      "payload": "payload/social-scp-frontier-brand.png",
-      "payload_sha256": "aecb68975af10e993670b8793ec615643db0d8c100594f5077cc4054455a9952"
+      "sha256": "aecb68975af10e993670b8793ec615643db0d8c100594f5077cc4054455a9952"
     },
     "spec/index.html": {
-      "size": 25226,
-      "sha256": "feaa4d24cfbc55be4a3c8c2d755cb9bba727f99148f0d78786d9db484bc44754",
-      "mode": "file",
-      "payload": "payload/spec-index.html",
-      "payload_sha256": "feaa4d24cfbc55be4a3c8c2d755cb9bba727f99148f0d78786d9db484bc44754"
+      "mode": "keep",
+      "size": 40435,
+      "sha256": "62ccf949c1fd7aa889271d8a86c9fb4ec688aa07cef1ce8903d7b8c2885bf8cf"
     },
     "spec/manifest.json": {
+      "mode": "keep",
       "size": 453,
-      "sha256": "b05c8eb52cda9d04e8b737c3757089bf1f723b1de94e8f5e67e9fdf5c0fe8903",
-      "mode": "file",
-      "payload": "payload/spec-manifest.json",
-      "payload_sha256": "b05c8eb52cda9d04e8b737c3757089bf1f723b1de94e8f5e67e9fdf5c0fe8903"
+      "sha256": "a084f0bf522be7c2576eaf4b3011a73795b64388d7e53c716da33219f9e619b4"
     },
     "spec/reader.js": {
+      "mode": "keep",
       "size": 2706,
-      "sha256": "6cc33a6ae719d50267acced5b925c88847b45550adfa92b61b9200a10fec7a4d",
-      "mode": "keep"
+      "sha256": "6cc33a6ae719d50267acced5b925c88847b45550adfa92b61b9200a10fec7a4d"
     },
     "spec/style.css": {
+      "mode": "keep",
       "size": 11078,
-      "sha256": "db898ef6d830f3adb0dd712ae7f57c6148a9ed2d2a5a002dd0a0b26ad89d30ef",
-      "mode": "file",
-      "payload": "payload/spec-style.css",
-      "payload_sha256": "db898ef6d830f3adb0dd712ae7f57c6148a9ed2d2a5a002dd0a0b26ad89d30ef"
+      "sha256": "db898ef6d830f3adb0dd712ae7f57c6148a9ed2d2a5a002dd0a0b26ad89d30ef"
     },
     "touch-guard.css": {
+      "mode": "keep",
       "size": 268,
-      "sha256": "4521dadc9ae7fa48b7220e1062a7c546a3736ee92b58f9b7a54e8426f6d308d8",
-      "mode": "keep"
+      "sha256": "4521dadc9ae7fa48b7220e1062a7c546a3736ee92b58f9b7a54e8426f6d308d8"
     },
     "touch-guard.js": {
+      "mode": "keep",
       "size": 515,
-      "sha256": "dc541ee252d0382ede2dff3d2ae1c5da503bf9ce80c428689052fd8a9f92979e",
-      "mode": "keep"
+      "sha256": "dc541ee252d0382ede2dff3d2ae1c5da503bf9ce80c428689052fd8a9f92979e"
     }
-  },
-  "baseline_archive": {
-    "name": "Cyber-Kingdom-Demo-Web-v0.0.85.zip",
-    "size": 93308072,
-    "sha256": "bf8dfb8cfef06bd9e12ff97b119c871b678f13245c21c8bd19d5eb4e442b550e"
-  },
-  "export_archive_sha256": "862a810e9984367209d48ace4126b8ff59c1bf81b7de68f16173d0c53404799d"
+  }
 }

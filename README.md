@@ -1,10 +1,10 @@
 # SCP Frontier — 失聯的第九哨站
 
-[開始試玩](https://poyueh.github.io/scp-frontier-demo/) · [公開企劃書](https://poyueh.github.io/scp-frontier-demo/spec/) · [操作指南](https://poyueh.github.io/scp-frontier-demo/guide.html) · [v0.0.2 下載與紀錄](https://github.com/Poyueh/scp-frontier-demo/releases/tag/v0.0.2)
+[開始試玩](https://poyueh.github.io/scp-frontier-demo/) · [公開企劃書](https://poyueh.github.io/scp-frontier-demo/spec/) · [操作指南](https://poyueh.github.io/scp-frontier-demo/guide.html) · [v0.0.14 下載與紀錄](https://github.com/Poyueh/scp-frontier-demo/releases/tag/v0.0.14)
 
 你是重建指揮官。白天招募人員、建造與升級防線；夜晚守住前哨，抵禦 SCP 異變體。第九哨站的失聯事件是這場生存防守的開場。
 
-v0.0.12 以「第一夜」作為試玩入口：75 秒白天選擇一處牆或塔，10 補給中花 8 建造、留 2 修復；工程員實際到場施工。夜間依左右預警移動、射擊與補位，105 秒夜間結束且清除威脅後守住第一夜。原兩夜行動、部署選擇與歷史紀錄仍保留；再試另開紀錄，不覆寫原局。公開企劃書及指南同步更新，手機實機效能與畫面手感仍需驗測。
+v0.0.14 的第一關可免費試玩。指揮官戴著磚紅兜帽與象牙色面罩，待機、步行與奔跑使用 168 格像素動畫。新局有 45 秒準備，在 10 份補給中花 8 份建造一處防禦。建成後可回電箱提早入夜。守過 75 秒夜間並清除來敵，就能挑戰破壞者，試著把兩隻都活捉回來。
 
 A／D 或手機水平拖曳移動；J／攻擊鍵射擊；E／情境按鈕互動，手機亦可向下滑動互動；Esc／暫停鍵開啟設定。進度保存在目前瀏覽器和網站；清除網站資料會刪除紀錄。
 
