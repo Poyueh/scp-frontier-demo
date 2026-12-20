@@ -1,33 +1,32 @@
 {
   "format": 1,
-  "version": "0.0.14",
+  "version": "0.0.15",
   "baseline_repository": "Poyueh/scp-frontier-demo",
-  "baseline_tag": "v0.0.14",
+  "baseline_tag": "v0.0.15",
   "baseline_archive": {
-    "name": "SCP-Frontier-Web-0.0.14.zip",
-    "size": 88971714,
-    "sha256": "d51dbddadd9ea3e8ef874fa92f70fa2bdd0cfb0458cdfae679f742cef62c0777"
+    "name": "SCP-Frontier-Web-0.0.15.zip",
+    "size": 44374656,
+    "sha256": "bd286d696d4a4cc6788ab6d32f5309b6a941954c1ea20404d7c781bcdd17ad66"
   },
-  "export_archive_sha256": "d51dbddadd9ea3e8ef874fa92f70fa2bdd0cfb0458cdfae679f742cef62c0777",
+  "export_archive_sha256": "bd286d696d4a4cc6788ab6d32f5309b6a941954c1ea20404d7c781bcdd17ad66",
   "baseline_files": {
     "CC-BY-SA-3.0.txt": "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f",
     "DEJAVU-LICENSE.txt": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
-    "FONT-LICENSE.txt": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-    "FONT-LICENSES.txt": "c562cfc32839659e744154c5432d38af232dc5f79e2d639aa6df8b172fae17c0",
+    "FONT-LICENSES.txt": "514c13518ff2d44517f47c700d7137a8699977f3207be38092a154ebd217f7d4",
     "GODOT-NOTICES.txt": "3ffe1d3b19a3e2bcdeb9e0607046170d610c0016403534a3eeb720166b2d690c",
     "LICENSE.txt": "c358936fe7116c8acd933217c4cf8e6a5305ba3a033961def13f32fd2bdab399",
-    "README.txt": "f20e3b1f433066601b1ec39db4fe878de472d3660ce15d0473457e73cbcd75b2",
-    "credits.html": "28a28ddfde434b709cab38ff1c3b6ec00647545fa1e7bf34027b680526ec94cf",
+    "README.txt": "bdacb201862531ee83231999d8c6db46523a2c85be9071424ddc031d94509b40",
+    "credits.html": "a224f2715a8e53aca26cbd3c9fdf438f1b8d004c682e675ed1354cdbce2b9f8a",
     "frame-pacing.js": "4e97ca8b7351c5c0b1576e49590eed3d5c94056ec26eeeb3995b79aa2d9b8ef0",
     "fullscreen.js": "d09585acd74c5a0d598dcf9773d701185fad7e84b9d372ca581db07ad87ade32",
     "guide-reader.css": "ef1b454dda28e6ddc8752566f1db78b5f305859365dad63f8c427d0f886d0056",
     "guide-reader.js": "120e10c1f9922f569cf5904b93ec217ff9341b867a1118c41240266dffa8e6f5",
-    "guide.html": "323c562eb5bbcab00286163b11b23b77fc2b0d28b793862708b6335ba132ba6c",
-    "index-v0.0.14.pck": "cbde2797fe5ea828a3bfed1c99fa27342dd06aeca95bcd528838932b0ce52b8a",
+    "guide.html": "28a04de75d2230b7b25f6e63de51d10ea6854f789a17bebd80e2d0363b537067",
+    "index-v0.0.15.pck": "f66d164bb0ca41afcffd3d9682e7b45431ac50d82e31ccec855309298a52544e",
     "index.apple-touch-icon.png": "8b27baa71165048c2755ac552c56747af770c0c404a33c2de5894a3ee8c99818",
     "index.audio.position.worklet.js": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8",
     "index.audio.worklet.js": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3",
-    "index.html": "c8b7c4e8aa3ffa4955a329e988e954e54f34f75e0d235cf44c160e29d51354a0",
+    "index.html": "a28a559db5c9311287fabb173b28fa716d805f2fccda6401ad111f0726bc791e",
     "index.icon.png": "de594d7f200721789d3d43c5bbeb633fbd8ca8cb11bc0bab69b88e361582470e",
     "index.js": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba",
     "index.png": "1d6f02efc53ad765123b93c78956d21e1a875d48cc4f1608c2ef4967a06242b8",
@@ -37,8 +36,8 @@
     "orientation.js": "fd72fabc4cca096d00b1e5125442c7fc34621ec3f49da3de9369ce83642e9523",
     "phone-display.js": "d7a4c88afedaa4d3f04138309a91ad2ddae059c11a99a1db10316667c174460f",
     "social/scp-frontier-brand.png": "aecb68975af10e993670b8793ec615643db0d8c100594f5077cc4054455a9952",
-    "spec/index.html": "62ccf949c1fd7aa889271d8a86c9fb4ec688aa07cef1ce8903d7b8c2885bf8cf",
-    "spec/manifest.json": "a084f0bf522be7c2576eaf4b3011a73795b64388d7e53c716da33219f9e619b4",
+    "spec/index.html": "af660e912b28a3c9b8a0c0b9c94749b423bcdfd4d8c5b55730dd39dbb0b73980",
+    "spec/manifest.json": "04317b461547a9fac93decb27b83a0610bea0b9d3b33a4876f265b2829be6d75",
     "spec/reader.js": "6cc33a6ae719d50267acced5b925c88847b45550adfa92b61b9200a10fec7a4d",
     "spec/style.css": "db898ef6d830f3adb0dd712ae7f57c6148a9ed2d2a5a002dd0a0b26ad89d30ef",
     "touch-guard.css": "4521dadc9ae7fa48b7220e1062a7c546a3736ee92b58f9b7a54e8426f6d308d8",
@@ -55,15 +54,10 @@
       "size": 3859,
       "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9"
     },
-    "FONT-LICENSE.txt": {
-      "mode": "keep",
-      "size": 4301,
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
-    },
     "FONT-LICENSES.txt": {
       "mode": "keep",
-      "size": 12537,
-      "sha256": "c562cfc32839659e744154c5432d38af232dc5f79e2d639aa6df8b172fae17c0"
+      "size": 12507,
+      "sha256": "514c13518ff2d44517f47c700d7137a8699977f3207be38092a154ebd217f7d4"
     },
     "GODOT-NOTICES.txt": {
       "mode": "keep",
@@ -77,13 +71,13 @@
     },
     "README.txt": {
       "mode": "keep",
-      "size": 2024,
-      "sha256": "f20e3b1f433066601b1ec39db4fe878de472d3660ce15d0473457e73cbcd75b2"
+      "size": 306,
+      "sha256": "bdacb201862531ee83231999d8c6db46523a2c85be9071424ddc031d94509b40"
     },
     "credits.html": {
       "mode": "keep",
-      "size": 2754,
-      "sha256": "28a28ddfde434b709cab38ff1c3b6ec00647545fa1e7bf34027b680526ec94cf"
+      "size": 2776,
+      "sha256": "a224f2715a8e53aca26cbd3c9fdf438f1b8d004c682e675ed1354cdbce2b9f8a"
     },
     "frame-pacing.js": {
       "mode": "keep",
@@ -107,13 +101,13 @@
     },
     "guide.html": {
       "mode": "keep",
-      "size": 53445,
-      "sha256": "323c562eb5bbcab00286163b11b23b77fc2b0d28b793862708b6335ba132ba6c"
+      "size": 8326,
+      "sha256": "28a04de75d2230b7b25f6e63de51d10ea6854f789a17bebd80e2d0363b537067"
     },
-    "index-v0.0.14.pck": {
+    "index-v0.0.15.pck": {
       "mode": "keep",
-      "size": 80011776,
-      "sha256": "cbde2797fe5ea828a3bfed1c99fa27342dd06aeca95bcd528838932b0ce52b8a"
+      "size": 34208944,
+      "sha256": "f66d164bb0ca41afcffd3d9682e7b45431ac50d82e31ccec855309298a52544e"
     },
     "index.apple-touch-icon.png": {
       "mode": "keep",
@@ -132,8 +126,8 @@
     },
     "index.html": {
       "mode": "keep",
-      "size": 7757,
-      "sha256": "c8b7c4e8aa3ffa4955a329e988e954e54f34f75e0d235cf44c160e29d51354a0"
+      "size": 7605,
+      "sha256": "a28a559db5c9311287fabb173b28fa716d805f2fccda6401ad111f0726bc791e"
     },
     "index.icon.png": {
       "mode": "keep",
@@ -182,13 +176,13 @@
     },
     "spec/index.html": {
       "mode": "keep",
-      "size": 40435,
-      "sha256": "62ccf949c1fd7aa889271d8a86c9fb4ec688aa07cef1ce8903d7b8c2885bf8cf"
+      "size": 48284,
+      "sha256": "af660e912b28a3c9b8a0c0b9c94749b423bcdfd4d8c5b55730dd39dbb0b73980"
     },
     "spec/manifest.json": {
       "mode": "keep",
       "size": 453,
-      "sha256": "a084f0bf522be7c2576eaf4b3011a73795b64388d7e53c716da33219f9e619b4"
+      "sha256": "04317b461547a9fac93decb27b83a0610bea0b9d3b33a4876f265b2829be6d75"
     },
     "spec/reader.js": {
       "mode": "keep",

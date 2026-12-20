@@ -1,27 +1,29 @@
-# SCP Frontier — 失聯的第九哨站
+# SCP Frontier ｜ 第九水閘
 
-[開始試玩](https://poyueh.github.io/scp-frontier-demo/) · [公開企劃書](https://poyueh.github.io/scp-frontier-demo/spec/) · [操作指南](https://poyueh.github.io/scp-frontier-demo/guide.html) · [v0.0.14 下載與紀錄](https://github.com/Poyueh/scp-frontier-demo/releases/tag/v0.0.14)
+[手機與電腦試玩](https://poyueh.github.io/scp-frontier-demo/?v=0.0.15) · [三語操作指南](https://poyueh.github.io/scp-frontier-demo/guide.html?v=0.0.15) · [遊戲規格](https://poyueh.github.io/scp-frontier-demo/spec/?v=0.0.15) · [v0.0.15 下載](https://github.com/Poyueh/scp-frontier-demo/releases/tag/v0.0.15)
 
-你是重建指揮官。白天招募人員、建造與升級防線；夜晚守住前哨，抵禦 SCP 異變體。第九哨站的失聯事件是這場生存防守的開場。
+兩岸都有人呼救，失蹤名單上卻只有一名工程員。從積水裡找線索，救回工程員，讓借聲者追你進閘。收容成功後，你能操控牠的聲音。
 
-v0.0.14 的第一關可免費試玩。指揮官戴著磚紅兜帽與象牙色面罩，待機、步行與奔跑使用 168 格像素動畫。新局有 45 秒準備，在 10 份補給中花 8 份建造一處防禦。建成後可回電箱提早入夜。守過 75 秒夜間並清除來敵，就能挑戰破壞者，試著把兩隻都活捉回來。
+橫放手機，選「指揮行動」和一件設備，點「出發」。點右下角「接通電源」，在橋面拖曳移動，拉遠衝刺，放手停止。靠近工地、人物和據點，點下方按鈕操作。
 
-A／D 或手機水平拖曳移動；J／攻擊鍵射擊；E／情境按鈕互動，手機亦可向下滑動互動；Esc／暫停鍵開啟設定。進度保存在目前瀏覽器和網站；清除網站資料會刪除紀錄。
+點右上角「借聲者」派工。西岸可啟泵發電，東岸可叫船補料。夜裡拖曳橋圖上的聲源，放開後點「誘敵」，讓同岸的怪物回頭追聲。這三種用途共用三次機會。守住兩翼後，再試著用有限的資源截停末班車。
 
-[舊版 v0.0.4 存檔入口](https://poyueh.github.io/scp-frontier-demo/legacy/v0.0.4/) 僅供選擇回到先前的試玩版。新版使用獨立存檔目錄，不覆寫舊版資料；未承諾跨版本自動遷移或已驗證舊存檔在所有瀏覽器均可讀取。
+「水閘演練」是救人和活捉的短局。鍵盤玩家可用 A、D 或方向鍵移動，空白鍵互動，J 使用誘餌、閃光或脈衝，E 部署路障或調動警衛，Q 操控借聲者，Esc 暫停或關閉選單。
+
+**進度只保留在當局。** 夜防與截車失敗可從該段重試。回標題或重新整理會重開。此版本不會載入第九哨站的存檔。[第九哨站 v0.0.14](https://github.com/Poyueh/scp-frontier-demo/releases/tag/v0.0.14) 仍可下載。[舊版 v0.0.4 入口](https://poyueh.github.io/scp-frontier-demo/legacy/v0.0.4/) 仍保留。
 
 ## 來源與授權
 
-SCP Frontier © 2026 Poyueh。本次公開的 SCP 衍生遊戲依 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) 分享，包括成品中的自有編譯遊戲程式、原創像素表現、合成音效與指南；Godot 及字型保留各自授權。詳見 [LICENSE.txt](LICENSE.txt) 及成品隨附完整聲明。本庫的最小部署工具亦依 CC BY-SA 3.0 分享。
+SCP Frontier © 2026 Poyueh。本次公開的 SCP 衍生遊戲依 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) 分享，包括成品中的自有編譯遊戲程式、原創像素表現、合成音效與指南，Godot 及字型保留各自授權。詳見 [LICENSE.txt](LICENSE.txt) 及成品隨附完整聲明。本庫的最小部署工具亦依 CC BY-SA 3.0 分享。
 
-本作改編自 [SCP-280，Dr Gears，SCP Wiki](https://scp-wiki.wikidot.com/scp-280) 及 SCP Wiki 作者群的基金會概念，採 CC BY-SA 3.0；沒有使用條目照片或基金會標誌。定向光、暗室和外側控制柱為遊戲化場景，未模擬原文全部能力。本作為非官方作品。
+本系列的既有章節改編自 [SCP-280，Dr Gears，SCP Wiki](https://scp-wiki.wikidot.com/scp-280) 及 SCP Wiki 作者群的基金會概念，採 CC BY-SA 3.0，沒有使用條目照片或基金會標誌。定向光、暗室和外側控制柱為遊戲化場景，未模擬原文全部能力。本作為非官方作品。
 
 ## 版本成品
 
-Release 提供完整 Web ZIP 與 SHA-256 校驗碼。解壓後需透過網站或本機 HTTP 服務開啟；不能直接雙擊遊戲 HTML。此倉庫維護公開成品、玩家文件與部署設定，開發來源維持於獨立私有倉庫。
+Release 提供完整 Web ZIP 與 SHA-256 校驗碼。解壓後需透過網站或本機 HTTP 服務開啟，不能直接雙擊遊戲 HTML。此倉庫維護公開成品、玩家文件與部署設定，開發來源維持於獨立私有倉庫。
 
 ## 驗測版部署
 
-`trial/current.json` 固定公開成品及基底 Release 的 SHA-256 與大小。部署只重建已測試的完整匯出成品；任何基底、片段或最終檔案不符即停止，不使用降級或寬鬆備援。歷史 Release ZIP 與授權聲明保留；線上試玩更新不代表同時新增可下載 Release ZIP。
+`trial/current.json` 固定公開成品及基底 Release 的 SHA-256 與大小。部署只重建已測試的完整匯出成品，任何基底、片段或最終檔案不符即停止，不使用降級或寬鬆備援。歷史 Release ZIP 與授權聲明保留，線上試玩更新不代表同時新增可下載 Release ZIP。
 
-部署沿用既有唯讀 contents 與 Pages 發佈權限。公開 `/spec/` 為隨版本產生並檢查同步的遊戲企劃書；不發布私有原始碼、開發歷史或內部驗測文件。
+部署沿用既有唯讀 contents 與 Pages 發佈權限。公開 `/spec/` 為隨版本產生並檢查同步的遊戲企劃書，不發布私有原始碼、開發歷史或內部驗測文件。
