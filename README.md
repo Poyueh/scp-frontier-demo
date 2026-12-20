@@ -1,10 +1,12 @@
 # SCP Frontier ｜ 第九水閘
 
-[手機與電腦試玩](https://poyueh.github.io/scp-frontier-demo/?v=0.0.15) · [三語操作指南](https://poyueh.github.io/scp-frontier-demo/guide.html?v=0.0.15) · [遊戲規格](https://poyueh.github.io/scp-frontier-demo/spec/?v=0.0.15) · [v0.0.15 下載](https://github.com/Poyueh/scp-frontier-demo/releases/tag/v0.0.15)
+[手機與電腦試玩](https://poyueh.github.io/scp-frontier-demo/?v=0.0.16) · [三語操作指南](https://poyueh.github.io/scp-frontier-demo/guide.html?v=0.0.16) · [遊戲規格](https://poyueh.github.io/scp-frontier-demo/spec/?v=0.0.16) · [v0.0.16 下載](https://github.com/Poyueh/scp-frontier-demo/releases/tag/v0.0.16)
 
 兩岸都有人呼救，失蹤名單上卻只有一名工程員。從積水裡找線索，救回工程員，讓借聲者追你進閘。收容成功後，你能操控牠的聲音。
 
-橫放手機，選「指揮行動」和一件設備，點「出發」。點右下角「接通電源」，在橋面拖曳移動，拉遠衝刺，放手停止。靠近工地、人物和據點，點下方按鈕操作。
+橫放手機，選「指揮行動」和一件設備，點「出發」。水閘已通電。短拖慢走，拉遠衝刺，放手停下。借聲者會撲向衝刺的腳步。留意牠撲向哪裡，能讓牠撞開補給箱。
+
+靠近工程員，他會跟著你走。送回水閘，他會幫你關閘。帶到他那側的外站，他會免費架塔。若他落隊，就回到他身邊。沿途能直接收復據點和取得物資。想自己建塔或設路障，先停在空工地。
 
 點右上角「借聲者」派工。西岸可啟泵發電，東岸可叫船補料。夜裡拖曳橋圖上的聲源，放開後點「誘敵」，讓同岸的怪物回頭追聲。這三種用途共用三次機會。守住兩翼後，再試著用有限的資源截停末班車。
 
