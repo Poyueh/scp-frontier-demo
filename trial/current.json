@@ -203,6 +203,112 @@
       "mode": "keep",
       "size": 515,
       "sha256": "dc541ee252d0382ede2dff3d2ae1c5da503bf9ce80c428689052fd8a9f92979e"
+    },
+    "harbor-guide.html": {
+      "mode": "file",
+      "sha256": "815c23a267c37e7b882178deb5ed0eabe32d0480266f6dcd7d9a1808af6a2ffe",
+      "size": 2911,
+      "payloads": [
+        {
+          "path": "payload/harbor-815c23a267c37e7b882178de.bin",
+          "sha256": "815c23a267c37e7b882178deb5ed0eabe32d0480266f6dcd7d9a1808af6a2ffe"
+        }
+      ]
+    },
+    "harbor.apple-touch-icon.png": {
+      "mode": "file",
+      "sha256": "01d4f63e525941e06ce74f5187dad030d20a8d52a07ce365ae4e94af97a3b1f5",
+      "size": 11944,
+      "payloads": [
+        {
+          "path": "payload/harbor-01d4f63e525941e06ce74f51.bin",
+          "sha256": "01d4f63e525941e06ce74f5187dad030d20a8d52a07ce365ae4e94af97a3b1f5"
+        }
+      ]
+    },
+    "harbor.audio.position.worklet.js": {
+      "mode": "keep",
+      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8",
+      "size": 2973,
+      "source": "index.audio.position.worklet.js"
+    },
+    "harbor.audio.worklet.js": {
+      "mode": "keep",
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3",
+      "size": 7298,
+      "source": "index.audio.worklet.js"
+    },
+    "harbor.html": {
+      "mode": "file",
+      "sha256": "2b06e24b9c88884531c3eb352530e73326dd403310ce9a6ab516fa5bc55a00a6",
+      "size": 7248,
+      "payloads": [
+        {
+          "path": "payload/harbor-2b06e24b9c88884531c3eb35.bin",
+          "sha256": "2b06e24b9c88884531c3eb352530e73326dd403310ce9a6ab516fa5bc55a00a6"
+        }
+      ]
+    },
+    "harbor.icon.png": {
+      "mode": "file",
+      "sha256": "ad3c35ad0facf487c618204bd98db543034fc95224eadc7f08c7a9ff38d5b3b5",
+      "size": 5700,
+      "payloads": [
+        {
+          "path": "payload/harbor-ad3c35ad0facf487c618204b.bin",
+          "sha256": "ad3c35ad0facf487c618204bd98db543034fc95224eadc7f08c7a9ff38d5b3b5"
+        }
+      ]
+    },
+    "harbor.js": {
+      "mode": "keep",
+      "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba",
+      "size": 279815,
+      "source": "index.js"
+    },
+    "harbor.pck": {
+      "mode": "file",
+      "sha256": "ceaacd0029ed196281204bd32fd4941c15709d9c89f2d23f742dfd0af310a158",
+      "size": 19946720,
+      "payloads": [
+        {
+          "path": "payload/harbor-123da4155d60a338e083481c.bin",
+          "sha256": "123da4155d60a338e083481c5083cbe7c2f2df987adefb0d757f2920d5838743"
+        },
+        {
+          "path": "payload/harbor-e87b2aef6bd05175dea0de4c.bin",
+          "sha256": "e87b2aef6bd05175dea0de4c27ec57e0cd1908b5c378dff441171b5767000215"
+        },
+        {
+          "path": "payload/harbor-d88cb09119a9f2a5b87905e2.bin",
+          "sha256": "d88cb09119a9f2a5b87905e2bce2e60479fc1626c349d4f967e9cb0f522c8e9d"
+        },
+        {
+          "path": "payload/harbor-0fa0f0bb0d2f90aa959c3244.bin",
+          "sha256": "0fa0f0bb0d2f90aa959c32443313a7573b279df4ab47a650da07d9372dbbcb69"
+        },
+        {
+          "path": "payload/harbor-82fe8411f70a47cf51089097.bin",
+          "sha256": "82fe8411f70a47cf51089097f3b918b3f9ef682f4f5ec3710f2c2ffa049db552"
+        }
+      ]
+    },
+    "harbor.png": {
+      "mode": "file",
+      "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e",
+      "size": 21443,
+      "payloads": [
+        {
+          "path": "payload/harbor-3cb4495c0b98dfbe4b663cbf.bin",
+          "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e"
+        }
+      ]
+    },
+    "harbor.wasm": {
+      "mode": "keep",
+      "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0",
+      "size": 39514754,
+      "source": "index.wasm"
     }
   }
 }

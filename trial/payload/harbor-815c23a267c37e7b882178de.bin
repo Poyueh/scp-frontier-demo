@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071922">
+<title>第九水閘｜自由經營試玩手冊</title>
+<style>
+body{margin:0;background:#06151c;color:#ecede6;font:17px/1.78 system-ui,sans-serif}
+main{max-width:35em;padding:5vh 6vw;margin:auto}header,footer{padding:1.4em 0;border-block:1px solid #315862}
+h1{font-size:clamp(33px,7vw,52px);letter-spacing:.13em;margin:.05em 0}h2{color:#ffc37d;font-size:1.23em;margin:1.6em 0 .1em}
+p{margin:.5em 0 1.2em}a,small{color:#90efda}small{letter-spacing:.12em}
+.play{background:#8de6d3;color:#051b23;padding:.55em 1.35em;font-weight:700;display:inline-block;text-decoration:none}
+footer{font-size:14px;color:#adc0c5;margin-top:2.2em}
+</style></head>
+<body><main>
+<header><small>SCP FRONTIER　/　自由經營試玩</small><h1>第九水閘</h1>
+<p>你有四份工料、一班工人和一座守著東岸的塔。第一筆投資要花在哪裡？撐過兩夜後，可以帶著原有建設和人手繼續守。</p>
+<a class="play" href="harbor.html">開始試玩　→</a></header>
+<h2>用一隻手指指揮</h2>
+<p>手機請橫放。橫拖河岸移動，拉遠衝刺。點「排工／建造」安排施工，也可以從按鈕直接拖到工地。再點排隊中的工單可以撤回。工人領料後就會自行完工。</p>
+<p>右上角點 ×1 可切換三倍速，走動時會回到原速。排工與選擇聲源時時間暫停。失守可以退回當天清晨。重新整理網頁會重新開局。</p>
+<h2>離開水閘時，工人和警衛會繼續工作</h2>
+<p>兩岸的木料要先找到，工人才會去搬。修好西橋可以接應木工，帶他回營會多一班人。他帶來的滑輪能掛在西堤攔敵，或掛在東閘每天收一料。你也能在夜裡親守東岸，最後連續七秒留到天亮可撈兩料，與滑輪收益擇高計算。</p>
+<h2>每天只有一次借聲機會</h2>
+<p>借聲者已收容。把聲音投到西岸，引開一隻尚未越線的堤蟹，或在西橋修好後模仿集合哨，讓木工自己回營。警衛會自動迎擊，指揮官每夜可用一次近身防護脈衝。</p>
+<footer>© 2026 Poyueh · <a href="https://github.com/Poyueh/scp-frontier-demo">SCP Frontier</a>。本版改編第一關的晝夜、救援、建造與防守。世界觀源自 <a href="https://scp-wiki.wikidot.com/">SCP Wiki 及其作者</a>，為非官方衍生作品。肩章改編自 far2、Aelanna 及 SCP Wiki 團隊的<a href="https://scp-wiki.wikidot.com/art:foundation-icons">基金會標誌</a>。遊戲與手冊依 <a href="CC-BY-SA-3.0.txt">CC BY-SA 3.0</a> 分享，獨立授權元件除外。<br>
+<a href="LICENSE.txt">授權說明</a>　<a href="credits.html">製作與出處</a>　<a href="GODOT-NOTICES.txt">Godot</a>　<a href="FONT-LICENSES.txt">字型</a></footer>
+</main></body></html>
