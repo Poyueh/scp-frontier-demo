@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071922">
+<title>第九水閘｜築潮試玩手冊</title>
+<style>
+body{margin:0;background:#06151c;color:#ecede6;font:17px/1.78 system-ui,sans-serif}
+main{max-width:35em;padding:5vh 6vw;margin:auto}header,footer{padding:1.4em 0;border-block:1px solid #315862}
+h1{font-size:clamp(33px,7vw,52px);letter-spacing:.13em;margin:.05em 0}h2{color:#ffc37d;font-size:1.23em;margin:1.6em 0 .1em}
+p{margin:.5em 0 1.2em}a,small{color:#90efda}small{letter-spacing:.12em}
+.play{background:#8de6d3;color:#051b23;padding:.55em 1.35em;font-weight:700;display:inline-block;text-decoration:none}
+footer{font-size:14px;color:#adc0c5;margin-top:2.2em}
+</style></head>
+<body><main>
+<header><small>SCP FRONTIER　/　築潮試玩</small><h1>第九水閘</h1>
+<p>收容築潮群，讓堤蟹替聚落開水路。居民會自行領料、搭建、撈木，沿著經常走的路鋪起棧板、在棚邊住下。守過兩夜可繼續經營。</p>
+<a class="play" href="estuary.html">開始試玩　→</a></header>
+<h2>橫放手機，沿岸選一塊地</h2>
+<p>左右拖動走路，拉遠衝刺。把下方的建築拖到河岸，或先點建築，再沿河試位置。靠近螢幕邊緣可看更遠。鬆手後預覽，確認才用料。點蓋好的建築可搬遷、拆除或調整分工。</p>
+<h2>讓築潮群跟上你的腳步</h2>
+<p>白天從水閘向右走，靠近金色堤蟹，繼續走到足跡連成一線。點「收容築潮群」，在河岸上左右選址，上下試水向，確認後才消耗借聲者今天的一聲。也可先收容，之後免費安置第一次。</p>
+<p>活堤使用東 340 以外、距離落點 205 步內的作業棚。附近沒有合適的棚，確認時會用一料加蓋。居民抵達照料六秒後生效，照料期間該班不撈木也不守哨。點「築潮群」可暫停或復工，改道要再花一聲。拆遷護堤棚也要重新選址。</p>
+<h2>引水，把浮屋接回來</h2>
+<p>水路接通後，船工每趟十二秒，先往西灘再往東岸接人。船能越過斷橋，工人拓建西灘仍需修橋。停航、搭船去探索時，救援進度保留。靠近堤邊搭船，往船廠深處修復浮吊。船工可以接人，也可改派吊運，每九秒從非優先棚運至多兩料回閘，救完會自行改跑吊運。想把建設推到遠方，點一座作業棚，選「優先派人」，浮吊會把貨改送該棚。若其餘棚缺貨，還能從閘庫調撥超過兩捆的存料。</p>
+<h2>退水，親自重畫防線</h2>
+<p>在活堤旁走入舊街，左右拖動選擇出水口。舊機房另有物資。東側前兩隻堤蟹出發時若有人護堤，牠們會沿地下水道繞過外側貨棚，從你選的出口上岸。越過的哨也攔不到牠們，把出口放在想保護的棚與防哨之間。每次出發各自檢查護堤狀態。</p><p>舊街最右側的機房有一副舊網。走到出水口左方設籠，每晚能活捉一隻分流的堤蟹，護堤棚可取回牠背上的一料。籠可移位。沒有設籠就離開，會拆網回收兩料，這局無法再設籠。</p>
+<p>兩處探訪都在同一關。出門時聚落照常運轉，天黑前自動返岸。水路換向，已救居民、船廠修復與舊街勘查記錄保留，只有當前水路的能力生效。</p>
+<h2>讓他們自己把家蓋起來</h2>
+<p>作業棚一料。居民就地撈木、就近取料。外灘出材快，送回閘邊要走更久。靠太近的棚會共用漂木。按「聚落」能看每個人在忙什麼。右上角可加速。選址與查看聚落時時間暫停。</p>
+<p>兩側各有一名受困居民。指揮官步行前往西灘與仿哨召回都得先修橋，救援艇則可直接越過斷橋。靠近接應後，帶回作業棚或水閘就會自動上工。岸邊還有棄置的物資可找。</p>
+<h2>把貨守住</h2>
+<p>警衛在閘口各守一側。哨柵一料，夜班工人會暫停生產，一人可攔兩隻。哨外的棚料可能被搶。共鳴塔兩料，同岸共用每夜一次自動引敵。指揮官每夜能用一次近身脈衝。</p>
+<p>借聲者已收容，每天一聲。拖到岸上可以引走一隻尚未越線的敵人，或仿哨召回居民。失守可回到當天清晨。這版進度只留在目前分頁，重新整理會從頭開始。</p>
+<footer>© 2026 Poyueh · <a href="https://github.com/Poyueh/scp-frontier-demo">SCP Frontier</a>。本版改編第一關的晝夜、救援、建造與防守，新增本作原創異常「築潮群」與河灣水路。世界觀源自 <a href="https://scp-wiki.wikidot.com/">SCP Wiki 及其作者</a>，為非官方衍生作品。肩章改編自 far2、Aelanna 及 SCP Wiki 團隊的<a href="https://scp-wiki.wikidot.com/art:foundation-icons">基金會標誌</a>。遊戲與手冊依 <a href="CC-BY-SA-3.0.txt">CC BY-SA 3.0</a> 分享，獨立授權元件除外。<br>
+<a href="LICENSE.txt">授權說明</a>　<a href="credits.html">製作與出處</a>　<a href="GODOT-NOTICES.txt">Godot</a>　<a href="FONT-LICENSES.txt">字型</a></footer>
+</main></body></html>

@@ -415,6 +415,112 @@
       "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0",
       "size": 39514754,
       "source": "index.wasm"
+    },
+    "estuary-guide.html": {
+      "mode": "file",
+      "sha256": "da3edd578f8a2191a1379f251c1331cc138cbe13e7096e9d7d96843091641d27",
+      "size": 5171,
+      "payloads": [
+        {
+          "path": "payload/estuary-da3edd578f8a2191a1379f25.bin",
+          "sha256": "da3edd578f8a2191a1379f251c1331cc138cbe13e7096e9d7d96843091641d27"
+        }
+      ]
+    },
+    "estuary.apple-touch-icon.png": {
+      "mode": "file",
+      "sha256": "01d4f63e525941e06ce74f5187dad030d20a8d52a07ce365ae4e94af97a3b1f5",
+      "size": 11944,
+      "payloads": [
+        {
+          "path": "payload/estuary-01d4f63e525941e06ce74f51.bin",
+          "sha256": "01d4f63e525941e06ce74f5187dad030d20a8d52a07ce365ae4e94af97a3b1f5"
+        }
+      ]
+    },
+    "estuary.audio.position.worklet.js": {
+      "mode": "keep",
+      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8",
+      "size": 2973,
+      "source": "index.audio.position.worklet.js"
+    },
+    "estuary.audio.worklet.js": {
+      "mode": "keep",
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3",
+      "size": 7298,
+      "source": "index.audio.worklet.js"
+    },
+    "estuary.html": {
+      "mode": "file",
+      "sha256": "0d19542b27b78ffa0aacee94b44769afbcb9ea580ce610440ba8a54367669594",
+      "size": 7229,
+      "payloads": [
+        {
+          "path": "payload/estuary-0d19542b27b78ffa0aacee94.bin",
+          "sha256": "0d19542b27b78ffa0aacee94b44769afbcb9ea580ce610440ba8a54367669594"
+        }
+      ]
+    },
+    "estuary.icon.png": {
+      "mode": "file",
+      "sha256": "ad3c35ad0facf487c618204bd98db543034fc95224eadc7f08c7a9ff38d5b3b5",
+      "size": 5700,
+      "payloads": [
+        {
+          "path": "payload/estuary-ad3c35ad0facf487c618204b.bin",
+          "sha256": "ad3c35ad0facf487c618204bd98db543034fc95224eadc7f08c7a9ff38d5b3b5"
+        }
+      ]
+    },
+    "estuary.js": {
+      "mode": "keep",
+      "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba",
+      "size": 279815,
+      "source": "index.js"
+    },
+    "estuary.pck": {
+      "mode": "file",
+      "sha256": "c4d04cee844c912aa25fd645f30bb65b3d7940ed3deaf9a5debc33710d905b5e",
+      "size": 20037096,
+      "payloads": [
+        {
+          "path": "payload/estuary-db8ecb53a98f605c90ce24fc.bin",
+          "sha256": "db8ecb53a98f605c90ce24fc7b5824a4613c08d0be4693af28f8e3ee7d45c80c"
+        },
+        {
+          "path": "payload/estuary-e87b2aef6bd05175dea0de4c.bin",
+          "sha256": "e87b2aef6bd05175dea0de4c27ec57e0cd1908b5c378dff441171b5767000215"
+        },
+        {
+          "path": "payload/estuary-d88cb09119a9f2a5b87905e2.bin",
+          "sha256": "d88cb09119a9f2a5b87905e2bce2e60479fc1626c349d4f967e9cb0f522c8e9d"
+        },
+        {
+          "path": "payload/estuary-0fa0f0bb0d2f90aa959c3244.bin",
+          "sha256": "0fa0f0bb0d2f90aa959c32443313a7573b279df4ab47a650da07d9372dbbcb69"
+        },
+        {
+          "path": "payload/estuary-7f0dd3ea5df9260d75550843.bin",
+          "sha256": "7f0dd3ea5df9260d75550843387b881285d85839aad3ddb729d0b6bfef155347"
+        }
+      ]
+    },
+    "estuary.png": {
+      "mode": "file",
+      "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e",
+      "size": 21443,
+      "payloads": [
+        {
+          "path": "payload/estuary-3cb4495c0b98dfbe4b663cbf.bin",
+          "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e"
+        }
+      ]
+    },
+    "estuary.wasm": {
+      "mode": "keep",
+      "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0",
+      "size": 39514754,
+      "source": "index.wasm"
     }
   }
 }
