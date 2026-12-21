@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071922">
+<title>第九水閘｜河岸聚落試玩手冊</title>
+<style>
+body{margin:0;background:#06151c;color:#ecede6;font:17px/1.78 system-ui,sans-serif}
+main{max-width:35em;padding:5vh 6vw;margin:auto}header,footer{padding:1.4em 0;border-block:1px solid #315862}
+h1{font-size:clamp(33px,7vw,52px);letter-spacing:.13em;margin:.05em 0}h2{color:#ffc37d;font-size:1.23em;margin:1.6em 0 .1em}
+p{margin:.5em 0 1.2em}a,small{color:#90efda}small{letter-spacing:.12em}
+.play{background:#8de6d3;color:#051b23;padding:.55em 1.35em;font-weight:700;display:inline-block;text-decoration:none}
+footer{font-size:14px;color:#adc0c5;margin-top:2.2em}
+</style></head>
+<body><main>
+<header><small>SCP FRONTIER　/　河岸聚落試玩</small><h1>第九水閘</h1>
+<p>指揮官負責選址。居民會自行領料、搭建、撈木，沿著經常走的路鋪起棧板、在棚邊住下。守過兩夜可繼續經營。</p>
+<a class="play" href="settlement.html">開始試玩　→</a></header>
+<h2>橫放手機，沿岸選一塊地</h2>
+<p>左右拖動走路，拉遠衝刺。把下方的建築拖到河岸，或先點建築，再沿河試位置。靠近螢幕邊緣可看更遠。鬆手後預覽，確認才用料。點蓋好的建築可搬遷、拆除或調整分工。</p>
+<h2>讓他們自己把家蓋起來</h2>
+<p>作業棚一料。居民就地撈木、就近取料。外灘出材快，送回閘邊要走更久。靠太近的棚會共用漂木。按「聚落」能看每個人在忙什麼。右上角可加速。選址與查看聚落時時間暫停。</p>
+<p>兩側各有一名受困居民，西邊要先搭橋。靠近接應後，帶回作業棚或水閘就會自動上工。岸邊還有棄置的物資可找。</p>
+<h2>把貨守住</h2>
+<p>警衛在閘口各守一側。哨柵一料，夜班工人會暫停生產，一人可攔兩隻。哨外的棚料可能被搶。共鳴塔兩料，同岸共用每夜一次自動引敵。指揮官每夜能用一次近身脈衝。</p>
+<p>借聲者已收容，每天一聲。拖到岸上可以引走一隻尚未越線的敵人，或仿哨召回居民。失守可回到當天清晨。這版進度只留在目前分頁，重新整理會從頭開始。</p>
+<footer>© 2026 Poyueh · <a href="https://github.com/Poyueh/scp-frontier-demo">SCP Frontier</a>。本版改編第一關的晝夜、救援、建造與防守。世界觀源自 <a href="https://scp-wiki.wikidot.com/">SCP Wiki 及其作者</a>，為非官方衍生作品。肩章改編自 far2、Aelanna 及 SCP Wiki 團隊的<a href="https://scp-wiki.wikidot.com/art:foundation-icons">基金會標誌</a>。遊戲與手冊依 <a href="CC-BY-SA-3.0.txt">CC BY-SA 3.0</a> 分享，獨立授權元件除外。<br>
+<a href="LICENSE.txt">授權說明</a>　<a href="credits.html">製作與出處</a>　<a href="GODOT-NOTICES.txt">Godot</a>　<a href="FONT-LICENSES.txt">字型</a></footer>
+</main></body></html>
