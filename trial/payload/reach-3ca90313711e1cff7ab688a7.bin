@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第九水閘 · 浮街｜手機與電腦操作</title>
+<style>
+body{background:#06151c;color:#ecede6;font:17px/1.8 system-ui,sans-serif;margin:0 auto;padding:6vh 7vw;max-width:35em}
+header,footer{border-block:1px solid #35525b;padding:1.4em 0}h1{letter-spacing:.16em;margin:.2em 0}
+h2{font-size:1.24em;margin-top:1.5em;color:#ffc37d}a,small{color:#90efda}strong{color:#ffe0a9}
+.play{background:#8ce4d0;color:#041b20;padding:.56em 1.45em;text-decoration:none;display:inline-block;font-weight:700}
+footer{font-size:14px;color:#b6cacc;margin-top:2.3em}
+</style>
+<header><small>SCP FRONTIER　／　第一關試玩</small><h1>第九水閘・浮街</h1>
+<p>帶著兩名居民和四捆木料，在水閘兩側選址，守過兩夜。你可以留在閘邊，也能走到水底的街道上，試著讓一段街留在水面。</p>
+<a class="play" href="reach.html">進入浮街 →</a></header>
+<h2>手機橫放，或用滑鼠左鍵拖動</h2>
+<p>左右拖動行走，拉遠就會跑。放開停步後，另起一筆上滑搭棚、下滑立哨。<strong>看清預覽再放開，拉回起點取消。</strong>夜間上滑借聲引敵，下滑近身震退。</p>
+<h2>使用鍵盤</h2>
+<p><strong>A、D 或 ← →</strong> 移動，按住 Shift 奔跑。停下後按住 <strong>W 或 ↑</strong> 搭棚，<strong>S 或 ↓</strong> 立哨。鬆鍵下令，Esc 取消預覽。入夜後同一組鍵改為引敵和震退。F 切換時間速度，Esc 暫停或恢復。</p>
+<details><summary>想先了解聚落和收容？</summary>
+<p>乾地搭棚撈木，哨兵入夜自動守備。靠近黃雨衣居民，帶他走到水閘或棚邊即可安置。站在西側斷橋旁可往上修橋。閘門受損時可在閘口上滑修補。</p>
+<p>東岸水下的舊街會隨腳步升起。你能選一處搭棚接街，花一料、一天的借聲和一位護堤工。靠修橋船能接通西橋，靠浮塢則有更長的東岸。等工人蓋好棚、護堤六秒，街坊搬來，東岸能往外走、往外蓋。</p>
+<p>街口也是蟹的來路。每夜第一隻分流後被攔下的蟹，會自動替聚落多築一段岸。若由哨兵攔下，牠還會把木料送到新岸。站在怪物與水閘之間可以借聲引開一隻，當天接街用過借聲就要等天亮再用。</p>
+</details>
+<h2>繼續經營</h2>
+<p>守過兩夜可上滑續玩，失守後可上滑回到當天清晨。電腦可按 W 或 ↑。這是獨立試玩版，重新整理網頁會開新局。</p>
+<footer>© 2026 Poyueh · <a href="https://github.com/Poyueh/scp-frontier-demo">SCP Frontier</a>。本次改編加入浮街選址、居民落戶、收容築地、鍵鼠和單指操作。世界觀源自 <a href="https://scp-wiki.wikidot.com/">SCP Wiki 及其作者</a>，為非官方衍生作品。肩章改編自 far2、Aelanna 及 SCP Wiki 團隊的<a href="https://scp-wiki.wikidot.com/art:foundation-icons">基金會標誌</a>。遊戲及手冊依 <a href="CC-BY-SA-3.0.txt">CC BY-SA 3.0</a> 分享，獨立授權元件除外。<br>
+<a href="LICENSE.txt">授權說明</a>　<a href="credits.html">製作與出處</a>　<a href="GODOT-NOTICES.txt">Godot</a>　<a href="FONT-LICENSES.txt">字型</a></footer>
+</html>

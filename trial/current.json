@@ -554,6 +554,39 @@
           "sha256": "816ebe07a586340e513614117c8d9230693adf2d2d8331a22237df8655f867eb"
         }
       ]
+    },
+    "reach.html": {
+      "mode": "file",
+      "sha256": "34c37f22ed1b1248141d841e6fb14e5c57b76a6b4a2d4c306d938fd34d5eca3e",
+      "size": 8288,
+      "payloads": [
+        {
+          "path": "payload/reach-34c37f22ed1b1248141d841e.bin",
+          "sha256": "34c37f22ed1b1248141d841e6fb14e5c57b76a6b4a2d4c306d938fd34d5eca3e"
+        }
+      ]
+    },
+    "reach-ca2218bf.pck": {
+      "mode": "file",
+      "sha256": "bef63948367b11bfe04e2ef2abb14a9fa9d411aceedb94c6b315b2901423fd0f",
+      "size": 280840,
+      "payloads": [
+        {
+          "path": "payload/reach-bef63948367b11bfe04e2ef2.bin",
+          "sha256": "bef63948367b11bfe04e2ef2abb14a9fa9d411aceedb94c6b315b2901423fd0f"
+        }
+      ]
+    },
+    "reach-guide.html": {
+      "mode": "file",
+      "sha256": "3ca90313711e1cff7ab688a7c0d2dde4ecd25aadb9fa972296363d1b87f56451",
+      "size": 3312,
+      "payloads": [
+        {
+          "path": "payload/reach-3ca90313711e1cff7ab688a7.bin",
+          "sha256": "3ca90313711e1cff7ab688a7c0d2dde4ecd25aadb9fa972296363d1b87f56451"
+        }
+      ]
     }
   }
 }
