@@ -521,6 +521,39 @@
       "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0",
       "size": 39514754,
       "source": "index.wasm"
+    },
+    "shallows.html": {
+      "mode": "file",
+      "sha256": "68bfcfab2e2d32e11d81efe904dac14443a64ec5fa22acc5f3111401c9a7914d",
+      "size": 8064,
+      "payloads": [
+        {
+          "path": "payload/shallows-68bfcfab2e2d32e11d81efe9.bin",
+          "sha256": "68bfcfab2e2d32e11d81efe904dac14443a64ec5fa22acc5f3111401c9a7914d"
+        }
+      ]
+    },
+    "shallows-29b28962.pck": {
+      "mode": "file",
+      "sha256": "4e02ab1bb797fdf5e4f9d876440d9b7ebcc05edfbebce4120d4a26784b5c6b1b",
+      "size": 208564,
+      "payloads": [
+        {
+          "path": "payload/shallows-4e02ab1bb797fdf5e4f9d876.bin",
+          "sha256": "4e02ab1bb797fdf5e4f9d876440d9b7ebcc05edfbebce4120d4a26784b5c6b1b"
+        }
+      ]
+    },
+    "shallows-guide.html": {
+      "mode": "file",
+      "sha256": "816ebe07a586340e513614117c8d9230693adf2d2d8331a22237df8655f867eb",
+      "size": 2608,
+      "payloads": [
+        {
+          "path": "payload/shallows-816ebe07a586340e51361411.bin",
+          "sha256": "816ebe07a586340e513614117c8d9230693adf2d2d8331a22237df8655f867eb"
+        }
+      ]
     }
   }
 }

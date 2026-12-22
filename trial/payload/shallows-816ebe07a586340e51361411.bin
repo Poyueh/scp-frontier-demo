@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第九水閘 · 築潮｜單指操作</title>
+<style>
+body{background:#06151c;color:#ecede6;font:17px/1.8 system-ui,sans-serif;margin:0 auto;padding:6vh 7vw;max-width:35em}
+header,footer{border-block:1px solid #35525b;padding:1.4em 0}h1{letter-spacing:.16em;margin:.2em 0}
+h2{font-size:1.24em;margin-top:1.5em;color:#ffc37d}a,small{color:#90efda}strong{color:#ffe0a9}
+.play{background:#8ce4d0;color:#041b20;padding:.56em 1.45em;text-decoration:none;display:inline-block;font-weight:700}
+footer{font-size:14px;color:#b6cacc;margin-top:2.3em}
+</style>
+<header><small>SCP FRONTIER　／　單指試玩</small><h1>第九水閘</h1>
+<p>手機橫放。左右拖動走路，拉遠就會跑。停下來，另起一筆往上或往下滑動。看清場景預覽後，<strong>放手下令，滑回起點取消。</strong></p>
+<a class="play" href="shallows.html">進入河灣 →</a></header>
+<h2>先找一塊空地</h2>
+<p>上滑搭棚撈木，下滑立哨守夜。走近受困居民，帶他回水閘或作業棚。斷橋旁可上滑修橋，水閘受損時可在閘口上滑修補。</p>
+<h2>把金蟹帶到想築堤的地方</h2>
+<p>往右走，等築潮群跟上、三點亮起再停步。上滑引水接人，下滑退水設防。收容要用當天的一聲，並留一人護堤。居民築好堤後，在堤旁朝相同方向滑就能出發。隔天可以反向滑動改道。</p>
+<p>船廠的浮吊靠近就能修好。進舊街可選擇東岸敵人的上岸位置。找到舊網後，下滑開水口並設籠，或上滑帶回兩份木料。兩處都可上滑返岸。</p>
+<h2>守住兩夜</h2>
+<p>夜裡若還有借聲，可上滑引敵。敵人靠近時能下滑震退一隻。守過兩夜可上滑續玩，失守可上滑重試當天。重整網頁會開新局。</p>
+<footer>© 2026 Poyueh · <a href="https://github.com/Poyueh/scp-frontier-demo">SCP Frontier</a>。本次改編加入單指建造、築潮群收容與居民自動接應。世界觀源自 <a href="https://scp-wiki.wikidot.com/">SCP Wiki 及其作者</a>，為非官方衍生作品。肩章改編自 far2、Aelanna 及 SCP Wiki 團隊的<a href="https://scp-wiki.wikidot.com/art:foundation-icons">基金會標誌</a>。遊戲及手冊依 <a href="CC-BY-SA-3.0.txt">CC BY-SA 3.0</a> 分享，獨立授權元件除外。<br>
+<a href="LICENSE.txt">授權說明</a>　<a href="credits.html">製作與出處</a>　<a href="GODOT-NOTICES.txt">Godot</a>　<a href="FONT-LICENSES.txt">字型</a></footer>
+</html>
