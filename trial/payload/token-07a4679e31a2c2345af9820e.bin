@@ -1,0 +1,32 @@
+{
+  "id": "./token.html",
+  "name": "SCP Frontier · 雙重收容 v0.0.17",
+  "short_name": "雙重收容",
+  "lang": "zh-Hant",
+  "start_url": "./token.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "theme_color": "#071922",
+  "background_color": "#071922",
+  "icons": [
+    {
+      "src": "watch-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "watch-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "watch-mask.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

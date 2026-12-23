@@ -752,6 +752,50 @@
           "sha256": "1c2570693ce7a5bafba09af0b90832b03d6f7589bc79d7ee923955b983a945ce"
         }
       ]
+    },
+    "token.html": {
+      "mode": "file",
+      "sha256": "85ed387a6fd47d4c6e8dcd1a27a5a4da8904fb12edd1886c2b7246fd313b17a6",
+      "size": 9768,
+      "payloads": [
+        {
+          "path": "payload/token-85ed387a6fd47d4c6e8dcd1a.bin",
+          "sha256": "85ed387a6fd47d4c6e8dcd1a27a5a4da8904fb12edd1886c2b7246fd313b17a6"
+        }
+      ]
+    },
+    "token-86714073.pck": {
+      "mode": "file",
+      "sha256": "e6df3c3f392e138b71074b037848ffa61e77addac0daab97adbff4ebccce98ff",
+      "size": 391964,
+      "payloads": [
+        {
+          "path": "payload/token-e6df3c3f392e138b71074b03.bin",
+          "sha256": "e6df3c3f392e138b71074b037848ffa61e77addac0daab97adbff4ebccce98ff"
+        }
+      ]
+    },
+    "token-guide.html": {
+      "mode": "file",
+      "sha256": "b9512efa780e3854848125a4c83c37ca9b0e8e63b895f5e000dc2f2cd4ebe53e",
+      "size": 4476,
+      "payloads": [
+        {
+          "path": "payload/token-b9512efa780e3854848125a4.bin",
+          "sha256": "b9512efa780e3854848125a4c83c37ca9b0e8e63b895f5e000dc2f2cd4ebe53e"
+        }
+      ]
+    },
+    "token-app.json": {
+      "mode": "file",
+      "sha256": "07a4679e31a2c2345af9820e1537a0d890d6a44a3624bb44d30ee30244998583",
+      "size": 676,
+      "payloads": [
+        {
+          "path": "payload/token-07a4679e31a2c2345af9820e.bin",
+          "sha256": "07a4679e31a2c2345af9820e1537a0d890d6a44a3624bb44d30ee30244998583"
+        }
+      ]
     }
   }
 }
