@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/png" sizes="16x16" href="watch-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="watch-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="watch-180.png">
+<meta name="theme-color" content="#071922">
+<title>第九水閘 · 守閘人｜手機與電腦操作</title>
+<style>
+body{background:#06151c;color:#ecede6;font:17px/1.8 system-ui,sans-serif;margin:0 auto;padding:6vh 7vw;max-width:35em}
+header,footer{border-block:1px solid #35525b;padding:1.4em 0}h1{letter-spacing:.16em;margin:.2em 0}
+h2{font-size:1.24em;margin-top:1.5em;color:#ffc37d}a,small{color:#90efda}strong{color:#ffe0a9}
+.play{background:#8ce4d0;color:#041b20;padding:.56em 1.45em;text-decoration:none;display:inline-block;font-weight:700}
+footer{font-size:14px;color:#b6cacc;margin-top:2.3em}
+</style>
+<header><img src="watch-192.png" width="84" height="84" alt="" style="border-radius:21%;image-rendering:pixelated;display:block;margin-bottom:16px"><small>SCP FRONTIER　／　第一關試玩</small><h1>第九水閘・守閘人</h1>
+<p>兩名居民，五捆木料，三層閘門。你有兩個白天經營聚落，兩個夜晚守住它。第一筆移動或下令才開始計時。</p>
+<a class="play" href="watch.html">進入守閘人 →</a></header>
+<h2>手機橫放，或用滑鼠左鍵拖動</h2>
+<p>左右拖動行走，拉遠就會跑。先放開停步，再從畫面上<strong>上滑或下滑，按住預覽，放開下令，拉回起點取消。</strong>右上角可以暫停和變速。手機加入主畫面時，請從遊戲頁面加入。</p>
+<h2>白天蓋棚，入夜守閘</h2>
+<p>空地上滑蓋棚採木，下滑立弩哨。工人會自行取料施工。同地再做一次可升級。黃昏工人換班，弩哨首箭免費，之後要消耗庫存。保留木料就能多射幾箭。第二天起，產量高的一岸會吸引主力。</p>
+<p>晚上上滑借聲引開最多兩隻敵人，守軍會為紫色標記讓路。小心敵人在前往聲源時劫走木料。下滑可以近距離震退一隻。紅甲需要兩箭。</p>
+<details><summary>想知道兩岸還藏著什麼？</summary>
+<p>帶黃雨衣居民回到水閘或棚邊。走到西側斷橋旁上滑可以修橋。東岸搭棚接街會花掉兩料和當天的借聲，夜裡就得另想辦法。新街坊會來增援，收容的築潮蟹還能拓出新地。</p>
+<p>到兩岸尋找電站，再回到閘口比對燈號。站上接點就能試接電路。水輪可用於夜間洩洪，或在閘門完好時於中央上滑，一次換三料。只靠工棚和防線也能守過兩夜。</p>
+</details>
+<h2>使用鍵盤</h2>
+<p><strong>A、D 或 ← →</strong> 移動，Shift 跑。停下來按住 <strong>W 或 ↑</strong>，<strong>S 或 ↓</strong> 預覽，鬆鍵下令。Esc 取消預覽或暫停，F 切換時間速度。</p>
+<h2>繼續經營</h2>
+<p>若水閘受損，可在白天站到閘口上滑修補。失守可上滑回到當天清晨，守過兩夜可上滑繼續遊玩。電腦按 W 或 ↑。重新整理網頁會開新局。</p>
+<footer>© 2026 Poyueh · <a href="https://github.com/Poyueh/scp-frontier-demo">SCP Frontier</a>。本次改編加入守閘人圖示、木料補箭、兩岸電站、引敵和水力防禦。世界觀源自 <a href="https://scp-wiki.wikidot.com/">SCP Wiki 及其作者</a>，為非官方衍生作品。肩章改編自 far2、Aelanna 及 SCP Wiki 團隊的<a href="https://scp-wiki.wikidot.com/art:foundation-icons">基金會標誌</a>。遊戲、圖示及手冊依 <a href="CC-BY-SA-3.0.txt">CC BY-SA 3.0</a> 分享，獨立授權元件除外。<br>
+<a href="LICENSE.txt">授權說明</a>　<a href="credits.html">製作與出處</a>　<a href="GODOT-NOTICES.txt">Godot</a>　<a href="FONT-LICENSES.txt">字型</a></footer>
+</html>

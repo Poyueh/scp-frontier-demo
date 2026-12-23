@@ -587,6 +587,127 @@
           "sha256": "3ca90313711e1cff7ab688a7c0d2dde4ecd25aadb9fa972296363d1b87f56451"
         }
       ]
+    },
+    "watch.html": {
+      "mode": "file",
+      "sha256": "208440182b7c98d2d39ba33c4eca6181ad3984b4db2dbe9628e6f34609303fd8",
+      "size": 9893,
+      "payloads": [
+        {
+          "path": "payload/watch-208440182b7c98d2d39ba33c.bin",
+          "sha256": "208440182b7c98d2d39ba33c4eca6181ad3984b4db2dbe9628e6f34609303fd8"
+        }
+      ]
+    },
+    "watch-84453968.pck": {
+      "mode": "file",
+      "sha256": "01bcac480c2a66f679fff0148218e81fef20b5b9841dcfd00c5d2b36d01e8d94",
+      "size": 309684,
+      "payloads": [
+        {
+          "path": "payload/watch-01bcac480c2a66f679fff014.bin",
+          "sha256": "01bcac480c2a66f679fff0148218e81fef20b5b9841dcfd00c5d2b36d01e8d94"
+        }
+      ]
+    },
+    "watch-guide.html": {
+      "mode": "file",
+      "sha256": "00c9e179ad250e1a76fd6fe3873f918bcd5d6b306f1739ba266f5117f61c6550",
+      "size": 3899,
+      "payloads": [
+        {
+          "path": "payload/watch-00c9e179ad250e1a76fd6fe3.bin",
+          "sha256": "00c9e179ad250e1a76fd6fe3873f918bcd5d6b306f1739ba266f5117f61c6550"
+        }
+      ]
+    },
+    "watch-app.json": {
+      "mode": "file",
+      "sha256": "f02ec2f15e64a0adba8442ca3a7470f5c1e08843cbb7b557fc60fa0e6fd71c8a",
+      "size": 662,
+      "payloads": [
+        {
+          "path": "payload/watch-f02ec2f15e64a0adba8442ca.bin",
+          "sha256": "f02ec2f15e64a0adba8442ca3a7470f5c1e08843cbb7b557fc60fa0e6fd71c8a"
+        }
+      ]
+    },
+    "watch-16.png": {
+      "mode": "file",
+      "sha256": "96bdf687e14314630eb35f25a5b5815ecc142dabefbf0617be55f4417ea116bf",
+      "size": 253,
+      "payloads": [
+        {
+          "path": "payload/watch-96bdf687e14314630eb35f25.bin",
+          "sha256": "96bdf687e14314630eb35f25a5b5815ecc142dabefbf0617be55f4417ea116bf"
+        }
+      ]
+    },
+    "watch-32.png": {
+      "mode": "file",
+      "sha256": "82e5af356bb89df5d8a75d487da57a87f906408a420f2047af003984b76bf47a",
+      "size": 812,
+      "payloads": [
+        {
+          "path": "payload/watch-82e5af356bb89df5d8a75d48.bin",
+          "sha256": "82e5af356bb89df5d8a75d487da57a87f906408a420f2047af003984b76bf47a"
+        }
+      ]
+    },
+    "watch-48.png": {
+      "mode": "file",
+      "sha256": "b4224b3075916a0f23a968268c962c8f3d03b1ce022b430d72bf7ac4311d211e",
+      "size": 1138,
+      "payloads": [
+        {
+          "path": "payload/watch-b4224b3075916a0f23a96826.bin",
+          "sha256": "b4224b3075916a0f23a968268c962c8f3d03b1ce022b430d72bf7ac4311d211e"
+        }
+      ]
+    },
+    "watch-180.png": {
+      "mode": "file",
+      "sha256": "db382975cde72c27d9e0043167d087554d79187b1f28364f354f369ceda2a5fa",
+      "size": 1889,
+      "payloads": [
+        {
+          "path": "payload/watch-db382975cde72c27d9e00431.bin",
+          "sha256": "db382975cde72c27d9e0043167d087554d79187b1f28364f354f369ceda2a5fa"
+        }
+      ]
+    },
+    "watch-192.png": {
+      "mode": "file",
+      "sha256": "d0bdcc2e95d156b1cbce10c45ecaf54eedcb72180693b68a94a1db5f16082aca",
+      "size": 1792,
+      "payloads": [
+        {
+          "path": "payload/watch-d0bdcc2e95d156b1cbce10c4.bin",
+          "sha256": "d0bdcc2e95d156b1cbce10c45ecaf54eedcb72180693b68a94a1db5f16082aca"
+        }
+      ]
+    },
+    "watch-512.png": {
+      "mode": "file",
+      "sha256": "08d9b2985c25c1cfaeffc5b4c2154412b27c1570eb37cb1de5bb7b49dd1ae274",
+      "size": 5331,
+      "payloads": [
+        {
+          "path": "payload/watch-08d9b2985c25c1cfaeffc5b4.bin",
+          "sha256": "08d9b2985c25c1cfaeffc5b4c2154412b27c1570eb37cb1de5bb7b49dd1ae274"
+        }
+      ]
+    },
+    "watch-mask.png": {
+      "mode": "file",
+      "sha256": "1e44cdaad3fe4d4bd033e2e723f9eeccf4f2b862cca406a0cf945d817fb617b3",
+      "size": 5100,
+      "payloads": [
+        {
+          "path": "payload/watch-1e44cdaad3fe4d4bd033e2e7.bin",
+          "sha256": "1e44cdaad3fe4d4bd033e2e723f9eeccf4f2b862cca406a0cf945d817fb617b3"
+        }
+      ]
     }
   }
 }
