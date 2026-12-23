@@ -796,6 +796,50 @@
           "sha256": "07a4679e31a2c2345af9820e1537a0d890d6a44a3624bb44d30ee30244998583"
         }
       ]
+    },
+    "voyage.html": {
+      "mode": "file",
+      "sha256": "838e259ce290640971a7ca134d9329a7350906293730eb88287fa0c808431450",
+      "size": 9746,
+      "payloads": [
+        {
+          "path": "payload/voyage-838e259ce290640971a7ca13.bin",
+          "sha256": "838e259ce290640971a7ca134d9329a7350906293730eb88287fa0c808431450"
+        }
+      ]
+    },
+    "voyage-b6241411.pck": {
+      "mode": "file",
+      "sha256": "c42c2f6a136d64f3bbd6ec936df03058e556b94a861684a338089b8c4f16348f",
+      "size": 420420,
+      "payloads": [
+        {
+          "path": "payload/voyage-c42c2f6a136d64f3bbd6ec93.bin",
+          "sha256": "c42c2f6a136d64f3bbd6ec936df03058e556b94a861684a338089b8c4f16348f"
+        }
+      ]
+    },
+    "voyage-guide.html": {
+      "mode": "file",
+      "sha256": "af56811335945a0bdcca67cf904550da4fd96c034ded7c62d75a428e95ffe122",
+      "size": 5340,
+      "payloads": [
+        {
+          "path": "payload/voyage-af56811335945a0bdcca67cf.bin",
+          "sha256": "af56811335945a0bdcca67cf904550da4fd96c034ded7c62d75a428e95ffe122"
+        }
+      ]
+    },
+    "voyage-app.json": {
+      "mode": "file",
+      "sha256": "b5bbd7db8a165f40c0bd75268eda29a4058c3cd11a05a3df753d74854a002e53",
+      "size": 666,
+      "payloads": [
+        {
+          "path": "payload/voyage-b5bbd7db8a165f40c0bd7526.bin",
+          "sha256": "b5bbd7db8a165f40c0bd75268eda29a4058c3cd11a05a3df753d74854a002e53"
+        }
+      ]
     }
   }
 }

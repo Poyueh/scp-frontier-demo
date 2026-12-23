@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/png" sizes="16x16" href="watch-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="watch-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="watch-180.png">
+<meta name="theme-color" content="#071922">
+<title>第九水閘 · 復航 v0.0.18｜手機與電腦操作</title>
+<style>
+body{background:#06151c;color:#ecede6;font:17px/1.8 system-ui,sans-serif;margin:0 auto;padding:6vh 7vw;max-width:35em}
+header,footer{border-block:1px solid #35525b;padding:1.4em 0}h1{font-size:clamp(20px,7vw,34px);letter-spacing:.1em;margin:.2em 0}
+h2{font-size:1.24em;margin-top:1.5em;color:#ffc37d}a,small{color:#90efda}strong{color:#ffe0a9}
+.play{background:#8ce4d0;color:#041b20;padding:.56em 1.45em;text-decoration:none;display:inline-block;font-weight:700}
+footer{font-size:14px;color:#b6cacc;margin-top:2.3em}
+</style>
+<header><img src="watch-192.png" width="84" height="84" alt="" style="border-radius:21%;image-rendering:pixelated;display:block;margin-bottom:16px"><small>SCP FRONTIER　／　第一關試玩　v0.0.18</small><h1>第九水閘・復航</h1>
+<p>白天帶人回家，挑一段荒岸讓街坊復工。入夜由居民接手。守住水閘就能過關，天亮再看有多少街道還亮著燈。</p>
+<a class="play" href="voyage.html">開始隨機一局 →</a></header>
+<h2>手機橫放，只要移動和交付</h2>
+<p><strong>左右拖動，拉遠奔跑。</strong>靠近金色代幣就會拾取。鬆開停步後，上滑或下滑都能預覽。按住時時間暫停，<strong>放手交付，滑回起點取消。</strong></p>
+<p>電腦可用滑鼠拖動，或按 A、D 移動，Shift 跑。空白鍵按住預覽、放開交付。Esc 取消或暫停。</p>
+<h2>看你巡過的岸</h2>
+<p>上下滑只預覽當下這一筆。路過不會花錢。靠近金幣自動收到，兩岸共五枚，原地不會再生。黃雨衣會跟著你，進到燈下才加入。</p>
+<p>沿路看水面和腳印。上方的岸線記著你看過的地方，白點是你，藍色是船能靠的水道。紅色爪印是後隊上岸的位置。只把牆推到最遠，後隊有機會繞過去。</p>
+<h2>少一把槍，換一艘船</h2>
+<p>探索任一遠岸泵站後，白天在左棚交 2 枚，讓一位待命者駐棚。人到後裝機五秒，此後每五秒自動產一枚，入夜停機。你也能把人和錢先留給防線。</p>
+<p>右哨每 1 枚派一名警衛。左棚接下升級後，下一枚可派一名船工，再交一枚就能原地派警衛。兩邊共用同一批居民。升棚後，若兩人都救回來，能用同樣的兩枚選兩名警衛，或一名船工和一名警衛。</p>
+<p>空地交 1 枚就在原址築牆。舊鋼軌上的機廠自帶加固。乾地點亮燈塔，水邊復興船街。完工後再交 1 枚可以加固普通牆。每面牆的位置由你決定，居民自行施工。</p>
+<p>只有掛了青色纜環的牆能靠船。牆倒後，船工按順序拉起來，補回普通強度。過去的敵人不會被拉回。金色雙鉤表示下一座，交叉補板表示船修過。船修好後仍能攔下後隊。</p>
+<h2>三隻 SCP，兩個收容位</h2>
+<p>在異常腳下的彩色岸段交 1 枚築牆，同時預留收容位。工人完工，圖示整圈亮起，能力自動生效。路過不會花錢，牆被打破仍保留能力。</p>
+<p><strong>複箱獸</strong>讓之後的探索和回收棚每次多給一枚。<strong>織路蛛</strong>使施工、裝機、生產和拖船作業加快六成。<strong>鑄殼蟹</strong>每累計四枚，夜裡可替遇襲岸加固一牆，最多兩段。</p>
+<p><strong>借聲者</strong>在遇襲岸引開前四隻抵達聲源的敵人，爭取換彈時間。牠的紫色水影也能在原地收容同一隻。選本體或倒影會改變敵人在來襲岸回頭的位置，不能收兩次。<strong>雷光蛾</strong>每救回一人，就能在閘前施放一次穿甲雷擊。</p>
+<h2>守到天亮</h2>
+<p>沿岸發光足跡能提早揭露敵情。奔潮速度快，甲潮的硬殼撞牆會破，蛾潮會飛過第一道牆。入夜停下來看前線，移動就會跟回指揮官。</p>
+<p>結算後上下滑或按空白鍵另開新局，代幣、收容、居民與建築會重置。也可以用下面的固定局號重試同一配置。</p>
+<p><a href="voyage.html?seed=10017">第 10017 局 · 西岸外港與借聲者的水影</a><br><a href="voyage.html?seed=10004">第 10004 局 · 蛾潮與雷光蛾</a></p>
+<footer>© 2026 Poyueh · <a href="https://github.com/Poyueh/scp-frontier-demo">SCP Frontier</a>。本次改編加入沿岸聚落、拖船扶牆、水路探索、後隊上岸與水影收容。五種收容物是本作原創設定。世界觀源自 <a href="https://scp-wiki.wikidot.com/">SCP Wiki 及其作者</a>，為非官方衍生作品。肩章改編自 far2、Aelanna 及 SCP Wiki 團隊的<a href="https://scp-wiki.wikidot.com/art:foundation-icons">基金會標誌</a>。遊戲、圖示及手冊依 <a href="CC-BY-SA-3.0.txt">CC BY-SA 3.0</a> 分享，獨立授權元件除外。<br>
+<a href="LICENSE.txt">授權說明</a>　<a href="credits.html">製作與出處</a>　<a href="GODOT-NOTICES.txt">Godot</a>　<a href="FONT-LICENSES.txt">字型</a></footer>
+</html>
