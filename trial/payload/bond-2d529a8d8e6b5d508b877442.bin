@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/png" sizes="16x16" href="watch-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="watch-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="watch-180.png">
+<meta name="theme-color" content="#071922">
+<title>第九水閘 · 雙重收容｜手機與電腦操作</title>
+<style>
+body{background:#06151c;color:#ecede6;font:17px/1.8 system-ui,sans-serif;margin:0 auto;padding:6vh 7vw;max-width:35em}
+header,footer{border-block:1px solid #35525b;padding:1.4em 0}h1{letter-spacing:.16em;margin:.2em 0}
+h2{font-size:1.24em;margin-top:1.5em;color:#ffc37d}a,small{color:#90efda}strong{color:#ffe0a9}
+.play{background:#8ce4d0;color:#041b20;padding:.56em 1.45em;text-decoration:none;display:inline-block;font-weight:700}
+footer{font-size:14px;color:#b6cacc;margin-top:2.3em}
+</style>
+<header><img src="watch-192.png" width="84" height="84" alt="" style="border-radius:21%;image-rendering:pixelated;display:block;margin-bottom:16px"><small>SCP FRONTIER　／　第一關試玩</small><h1>第九水閘・雙重收容</h1>
+<p>第一關，一個晝夜。你的營地只有兩個收容位，兩岸有三隻 SCP。白天選人手、挑地點築牆，夜裡讓居民和收容物一起守住水閘。</p>
+<a class="play" href="bond.html">開始隨機一局 →</a></header>
+<h2>只要移動和交一箱</h2>
+<p>手機橫放。<strong>左右拖動，拉遠奔跑。</strong>鬆手停步後，往上或下滑都能預覽。按住時時間會停下，<strong>放手交一箱，滑回起點取消。</strong>電腦可用滑鼠拖動，或按 A、D 移動，Shift 跑。空白鍵按住預覽、放開交付，Esc 取消或暫停。</p>
+<h2>把第一箱交給誰？</h2>
+<p>靠近運貨工、營火或岸邊補給箱就會收貨。左棚派運貨工，右哨派警衛。黃雨衣會跟著你，帶回燈下就能接班。空地交一箱築燈牆，站在完工的牆旁再交一箱能加固。</p>
+<p>把燈牆築到木料外側，運貨工每趟就能多帶一箱。<strong>採貨越多，警衛夜裡換彈越快。</strong>每採一箱少等 0.4 秒，最多計 12 箱。蓋牆花掉補給，換彈速度仍會保留。另一岸的舊鋼軌可以免費加固一段新牆。</p>
+<h2>收容哪兩隻？</h2>
+<p>每岸近處各有一隻，第三隻在多箱補給的遠端。路過可以先看能力。<strong>在光圈內交一箱築牆</strong>會直接占一個位置。工人完工後，圖示外圈亮起，能力持續到結算。牆被打破仍有效。兩格都用完，其他地方仍能築牆。</p>
+<p><strong>複箱獸</strong>讓每趟多帶一箱。<strong>織路蛛</strong>讓工人搬運、採貨與施工加快六成。一起收容可以早點擴張，入夜還得靠自己規劃防線。</p>
+<p><strong>鑄殼蟹</strong>每採三箱，夜裡替來襲方向加固一段牆，從外向內最多兩段。<strong>雷光蛾</strong>讓每名救回的居民提供一次閘前雷擊，能穿透硬殼。收容前採的貨和救的人也計入。</p>
+<p><strong>借聲者</strong>會在來襲側、離閘和收容牆一樣遠的位置發聲，讓前四隻抵達的敵人掉頭跑一段。敵人還會再來，讓警衛有時間換彈。</p>
+<h2>天黑之前</h2>
+<p>沿岸的發光足跡能提早揭露來襲方向。奔潮來得快，甲潮敵人的硬殼撞牆會破，蛾潮會飛越第一道牆。入夜停下，鏡頭會跟著戰況。移動即可回到指揮官。</p>
+<p>結算後同樣上下滑或按空白鍵就能開新局。人手、補給、收容能力和燈牆都會重置。想用相同配置再試一次，可以重開固定局號的連結。</p>
+<p><a href="bond.html?seed=10017">第 10017 局 · 複箱獸與鑄殼蟹</a><br><a href="bond.html?seed=10004">第 10004 局 · 借聲者與雷光蛾</a></p>
+<footer>© 2026 Poyueh · <a href="https://github.com/Poyueh/scp-frontier-demo">SCP Frontier</a>。本次改編加入依局號生成的潮汐、雙重收容、居民採集與夜防能力。五種收容物是本作原創設定。世界觀源自 <a href="https://scp-wiki.wikidot.com/">SCP Wiki 及其作者</a>，為非官方衍生作品。肩章改編自 far2、Aelanna 及 SCP Wiki 團隊的<a href="https://scp-wiki.wikidot.com/art:foundation-icons">基金會標誌</a>。遊戲、圖示及手冊依 <a href="CC-BY-SA-3.0.txt">CC BY-SA 3.0</a> 分享，獨立授權元件除外。<br>
+<a href="LICENSE.txt">授權說明</a>　<a href="credits.html">製作與出處</a>　<a href="GODOT-NOTICES.txt">Godot</a>　<a href="FONT-LICENSES.txt">字型</a></footer>
+</html>

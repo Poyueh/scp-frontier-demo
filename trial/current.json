@@ -708,6 +708,50 @@
           "sha256": "1e44cdaad3fe4d4bd033e2e723f9eeccf4f2b862cca406a0cf945d817fb617b3"
         }
       ]
+    },
+    "bond.html": {
+      "mode": "file",
+      "sha256": "2864bb2f9ed5f26a4b8dfd77043e765d024f2679349919aeff32c4ca1e97cb2f",
+      "size": 9372,
+      "payloads": [
+        {
+          "path": "payload/bond-2864bb2f9ed5f26a4b8dfd77.bin",
+          "sha256": "2864bb2f9ed5f26a4b8dfd77043e765d024f2679349919aeff32c4ca1e97cb2f"
+        }
+      ]
+    },
+    "bond-82465841.pck": {
+      "mode": "file",
+      "sha256": "490f14dcb46b0e8e6215518806e7fd05a8aba9430978de2313c5e01a4de43233",
+      "size": 378424,
+      "payloads": [
+        {
+          "path": "payload/bond-490f14dcb46b0e8e62155188.bin",
+          "sha256": "490f14dcb46b0e8e6215518806e7fd05a8aba9430978de2313c5e01a4de43233"
+        }
+      ]
+    },
+    "bond-guide.html": {
+      "mode": "file",
+      "sha256": "2d529a8d8e6b5d508b877442874788b71016896dd085c85a2c978624bcffa1fe",
+      "size": 4654,
+      "payloads": [
+        {
+          "path": "payload/bond-2d529a8d8e6b5d508b877442.bin",
+          "sha256": "2d529a8d8e6b5d508b877442874788b71016896dd085c85a2c978624bcffa1fe"
+        }
+      ]
+    },
+    "bond-app.json": {
+      "mode": "file",
+      "sha256": "1c2570693ce7a5bafba09af0b90832b03d6f7589bc79d7ee923955b983a945ce",
+      "size": 666,
+      "payloads": [
+        {
+          "path": "payload/bond-1c2570693ce7a5bafba09af0.bin",
+          "sha256": "1c2570693ce7a5bafba09af0b90832b03d6f7589bc79d7ee923955b983a945ce"
+        }
+      ]
     }
   }
 }
