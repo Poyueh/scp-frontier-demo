@@ -884,6 +884,50 @@
           "sha256": "09931e1fae72f856504f4fcb71c795c015759d5e29837d34ef87d58e4a51d8e5"
         }
       ]
+    },
+    "tidewall.html": {
+      "mode": "file",
+      "sha256": "a3b9cd6742932b6dc381e20f158b7f69e58d9ee7fc93e6915e4ea7f82fdf9e14",
+      "size": 9665,
+      "payloads": [
+        {
+          "path": "payload/tidewall-a3b9cd6742932b6dc381e20f.bin",
+          "sha256": "a3b9cd6742932b6dc381e20f158b7f69e58d9ee7fc93e6915e4ea7f82fdf9e14"
+        }
+      ]
+    },
+    "tidewall-ef632e2d.pck": {
+      "mode": "file",
+      "sha256": "81d90ebb28e202f62e04706383f6520264ec9e81838ac4ce8514b35748941800",
+      "size": 487768,
+      "payloads": [
+        {
+          "path": "payload/tidewall-81d90ebb28e202f62e047063.bin",
+          "sha256": "81d90ebb28e202f62e04706383f6520264ec9e81838ac4ce8514b35748941800"
+        }
+      ]
+    },
+    "tidewall-guide.html": {
+      "mode": "file",
+      "sha256": "538dbb2cff5a3c88e2b72f2b8908acaf9f90d29f22b96b838b8e3ec80c91abeb",
+      "size": 3681,
+      "payloads": [
+        {
+          "path": "payload/tidewall-538dbb2cff5a3c88e2b72f2b.bin",
+          "sha256": "538dbb2cff5a3c88e2b72f2b8908acaf9f90d29f22b96b838b8e3ec80c91abeb"
+        }
+      ]
+    },
+    "tidewall-app.json": {
+      "mode": "file",
+      "sha256": "3cc3a0d3a57e0c0d6b880b94a13028343e471ad8d20c9eea1567ca5ba3c44c98",
+      "size": 670,
+      "payloads": [
+        {
+          "path": "payload/tidewall-3cc3a0d3a57e0c0d6b880b94.bin",
+          "sha256": "3cc3a0d3a57e0c0d6b880b94a13028343e471ad8d20c9eea1567ca5ba3c44c98"
+        }
+      ]
     }
   }
 }

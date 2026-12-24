@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/png" sizes="16x16" href="watch-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="watch-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="watch-180.png">
+<meta name="theme-color" content="#071922">
+<title>第九水閘 · 推燈 v0.0.20｜手機與電腦操作</title>
+<style>
+body{background:#06151c;color:#ecede6;font:17px/1.8 system-ui,sans-serif;margin:0 auto;padding:6vh 7vw;max-width:35em}
+header,footer{border-block:1px solid #35525b;padding:1.4em 0}h1{font-size:clamp(20px,7vw,34px);letter-spacing:.1em;margin:.2em 0}
+h2{font-size:1.24em;margin-top:1.5em;color:#ffc37d}a,small{color:#90efda}strong{color:#ffe0a9}
+.play{background:#8ce4d0;color:#041b20;padding:.56em 1.45em;text-decoration:none;display:inline-block;font-weight:700}
+footer{font-size:14px;color:#b6cacc;margin-top:2.3em}
+</style>
+<header><img src="watch-192.png" width="84" height="84" alt="" style="border-radius:21%;image-rendering:pixelated;display:block;margin-bottom:16px"><small>SCP FRONTIER　／　第一關試玩　v0.0.20</small><h1>第九水閘・推燈</h1>
+<p>和居民守住同一座水閘，連過三夜。每個白天接著上一次的工程，受損的閘門也會留下。重新整理網頁會開新局。</p>
+<a class="play" href="tidewall.html">開始遊玩 →</a></header>
+<h2>只要左右移動</h2>
+<p>手機橫放，單指左右拖，鬆手就停。離開推車後，拉遠可以加速。電腦用滑鼠橫拖，或按 A、D 及左右方向鍵，Shift 加速。按右上角或 Esc 暫停及繼續。</p>
+<h2>把光留給誰</h2>
+<p>把燈牆推過民宅，屋裡的人就有光可以回家。拉回閘門，青色支撐架重新扣上，可以多擋一次撞擊。<strong>水淹到輪軸之前都能改變主意。</strong>居民接手後你能去巡岸。上方兩塊青色門栓都斷了就失守。</p>
+<h2>退水後，沿哪一邊擴張</h2>
+<p>西岸工場造護板，東岸哨樓派槍手。踏上斷街，工人跟著動工。底下兩排顯示各岸進度，第一段穩了再換岸，多出的人會留下施工。已釘好的路跨日保留。走過工場和哨樓，還能接上外街，隔天能去得更遠。</p>
+<p>外街的動靜透露了敵情。地面群蟹多，西岸重牆擋得更久。飛蛾多，東岸高哨更有用。夜裡居民自行防守。停步會看見前線，移動時視野跟著指揮官。</p>
+<h2>紫光底下</h2>
+<p>第二天起，第一分鐘過後有一處異常現身。修通它所在的外街，居民會自動收容。借聲者能引走敵人，雷光蛾會放電，織路蛛幫助居民加快施工。收容可略過。</p>
+<p>結束後再次橫拖或按 A、D 就會換一局。<a href="tidewall.html?seed=20738">試玩第 20738 局</a>　／　<a href="lantern.html">上一版續燈</a></p>
+<footer>© 2026 Poyueh · <a href="https://github.com/Poyueh/scp-frontier-demo">SCP Frontier</a>。本次改編加入推燈護民、退水後分工、施工收容與三夜防禦。三種收容物是本作原創設定。世界觀源自 <a href="https://scp-wiki.wikidot.com/">SCP Wiki 及其作者</a>，為非官方衍生作品。肩章改編自 far2、Aelanna 及 SCP Wiki 團隊的<a href="https://scp-wiki.wikidot.com/art:foundation-icons">基金會標誌</a>。遊戲、圖示及手冊依 <a href="CC-BY-SA-3.0.txt">CC BY-SA 3.0</a> 分享，獨立授權元件除外。<br>
+<a href="LICENSE.txt">授權說明</a>　<a href="credits.html">製作與出處</a>　<a href="GODOT-NOTICES.txt">Godot</a>　<a href="FONT-LICENSES.txt">字型</a></footer>
+</html>
+
+
