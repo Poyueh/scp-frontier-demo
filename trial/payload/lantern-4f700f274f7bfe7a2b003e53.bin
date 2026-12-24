@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/png" sizes="16x16" href="watch-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="watch-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="watch-180.png">
+<meta name="theme-color" content="#071922">
+<title>第九水閘 · 續燈 v0.0.19｜手機與電腦操作</title>
+<style>
+body{background:#06151c;color:#ecede6;font:17px/1.8 system-ui,sans-serif;margin:0 auto;padding:6vh 7vw;max-width:35em}
+header,footer{border-block:1px solid #35525b;padding:1.4em 0}h1{font-size:clamp(20px,7vw,34px);letter-spacing:.1em;margin:.2em 0}
+h2{font-size:1.24em;margin-top:1.5em;color:#ffc37d}a,small{color:#90efda}strong{color:#ffe0a9}
+.play{background:#8ce4d0;color:#041b20;padding:.56em 1.45em;text-decoration:none;display:inline-block;font-weight:700}
+footer{font-size:14px;color:#b6cacc;margin-top:2.3em}
+</style>
+<header><img src="watch-192.png" width="84" height="84" alt="" style="border-radius:21%;image-rendering:pixelated;display:block;margin-bottom:16px"><small>SCP FRONTIER　／　第一關試玩　v0.0.19</small><h1>第九水閘・續燈</h1>
+<p>你是守在第九水閘的指揮官。白天找人、蓋牆，夜裡居民守門。連守三夜就過關。天亮時不用重開，人和錢都在，守住的街也還在。</p>
+<a class="play" href="lantern.html">開始遊玩 →</a></header>
+<h2>第一枚錢怎麼用</h2>
+<p><strong>手機橫放，向右拖。</strong>走近補給車就會拿到代幣。往回走到警衛班，放開手指停下。再往上或下滑，看看哪位居民伸手。放手交一枚，他會領槍站哨。滑回起點就取消。</p>
+<p>想先蓋牆也可以。走到空地，上下滑試放。<strong>看哪扇窗先亮起來。</strong>放手後工程員走來動工，住戶等燈亮才出門。拖得越遠跑得越快。預覽時時間暫停。</p>
+<p>電腦用滑鼠拖曳，或用 A、D 和方向鍵移動，Shift 奔跑。停下按住空白鍵預覽，放開交付。Esc 取消或暫停。</p>
+<h2>把家往外蓋</h2>
+<p>走近野外的黃雨衣，帶他回到燈下。民宅裡的人則要等燈牆照到房子才會回營。居民到家才算待命。營地左邊花一枚能讓一人領工具，兩個工程員可以分頭蓋。右邊一枚就多一名警衛。</p>
+<p>空地一枚築牆。牆完工後再交一枚可以加固。倒掉的牆會留下殘骸，原地重建較快。守住亮燈的民宅，隔天住戶會幫受損的水閘補一根門栓。每戶只接回一人。</p>
+<p>工場通電十秒後回收一枚，每個白天一次。守到隔天清晨再多一枚。上方顯示今晚來襲的一岸。天黑後居民自動守，停下來能看到前線，移動就跟回指揮官。</p>
+<h2>第二天退水後</h2>
+<p>兩岸的路會變長。就算錢用光，近岸也會有能徒步拿到的補給。遠方新開的路上會出現一隻 SCP。<strong>在光圈裡築牆就能收容。</strong>完工自動生效，牆倒了能力仍在。也可以只靠居民守下去。</p>
+<p>借聲者每夜引開抵達聲源的前四隻敵人。織路蛛讓施工、工場運轉加快六成。複箱獸讓後續拾取與回收多一枚。鑄殼蟹每夜最多替兩道迎敵的普通牆加固。雷光蛾依救回人數在閘前放電。</p>
+<p>第三天更遠的舊哨塔也能接上燈光，替街坊開火。守過最後一波或水閘失守後，上下滑或按空白鍵才會換新局。</p>
+<p><a href="lantern.html?seed=10017">固定第 10017 局 · 借聲者</a>　／　<a href="lantern.html?seed=10019">第 10019 局 · 複箱獸</a></p>
+<footer>© 2026 Poyueh · <a href="https://github.com/Poyueh/scp-frontier-demo">SCP Frontier</a>。本次改編加入多日聚落、退水探索、街坊救援與築牆收容。五種收容物是本作原創設定。世界觀源自 <a href="https://scp-wiki.wikidot.com/">SCP Wiki 及其作者</a>，為非官方衍生作品。肩章改編自 far2、Aelanna 及 SCP Wiki 團隊的<a href="https://scp-wiki.wikidot.com/art:foundation-icons">基金會標誌</a>。遊戲、圖示及手冊依 <a href="CC-BY-SA-3.0.txt">CC BY-SA 3.0</a> 分享，獨立授權元件除外。<br>
+<a href="LICENSE.txt">授權說明</a>　<a href="credits.html">製作與出處</a>　<a href="GODOT-NOTICES.txt">Godot</a>　<a href="FONT-LICENSES.txt">字型</a></footer>
+</html>
+

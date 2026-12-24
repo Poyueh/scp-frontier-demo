@@ -840,6 +840,50 @@
           "sha256": "b5bbd7db8a165f40c0bd75268eda29a4058c3cd11a05a3df753d74854a002e53"
         }
       ]
+    },
+    "lantern.html": {
+      "mode": "file",
+      "sha256": "5ffab8ce4b22fc24e24b2a062fba656bce8e68938f8bd59e90cbdfbbddb7eaa0",
+      "size": 9786,
+      "payloads": [
+        {
+          "path": "payload/lantern-5ffab8ce4b22fc24e24b2a06.bin",
+          "sha256": "5ffab8ce4b22fc24e24b2a062fba656bce8e68938f8bd59e90cbdfbbddb7eaa0"
+        }
+      ]
+    },
+    "lantern-ec7ad5e7.pck": {
+      "mode": "file",
+      "sha256": "7f8f608d8b2d7d0e081d8d443daf8e51e50823f72c5fe8f4a12dbfffbec17c8f",
+      "size": 452928,
+      "payloads": [
+        {
+          "path": "payload/lantern-7f8f608d8b2d7d0e081d8d44.bin",
+          "sha256": "7f8f608d8b2d7d0e081d8d443daf8e51e50823f72c5fe8f4a12dbfffbec17c8f"
+        }
+      ]
+    },
+    "lantern-guide.html": {
+      "mode": "file",
+      "sha256": "4f700f274f7bfe7a2b003e5346ddb9722f86ac552d210134b5b3e3afac79e2bf",
+      "size": 4431,
+      "payloads": [
+        {
+          "path": "payload/lantern-4f700f274f7bfe7a2b003e53.bin",
+          "sha256": "4f700f274f7bfe7a2b003e5346ddb9722f86ac552d210134b5b3e3afac79e2bf"
+        }
+      ]
+    },
+    "lantern-app.json": {
+      "mode": "file",
+      "sha256": "09931e1fae72f856504f4fcb71c795c015759d5e29837d34ef87d58e4a51d8e5",
+      "size": 668,
+      "payloads": [
+        {
+          "path": "payload/lantern-09931e1fae72f856504f4fcb.bin",
+          "sha256": "09931e1fae72f856504f4fcb71c795c015759d5e29837d34ef87d58e4a51d8e5"
+        }
+      ]
     }
   }
 }
