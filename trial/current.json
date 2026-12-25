@@ -928,6 +928,50 @@
           "sha256": "3cc3a0d3a57e0c0d6b880b94a13028343e471ad8d20c9eea1567ca5ba3c44c98"
         }
       ]
+    },
+    "haven.html": {
+      "mode": "file",
+      "sha256": "987b8e4657a6ab0cde3493b085713ba33c9775696f3a7a5d971df3a776c8c9c0",
+      "size": 9629,
+      "payloads": [
+        {
+          "path": "payload/haven-987b8e4657a6ab0cde3493b0.bin",
+          "sha256": "987b8e4657a6ab0cde3493b085713ba33c9775696f3a7a5d971df3a776c8c9c0"
+        }
+      ]
+    },
+    "haven-a18382f8.pck": {
+      "mode": "file",
+      "sha256": "640ddd7e45155cc399253c5db764dc2e9621cbd80628fe18a8dbdc478620892b",
+      "size": 521292,
+      "payloads": [
+        {
+          "path": "payload/haven-640ddd7e45155cc399253c5d.bin",
+          "sha256": "640ddd7e45155cc399253c5db764dc2e9621cbd80628fe18a8dbdc478620892b"
+        }
+      ]
+    },
+    "haven-guide.html": {
+      "mode": "file",
+      "sha256": "a780c6ca14bf122c4bbd596f3666971a500e7bf58cdfafd4ffa709a7d611c674",
+      "size": 4641,
+      "payloads": [
+        {
+          "path": "payload/haven-a780c6ca14bf122c4bbd596f.bin",
+          "sha256": "a780c6ca14bf122c4bbd596f3666971a500e7bf58cdfafd4ffa709a7d611c674"
+        }
+      ]
+    },
+    "haven-app.json": {
+      "mode": "file",
+      "sha256": "9ff8c92c5acc8dfd172c607d14c4a290a5b12f2a9c51c0fae138b89c01a9b4e7",
+      "size": 664,
+      "payloads": [
+        {
+          "path": "payload/haven-9ff8c92c5acc8dfd172c607d.bin",
+          "sha256": "9ff8c92c5acc8dfd172c607d14c4a290a5b12f2a9c51c0fae138b89c01a9b4e7"
+        }
+      ]
     }
   }
 }

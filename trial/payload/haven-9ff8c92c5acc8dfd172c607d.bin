@@ -1,0 +1,32 @@
+{
+  "id": "./haven.html",
+  "name": "SCP Frontier · 拓街 v0.0.21",
+  "short_name": "拓街",
+  "lang": "zh-Hant",
+  "start_url": "./haven.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "theme_color": "#071922",
+  "background_color": "#071922",
+  "icons": [
+    {
+      "src": "watch-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "watch-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "watch-mask.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

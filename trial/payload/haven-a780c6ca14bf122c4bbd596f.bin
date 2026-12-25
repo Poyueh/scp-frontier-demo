@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/png" sizes="16x16" href="watch-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="watch-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="watch-180.png">
+<meta name="theme-color" content="#071922">
+<title>第九水閘 · 拓街 v0.0.21｜手機與電腦操作</title>
+<style>
+body{background:#06151c;color:#ecede6;font:17px/1.8 system-ui,sans-serif;margin:0 auto;padding:6vh 7vw;max-width:35em}
+header,footer{border-block:1px solid #35525b;padding:1.4em 0}h1{font-size:clamp(20px,7vw,34px);letter-spacing:.1em;margin:.2em 0}
+h2{font-size:1.24em;margin-top:1.5em;color:#ffc37d}a,small{color:#90efda}strong{color:#ffe0a9}
+.play{background:#8ce4d0;color:#041b20;padding:.56em 1.45em;text-decoration:none;display:inline-block;font-weight:700}
+footer{font-size:14px;color:#b6cacc;margin-top:2.3em}
+</style>
+<header><img src="watch-192.png" width="84" height="84" alt="" style="border-radius:21%;image-rendering:pixelated;display:block;margin-bottom:16px"><small>SCP FRONTIER　／　第一關試玩　v0.0.21</small><h1>第九水閘・拓街</h1>
+<p>三天三夜，守住第九水閘。先推亮一條街，天亮後自己選擇在哪裡立哨、從哪裡開始拓街。</p>
+<a class="play" href="haven.html">進入試玩</a></header>
+<h2>第一晚　推燈救人</h2>
+<p>手機橫放，手指左右拖動，拉遠跑得快，反拉就回頭。電腦用滑鼠做同樣的橫拖，也可以用 A、D 或方向鍵走，Shift 快跑。右上角或 Esc 暫停。建造和搬遷請直接拖動工具。</p>
+<p>往右把燈推過窗口，住戶能加入下一班，但閘門會少一道支撐。退回門梁，保住門栓，隔天只剩一人動工。水漲到輪軸前都可以反悔。夜裡居民自己守。</p>
+<h2>天亮了　工車跟著你</h2>
+<ul><li>從路面橫拖只會巡街，停多久都不派工。</li>
+<li>從工車的<strong>鋸輪</strong>拖出工場，從<strong>折架</strong>拖出哨樓。向左或向右都行，地基跟著指揮官走。放手立刻交給居民，你可以去另一岸。</li>
+<li>雙樁轉綠就能趕上今晚，金色表示趕不上今晚。第二天未完工的地基會在第三天接續，第三夜就是最後一晚。紅叉表示地點不合。拖回原車轍，看見撤回再放手。</li></ul>
+<h2>哪一戶值得留住</h2>
+<p>靠近外街，看屋簷上的蛾群。屋外的哨樓先攔兩隻，屋後的哨樓只能護閘。保住民宅，第三天多一名工人。工場同時運板，每座能擋兩隻蟹，閘口守軍再攔三隻。左上兩根門栓都斷了就會失守。</p>
+<p>工場離街尾越近，鋪路來回就越快。新棧道當天就可以走、可以蓋。<strong>棧道上的哨樓可以開三槍。</strong>率先接通避難艇可再添一人。紫光岸接通兩段，居民會自動收容異常。借聲者引開一隻、雷光蛾攔下一隻，織路蛛讓施工更快。</p>
+<h2>把工班搬到新街</h2>
+<p>走近施工中的架子或已有人值守的建築，拖<strong>上方標示搬遷的工具</strong>，繩子會連回舊址。放手才改派。原址立刻停工，未完成的地基消失。完工的建築若搬到別處，原地會留下空架。原班搬動同種完工建築需六秒，原地同種空架復工需兩秒，新建需十秒。另計工人趕路時間。拖下方隨行工車則派出空閒工人。</p>
+<p>底下的地圖顯示工地、街尾和來敵，紅色小三角是你。第三天蛾群可能換岸。試試把昨天的哨樓搬到新棧道，看看第三發能保住什麼。</p>
+<p>守過三夜就過關。結算後再橫拖或按 A、D 開新局，重新整理不保留進度。<a href="haven.html?seed=20738">固定第 20738 局</a>　／　<a href="tidewall.html">上一版推燈</a></p>
+<footer>© 2026 Poyueh · <a href="https://github.com/Poyueh/scp-frontier-demo">SCP Frontier</a>。本次改編加入自由選址、居民值守、搬遷與棧道擴張。三種收容物是本作原創設定。世界觀源自 <a href="https://scp-wiki.wikidot.com/">SCP Wiki 及其作者</a>，為非官方衍生作品。肩章改編自 far2、Aelanna 及 SCP Wiki 團隊的<a href="https://scp-wiki.wikidot.com/art:foundation-icons">基金會標誌</a>。遊戲、圖示及手冊依 <a href="CC-BY-SA-3.0.txt">CC BY-SA 3.0</a> 分享，獨立授權元件除外。<br>
+<a href="LICENSE.txt">授權說明</a>　<a href="credits.html">製作與出處</a>　<a href="GODOT-NOTICES.txt">Godot</a>　<a href="FONT-LICENSES.txt">字型</a></footer>
+</html>
