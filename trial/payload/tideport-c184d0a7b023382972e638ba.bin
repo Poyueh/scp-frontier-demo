@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/png" sizes="16x16" href="watch-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="watch-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="watch-180.png">
+<meta name="theme-color" content="#071922">
+<title>第九水閘 · 潮汐鎮 v0.0.22｜手機與電腦操作</title>
+<style>
+body{background:#06151c;color:#ecede6;font:17px/1.8 system-ui,sans-serif;margin:0 auto;padding:6vh 7vw;max-width:35em}
+header,footer{border-block:1px solid #35525b;padding:1.4em 0}h1{font-size:clamp(20px,7vw,34px);letter-spacing:.1em;margin:.2em 0}
+h2{font-size:1.24em;margin-top:1.5em;color:#ffc37d}a,small{color:#90efda}strong{color:#ffe0a9}
+.play{background:#8ce4d0;color:#041b20;padding:.56em 1.45em;text-decoration:none;display:inline-block;font-weight:700}
+footer{font-size:14px;color:#b6cacc;margin-top:2.3em}
+</style>
+<header><img src="watch-192.png" width="84" height="84" alt="" style="border-radius:21%;image-rendering:pixelated;display:block;margin-bottom:16px"><small>SCP FRONTIER　／　第一關試玩　v0.0.22</small><h1>第九水閘・潮汐鎮</h1>
+<p>守過三夜就過關。第四天早上，房子、工班、鋪到一半的木路都還在。往外走，看看還有誰住在河對面。</p>
+<a class="play" href="tideport.html">從第一天玩</a>　<a href="tideport.html?watch=4">從第四天接班</a></header>
+<h2>第一次玩，先試這兩個動作</h2>
+<p><strong>在路上左右拖</strong>就能走。拉遠快跑，反拖回頭。第一晚往右推燈，越過窗口讓住戶加入工班。若想多留一根門栓，趁水漲前退回門梁，明天先靠一人開工。</p>
+<p><strong>天亮後，從工具開始橫拖。</strong>鋸輪蓋工場，折架立哨。看到地基在喜歡的位置就放手。紅叉表示那裡蓋不了，金色提醒你留意工期或射界。拉回車轍看見「撤回」即可取消。工人會接手，你隨時能去另一邊。</p>
+<p>下方的隨行工車派出待命的人。沒人待命時，靠近建築，拖<strong>上方的搬遷工具</strong>就能調走原班人。放手時舊址停工，完工的房架留下。新建約十秒，搬同種完工建築約六秒，回原來的空架約兩秒。另計趕路時間。</p>
+<h2>白天往哪邊走</h2>
+<p>路尾的工場鋪棧道，離街尾近能少跑幾趟。接到避難艇會多一人。在紫光岸鋪到第二段，居民自動收容這局的異常。借聲者能引開來敵，雷光蛾能攔截，織路蛛加快施工。</p>
+<p><strong>看見斷軌</strong>，在這岸蓋工場。鋪出第一段路，巡防車就能接一名閘門守軍到內街。出勤時先用掉閘口的一槍。第四夜起，讓車通行並守好鐵路街，在缺門栓時能補回一根，每局一次。</p>
+<p><strong>看見對岸的水輪</strong>，先在近岸留一間工場。三段木路鋪完有一大片淺灘。將同一個鋸輪拖到淺灘，地基就會變成渡口。等第一船木料抵達，往前走便會自動過河。修好水輪後，洲上能自己出板，原工場就能另作安排。</p>
+<p>留渡工在職，洲街會繼續長。第六段完工後，每天最多運回一塊護板。調走渡工會停貨運和接人，已開通的客筏仍然能坐。</p>
+<h2>晚上誰來守</h2>
+<p>哨樓擋飛蛾，平地兩槍，棧道三槍。每座工場備兩塊板擋蟹，閘門有三名守軍。居民自行應戰。兩根門栓都斷了就失守。底下的街道圖用紅色三角標出你的位置。</p>
+<p>蛾群可能從外海來，也會在內灣起飛。外海來的蛾若飛過紅被窗前，住戶會先躲起來。第四夜起，在外海來襲時守住洲屋並維持渡運，就能接他們加入。兩岸街道鋪完、洲戶加入，鐵路工場和渡工都在職，兩岸便能通商。等護板到岸，遇到內灣夜襲，回程船可以把一名外哨守軍接回來。</p>
+<h2>第四天接班</h2>
+<p><a href="tideport.html?watch=4">接手第 20738 局</a>會從東岸鋸房旁開始。四人都有工作。往左回老街，看看靠近時建築上方的工具。可以先挪哨保住紅被那家，也可以移工場去修西邊的鐵路。第一次橫拖才開始計時。</p>
+<p>電腦可用滑鼠橫拖，或 A、D／方向鍵移動，按住 Shift 快跑。從工具拖出建築請用滑鼠。右上角或 Esc 暫停，暫停時向右拖到底可另開新局。前三夜失守需重來。守過三夜後若失守，橫拖可回到當天清晨。<strong>關頁或重新整理會清除這次進度。</strong></p>
+<p><a href="tideport.html?seed=20738">從頭挑戰第 20738 局</a>　／　<a href="haven.html">上一版拓街</a></p>
+<footer>© 2026 Poyueh · <a href="https://github.com/Poyueh/scp-frontier-demo">SCP Frontier</a>。本次改編加入巡防鐵路、渡口、水力鋸房與跨夜經營。三種收容物是本作原創設定。世界觀源自 <a href="https://scp-wiki.wikidot.com/">SCP Wiki 及其作者</a>，為非官方衍生作品。肩章改編自 far2、Aelanna 及 SCP Wiki 團隊的<a href="https://scp-wiki.wikidot.com/art:foundation-icons">基金會標誌</a>。遊戲、圖示及手冊依 <a href="CC-BY-SA-3.0.txt">CC BY-SA 3.0</a> 分享，獨立授權元件除外。<br>
+<a href="LICENSE.txt">授權說明</a>　<a href="credits.html">製作與出處</a>　<a href="GODOT-NOTICES.txt">Godot</a>　<a href="FONT-LICENSES.txt">字型</a></footer>
+</html>

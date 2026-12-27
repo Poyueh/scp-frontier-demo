@@ -972,6 +972,50 @@
           "sha256": "9ff8c92c5acc8dfd172c607d14c4a290a5b12f2a9c51c0fae138b89c01a9b4e7"
         }
       ]
+    },
+    "tideport.html": {
+      "mode": "file",
+      "sha256": "544373cb15ed15adb019638ce005e9b4e2a0a512a4698235b82439b0c125d4d0",
+      "size": 9703,
+      "payloads": [
+        {
+          "path": "payload/tideport-544373cb15ed15adb019638c.bin",
+          "sha256": "544373cb15ed15adb019638ce005e9b4e2a0a512a4698235b82439b0c125d4d0"
+        }
+      ]
+    },
+    "tideport-fe3683dd.pck": {
+      "mode": "file",
+      "sha256": "5415e0391a5f166a4f835082cc6b36a0654553e15b685d1b5ceb441003bf4ec7",
+      "size": 583980,
+      "payloads": [
+        {
+          "path": "payload/tideport-5415e0391a5f166a4f835082.bin",
+          "sha256": "5415e0391a5f166a4f835082cc6b36a0654553e15b685d1b5ceb441003bf4ec7"
+        }
+      ]
+    },
+    "tideport-guide.html": {
+      "mode": "file",
+      "sha256": "c184d0a7b023382972e638ba02837d4476e8a9b9f172fbd6cbb81319824f51d7",
+      "size": 5510,
+      "payloads": [
+        {
+          "path": "payload/tideport-c184d0a7b023382972e638ba.bin",
+          "sha256": "c184d0a7b023382972e638ba02837d4476e8a9b9f172fbd6cbb81319824f51d7"
+        }
+      ]
+    },
+    "tideport-app.json": {
+      "mode": "file",
+      "sha256": "b1f04782154d4b7b9fb8c69c3d424e2dd1b1d48b07a224e91a8a97e2c65cfa36",
+      "size": 676,
+      "payloads": [
+        {
+          "path": "payload/tideport-b1f04782154d4b7b9fb8c69c.bin",
+          "sha256": "b1f04782154d4b7b9fb8c69c3d424e2dd1b1d48b07a224e91a8a97e2c65cfa36"
+        }
+      ]
     }
   }
 }
