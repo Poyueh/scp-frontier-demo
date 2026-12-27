@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/png" sizes="16x16" href="watch-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="watch-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="watch-180.png">
+<meta name="theme-color" content="#071922">
+<title>第九水閘 · 燈火港 v0.0.23｜手機與電腦操作</title>
+<style>
+body{background:#06151c;color:#ecede6;font:17px/1.8 system-ui,sans-serif;margin:0 auto;padding:6vh 7vw;max-width:35em}
+header,footer{border-block:1px solid #35525b;padding:1.4em 0}h1{font-size:clamp(20px,7vw,34px);letter-spacing:.1em;margin:.2em 0}
+h2{font-size:1.24em;margin-top:1.5em;color:#ffc37d}a,small{color:#90efda}strong{color:#ffe0a9}
+.play{background:#8ce4d0;color:#041b20;padding:.56em 1.45em;text-decoration:none;display:inline-block;font-weight:700}
+footer{font-size:14px;color:#b6cacc;margin-top:2.3em}
+nav{display:flex;flex-wrap:wrap;gap:.7em;align-items:center}nav a{padding:.55em .9em}nav .play{border-radius:.23em}
+details{border-top:1px solid #35525b;padding:1em .2em}summary{color:#ffce8d;font-size:1.12em;cursor:pointer;font-weight:700}p{margin:.74em 0}
+@media(max-height:440px){body{padding-block:2vh}header img{float:right}h1{font-size:26px}}
+</style>
+<header><img src="watch-192.png" width="84" height="84" alt="" style="border-radius:21%;image-rendering:pixelated;display:block;margin-bottom:16px"><small>SCP FRONTIER　／　第一關試玩　v0.0.23</small><h1>第九水閘・燈火港</h1>
+<p>四個人都有工作，街尾來了兩個帶工具的人。你會讓他們開一間作坊，還是先守住窗外掛紅被的那一家？</p>
+<nav><a class="play" href="borough.html?watch=4">第四天接班</a><a class="play" href="borough.html">從第一天玩</a></nav>
+</header>
+<main>
+<h2>這一趟，帶兩個人回來</h2>
+<p>手機橫放。在<strong>路面左右拖</strong>，拉遠快跑，反拖就能回頭。接班局從東岸開始，往右走近雙尾旗。四個人都在忙也沒關係。</p>
+<p>等下排工車掛上「師徒 ＋2」，<strong>從鋸輪或折架橫拖</strong>，選好空地放手。師傅開工，搭檔立刻能再接一單。鋸輪跟著地點換行業，折架在兩岸都立哨。紅叉那裡不能蓋。拉回車轍看到「撤回」就能取消。</p>
+<p>同一趟只會帶走起拖時的那一班人。<strong>下排</strong>是新住戶或待命居民，靠近已有人工作的建築，拖<strong>上排</strong>會搬走原班人。上一間還在施工也可以先去別處。街尾拖不動時，手指反向拖回街上選址即可。</p>
+<h2>你想讓哪條街先熱鬧起來？</h2>
+<p><strong>水岸</strong>搭網坊，漁排能接來鹽灘人家。<strong>鐵路岸</strong>開枕木坊，軌道通了就有支線接修車人家。作坊用新住戶的鋸輪選址。已有同業的岸上，鋸輪蓋一般工場。淺灘留給渡口。</p>
+<p>每間作坊都要有同岸工場供應。先搭作坊也行，讓搭檔去補工場。開始備貨後，最快隔天就能在街尾找到下一戶。天黑前沒做完，居民會在隔天接著做。看底圖的雙尾旗，走到他們身旁再拖工具。第一關有三戶，各帶兩人，加入後會在後街搭屋。</p>
+<details><summary>把木板留給守軍，或是送到作坊</summary>
+<p>工場備兩塊護板。開始供貨後，每間作坊一天用一板做一副屋架。同岸第一筆一般新建可以用屋架，把十秒施工縮到兩秒，工人趕路的時間另計。當天把作坊搬走，用過的板也不會退回。</p>
+<p>通車、通船後，作坊能把街道往外再鋪兩段。接到那條線的人家、外街有空位且作坊還在營業，居民就會把日落前沒用到的屋架搭成<strong>鹽市或車街</strong>，各可添兩攤。開市時，把同類舊建築搬到這一岸的外街，也能用當天的屋架快建。</p>
+<p>停供會收攤、停止接人和外街新建。已經入戶的居民留下來，已蓋的街道、老攤和工地都保留。恢復供貨就重新開市。</p></details>
+<details><summary>從第一晚推燈，走到水閘外</summary>
+<p>第一晚往右推燈，越過窗口可以救人。也能提早退回門梁，多留一根門栓。第二天從工車拖鋸輪開工場，拖折架蓋哨樓。工場會往外鋪街，接到避難艇就有人上岸。紫光岸鋪到第二段，居民會自動收容這局的異常。</p>
+<p>鐵路岸鋪好一段，巡防車就能動用閘口的一槍守內街。第四夜起守好通車的鐵路街，有機會補回一根門栓，每局一次。</p>
+<p>河岸鋪完三段，留一間工場供料，再拖鋸輪到淺灘蓋渡口。第一船木料抵達後，往前走便能過河。留渡工在職，洲街會繼續鋪路、運回護板。守過前三夜就能繼續擴張。沒開渡也能在鐵路岸遇見師徒。</p></details>
+<details><summary>夜裡誰守哪裡</summary>
+<p>居民自己守夜。哨樓擋飛蛾，平地兩槍，棧道三槍。護板擋蟹，閘門另有三槍。看清蛾群從內灣或外海起飛，太遠的哨樓會錯過內灣來的蛾。</p>
+<p>第四夜起，外海來襲時守住紅被洲屋，繼續營運渡口，隔晨能另接回一位住戶。兩岸通商後，遇上內灣夜襲，運板的回程船也能接一名外哨守軍回來。</p></details>
+<details><summary>電腦操作、暫停和重新開始</summary>
+<p>用滑鼠按住橫拖走路或帶工具選址。也能用 A、D 或方向鍵走路，按住 Shift 快跑。右上角或 Esc 暫停。暫停時將重新開局的把手往右拖到底會另開新局。</p>
+<p>前三夜失守需要重來，守過三夜後失守可以橫拖回到當天清晨。<strong>關頁或重新整理會清除本次進度。</strong></p></details>
+<p><a href="borough.html?seed=20738">從頭玩接班局的地圖</a>　<a href="tideport.html">上一版潮汐鎮</a></p>
+</main>
+<footer>© 2026 Poyueh · <a href="https://github.com/Poyueh/scp-frontier-demo">SCP Frontier</a>。本次改編加入居民招募、網坊、枕木坊及外街市集。三種收容物是本作原創設定。世界觀源自 <a href="https://scp-wiki.wikidot.com/">SCP Wiki 及其作者</a>，為非官方衍生作品。肩章改編自 far2、Aelanna 及 SCP Wiki 團隊的<a href="https://scp-wiki.wikidot.com/art:foundation-icons">基金會標誌</a>。遊戲、圖示及手冊依 <a href="CC-BY-SA-3.0.txt">CC BY-SA 3.0</a> 分享，獨立授權元件除外。<br>
+<a href="LICENSE.txt">授權說明</a>　<a href="credits.html">製作與出處</a>　<a href="GODOT-NOTICES.txt">Godot</a>　<a href="FONT-LICENSES.txt">字型</a></footer>
+</html>
+

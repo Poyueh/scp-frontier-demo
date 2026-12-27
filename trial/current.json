@@ -1016,6 +1016,50 @@
           "sha256": "b1f04782154d4b7b9fb8c69c3d424e2dd1b1d48b07a224e91a8a97e2c65cfa36"
         }
       ]
+    },
+    "borough.html": {
+      "mode": "file",
+      "sha256": "90a85f99f06515aaf39d818dcfa0a41871b65c6af198f5bd45e461cb3a93edf1",
+      "size": 9703,
+      "payloads": [
+        {
+          "path": "payload/borough-90a85f99f06515aaf39d818d.bin",
+          "sha256": "90a85f99f06515aaf39d818dcfa0a41871b65c6af198f5bd45e461cb3a93edf1"
+        }
+      ]
+    },
+    "borough-6ca1662f.pck": {
+      "mode": "file",
+      "sha256": "d5b7c0856f1db62b5981dda78a5de376e77b2f6f86b93acd46dd9fc4a519b09e",
+      "size": 625540,
+      "payloads": [
+        {
+          "path": "payload/borough-d5b7c0856f1db62b5981dda7.bin",
+          "sha256": "d5b7c0856f1db62b5981dda78a5de376e77b2f6f86b93acd46dd9fc4a519b09e"
+        }
+      ]
+    },
+    "borough-guide.html": {
+      "mode": "file",
+      "sha256": "20d80dda99ff44e78f846223dc83db8da620d4a508138496925b9899ed2e3606",
+      "size": 6706,
+      "payloads": [
+        {
+          "path": "payload/borough-20d80dda99ff44e78f846223.bin",
+          "sha256": "20d80dda99ff44e78f846223dc83db8da620d4a508138496925b9899ed2e3606"
+        }
+      ]
+    },
+    "borough-app.json": {
+      "mode": "file",
+      "sha256": "947ddf67d39753b5bf0b9ca3c5da29798b9863d613d7ae1b1ac75da57e5e6b85",
+      "size": 674,
+      "payloads": [
+        {
+          "path": "payload/borough-947ddf67d39753b5bf0b9ca3.bin",
+          "sha256": "947ddf67d39753b5bf0b9ca3c5da29798b9863d613d7ae1b1ac75da57e5e6b85"
+        }
+      ]
     }
   }
 }
