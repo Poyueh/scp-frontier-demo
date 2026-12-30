@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
+		<title>SCP Frontier · 燈火港 · 渡橋 v0.0.25</title>
+		<link rel="icon" type="image/png" sizes="16x16" href="watch-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="watch-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="watch-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="watch-180.png">
+<link rel="manifest" href="mooring-app.json">
+<meta name="apple-mobile-web-app-title" content="燈火港">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta property="og:title" content="SCP Frontier · 燈火港 · 渡橋 v0.0.25">
+<meta property="og:description" content="同一副船梯，接回住戶或開渡上洲。信任居民守夜，慢慢決定聚落的未來。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#091620">
+<style>
+:root{color-scheme:dark;--brass:#e8b669;--paper:#fff1d2;--glow:#81ead1;--line:#876a4a;--floor:#091620}
+*{box-sizing:border-box}
+html,body,#canvas{padding:0;margin:0;border:0;outline:0;overflow:hidden;touch-action:none;overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+body{background:#051017;color:var(--paper);font:16px/1.5 system-ui,"PingFang TC",sans-serif}
+#canvas{display:block}#status-notice,#status-splash,#rotate{display:none}
+#status,#rotate{position:fixed;inset:0;background:
+ repeating-linear-gradient(0deg,#0710161f 0 2px,transparent 2px 4px),
+ radial-gradient(ellipse at 50% 55%,#22434b,#091620 68%,#06101a);text-align:center;align-items:center;justify-content:center;flex-direction:column}
+#status{display:flex;visibility:visible}
+#status:before,#rotate:before{content:'';position:absolute;inset:max(3vh,8px) max(2vw,10px);pointer-events:none;border:1px solid #566062;box-shadow:inset 0 0 0 3px #091620, inset 0 0 0 4px #876a4a;background:
+ linear-gradient(var(--brass),var(--brass)) left 6px top 6px/4px 4px no-repeat,
+ linear-gradient(var(--brass),var(--brass)) right 6px top 6px/4px 4px no-repeat,
+ linear-gradient(var(--brass),var(--brass)) left 6px bottom 6px/4px 4px no-repeat,
+ linear-gradient(var(--brass),var(--brass)) right 6px bottom 6px/4px 4px no-repeat}
+#entry{margin-top:-5vh}
+img{display:block;margin:0 auto 2vh;width:clamp(48px,17vh,106px);height:auto;image-rendering:pixelated}
+small{font:700 clamp(11px,2.4vh,15px) ui-monospace,monospace;letter-spacing:.3em;color:var(--brass);padding-left:.3em}
+small:before,small:after{content:"";display:inline-block;width:38px;height:5px;margin:0 14px;border-block:1px solid var(--line);vertical-align:middle}
+h1{font-weight:800;font-size:clamp(24px,8vh,54px);letter-spacing:.18em;padding-left:.18em;margin:.2em 0 .28em;text-shadow:0 3px 0 #040c12}
+#entry div{font-size:clamp(14px,3.9vh,19px);letter-spacing:.08em;color:#ebf1e6}
+a,.version{position:absolute;bottom:max(7vh,20px);font:600 clamp(13px,2.7vh,17px) system-ui,sans-serif}
+.version{right:max(5vw,env(safe-area-inset-right) + 18px);color:var(--brass);letter-spacing:.065em}
+a{color:var(--glow);text-decoration:none;left:max(5vw,env(safe-area-inset-left) + 18px);padding:9px;margin:-9px}
+progress{margin:5vh auto 0;display:block;appearance:none;-webkit-appearance:none;border:2px solid #0d1923;outline:1px solid #ad895c;width:min(47vw,368px);height:10px;background:#243b42;accent-color:var(--brass)}
+progress::-webkit-progress-bar{background:#1f343d}
+progress::-webkit-progress-value{background:repeating-linear-gradient(105deg,#e0a459 0 9px,#b57a40 9px 12px)}
+progress::-moz-progress-bar{background:var(--brass)}
+#phase{margin:1.2vh auto 0;font:500 clamp(12px,3.3vh,15px) ui-monospace,monospace;color:#c2cec9}
+#status-notice{max-width:78vw;padding:14px;border:1px solid #ad7551;background:#2b1f21;color:#ffc2a7}
+#rotate strong{font-size:22px;letter-spacing:.1em;margin:1rem 0 .4rem}
+#rotate span:not(.version){font-size:14px;color:#aec0c5}
+@media(orientation:portrait){#rotate{display:flex;z-index:9}}
+@media(max-height:340px){#entry img{width:38px;margin-bottom:1vh}#phase{font-size:11px}progress{margin-top:3vh}}
+</style><meta property="og:image" content="https://poyueh.github.io/scp-frontier-demo/watch-512.png"><link rel="license" href="LICENSE.txt"></head>
+	<body>
+		<canvas id="canvas">
+			請使用支援 WebGL 2 的瀏覽器。
+		</canvas>
+
+		<noscript>
+			請開啟 JavaScript 後載入試玩版。
+		</noscript>
+
+		<div id="rotate"><img src="watch-192.png" alt=""><small>SCP FRONTIER</small><strong>請橫放手機</strong><span>直向時遊戲時間暫停</span><span class="version">燈火港　v0.0.25</span></div>
+<div id="status">
+  <span id="build-version" class="version">試玩版 v0.0.25</span>
+  <div id="entry"><img src="watch-192.png" alt=""><small>SCP FRONTIER</small><h1>燈火港</h1>
+    <div id="scene">推亮窗口救人，和居民一起守住水閘三夜</div>
+    <a href="mooring-guide.html" target="_blank" rel="noopener">遊戲說明與授權</a>
+  </div>
+  <progress id="status-progress" value="0" max="100" aria-label="載入進度"></progress>
+  <div id="phase">正在載入港區</div>
+  <div id="status-notice" role="alert"></div>
+</div>
+<script src="index.js"></script>
+		<script>
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":20526880,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_THREADS_ENABLED = false;
+if(new URLSearchParams(location.search).get('watch')==='4')document.querySelector('#scene').textContent='第四天　沿岸找到雙尾旗，拖出建築招募師徒';
+if(new URLSearchParams(location.search).get('watch')==='2')document.querySelector('#scene').textContent='第二天　窗下停著一艘船，過夜也會等你';
+const phase=document.querySelector('#phase'), meter=document.querySelector('#status-progress');
+let wasm=0, data=0;
+function report(){
+  meter.value=Math.floor(100*(wasm+data)/(39514754+20037096+709168));
+  phase.textContent=meter.value>=100?'正在開啟水閘':'正在載入港區　'+meter.value+'%';
+}
+GODOT_CONFIG.onProgress=(now)=>{wasm=Math.min(now,39514754);report()};
+const engine = new Engine(GODOT_CONFIG);
+
+(function () {
+	const statusOverlay = document.getElementById('status');
+	const statusProgress = document.getElementById('status-progress');
+	const statusNotice = document.getElementById('status-notice');
+
+	let initializing = true;
+	let statusMode = '';
+
+	function setStatusMode(mode) {
+		if (statusMode === mode || !initializing) {
+			return;
+		}
+		if (mode === 'hidden') {
+			statusOverlay.remove();
+			initializing = false;
+			return;
+		}
+		statusOverlay.style.visibility = 'visible';
+		statusProgress.style.display = mode === 'progress' ? 'block' : 'none';
+		statusNotice.style.display = mode === 'notice' ? 'block' : 'none';
+		statusMode = mode;
+	}
+
+	function setStatusNotice(text) {
+		while (statusNotice.lastChild) {
+			statusNotice.removeChild(statusNotice.lastChild);
+		}
+		const lines = text.split('\n');
+		lines.forEach((line) => {
+			document.getElementById('entry').style.display='none';statusNotice.appendChild(document.createTextNode(line));
+			statusNotice.appendChild(document.createElement('br'));
+		});
+	}
+
+	function displayFailureNotice(err) {
+		console.error(err);
+		phase.hidden=true;
+		if (err instanceof Error) {
+			setStatusNotice('無法載入遊戲，請檢查網路後重新整理。\n'+err.message);
+		} else if (typeof err === 'string') {
+			setStatusNotice(err);
+		} else {
+			setStatusNotice('An unknown error occurred.');
+		}
+		setStatusMode('notice');
+		initializing = false;
+	}
+
+	const missing = Engine.getMissingFeatures({
+		threads: GODOT_THREADS_ENABLED,
+	});
+
+	if (missing.length !== 0) {
+		if (GODOT_CONFIG['serviceWorker'] && GODOT_CONFIG['ensureCrossOriginIsolationHeaders'] && 'serviceWorker' in navigator) {
+			let serviceWorkerRegistrationPromise;
+			try {
+				serviceWorkerRegistrationPromise = navigator.serviceWorker.getRegistration();
+			} catch (err) {
+				serviceWorkerRegistrationPromise = Promise.reject(new Error('Service worker registration failed.'));
+			}
+			// There's a chance that installing the service worker would fix the issue
+			Promise.race([
+				serviceWorkerRegistrationPromise.then((registration) => {
+					if (registration != null) {
+						return Promise.reject(new Error('Service worker already exists.'));
+					}
+					return registration;
+				}).then(() => engine.installServiceWorker()),
+				// For some reason, `getRegistration()` can stall
+				new Promise((resolve) => {
+					setTimeout(() => resolve(), 2000);
+				}),
+			]).then(() => {
+				// Reload if there was no error.
+				window.location.reload();
+			}).catch((err) => {
+				console.error('Error while registering service worker:', err);
+			});
+		} else {
+			// Display the message as usual
+			const missingMsg = 'Error\n這個瀏覽器缺少必要功能，請更新瀏覽器。\n';
+			displayFailureNotice(missingMsg + missing.join('\n'));
+		}
+	} else {
+		setStatusMode('progress');
+		
+        const read = async (url) => {
+            const response = await fetch(url);
+            if (!response.ok) throw new Error('載入中斷，請重新整理。');
+            const assets=new Uint8Array(await response.arrayBuffer());
+            data+=assets.length;report();
+            return assets;
+        };
+        const loadGame = async () => {
+            const [common, update] = await Promise.all([read('estuary.pck'), read('mooring-b2516428.pck')]);
+            const pack = new Uint8Array(20526880);
+            pack.set(update.subarray(0, 112));
+            pack.set(common.subarray(112, 19817824), 112);
+            pack.set(update.subarray(112), 19817824);
+            const checksum = new Uint8Array(await crypto.subtle.digest('SHA-256',pack));
+            const hash = Array.from(checksum, n => n.toString(16).padStart(2,'0')).join('');
+            if (hash !== 'b25164282154b059ea84a7886c4639dc5195f6a1deb5067b93c7a0098ae968a8') throw new Error('遊戲資源尚未同步，請稍後重新整理。');
+            return pack;
+        };
+        Promise.all([engine.init('index'), loadGame()]).then(([, pack]) => {
+            wasm=39514754;report();
+            engine.copyToFS('index.pck', pack);
+            return engine.start({args: ['--main-pack', 'index.pck']});
+        }).then(() => {
+			setStatusMode('hidden');
+		}, displayFailureNotice);
+	}
+}());
+		</script>
+	</body>
+</html>

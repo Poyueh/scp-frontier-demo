@@ -1,0 +1,32 @@
+{
+  "id": "./mooring.html",
+  "name": "SCP Frontier · 燈火港 · 渡橋 v0.0.25",
+  "short_name": "燈火港",
+  "lang": "zh-Hant",
+  "start_url": "./mooring.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "theme_color": "#091620",
+  "background_color": "#091620",
+  "icons": [
+    {
+      "src": "watch-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "watch-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "watch-mask.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

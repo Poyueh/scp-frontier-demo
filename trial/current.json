@@ -1104,6 +1104,50 @@
           "sha256": "0378143c9cdfdf33141deaf91776b5fe4b23dc7d0572a27a21b1437596f4d3bc"
         }
       ]
+    },
+    "mooring.html": {
+      "mode": "file",
+      "sha256": "185e595a4bc7961290eb5f051be7f59fd76f4e38b5e00e5b6bf5cb3f5f4e80b7",
+      "size": 10695,
+      "payloads": [
+        {
+          "path": "payload/mooring-185e595a4bc7961290eb5f05.bin",
+          "sha256": "185e595a4bc7961290eb5f051be7f59fd76f4e38b5e00e5b6bf5cb3f5f4e80b7"
+        }
+      ]
+    },
+    "mooring-b2516428.pck": {
+      "mode": "file",
+      "sha256": "c5f110ea3e4e7b837243b2483150fe9eae70fed5aef9e2647f84a3a49d561e0c",
+      "size": 709168,
+      "payloads": [
+        {
+          "path": "payload/mooring-c5f110ea3e4e7b837243b248.bin",
+          "sha256": "c5f110ea3e4e7b837243b2483150fe9eae70fed5aef9e2647f84a3a49d561e0c"
+        }
+      ]
+    },
+    "mooring-guide.html": {
+      "mode": "file",
+      "sha256": "7309ab7d56254b5d77e30c45998f3e966eccee27abf89bf11ba347d6763abd32",
+      "size": 9293,
+      "payloads": [
+        {
+          "path": "payload/mooring-7309ab7d56254b5d77e30c45.bin",
+          "sha256": "7309ab7d56254b5d77e30c45998f3e966eccee27abf89bf11ba347d6763abd32"
+        }
+      ]
+    },
+    "mooring-app.json": {
+      "mode": "file",
+      "sha256": "4457a682831ab168c4fae2792d955d614073850b1ecc273bfe15820dce6e9649",
+      "size": 684,
+      "payloads": [
+        {
+          "path": "payload/mooring-4457a682831ab168c4fae279.bin",
+          "sha256": "4457a682831ab168c4fae2792d955d614073850b1ecc273bfe15820dce6e9649"
+        }
+      ]
     }
   }
 }
