@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/png" sizes="16x16" href="watch-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="watch-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="watch-180.png">
+<meta name="theme-color" content="#071922">
+<title>第九水閘 · 燈火港 v0.0.24｜手機與電腦操作</title>
+<style>
+:root{color-scheme:dark;--gold:#efbb75;--chalk:#fff1d2;--jade:#81ead1;--thin:#42565b}
+*{box-sizing:border-box}
+body{background:radial-gradient(ellipse at 60% 0,#213c42 0,transparent 620px),#08141d;color:#e4eade;font:16px/1.72 system-ui,"PingFang TC",sans-serif;margin:0 auto;padding:clamp(18px,4vh,64px) 5vw 48px;max-width:850px}
+header{position:relative;background:repeating-linear-gradient(0deg,#10242c 0 2px,#12262d 2px 4px);border:1px solid #c49460;outline:2px solid #040e14;outline-offset:2px;padding:clamp(14px,3.6vw,32px);box-shadow:inset 0 0 0 3px #091620,0 5px #050c13}
+header:before,header:after{position:absolute;top:6px;content:"";width:4px;height:4px;background:var(--gold);box-shadow:0 2px #543920}
+header:before{left:6px}header:after{right:6px}
+img{width:clamp(47px,13vw,78px);height:auto;float:right;image-rendering:pixelated;margin-left:8px}
+h1,h2,h3{color:var(--chalk);line-height:1.35;margin:.32em 0}h1{font-size:clamp(24px,5.4vw,36px);letter-spacing:.08em}
+h2{font-size:21px;margin-top:1.55em;letter-spacing:.05em}small{color:var(--gold);font:600 clamp(11px,2.2vw,14px) ui-monospace,monospace;letter-spacing:.08em}
+a{color:var(--jade);text-underline-offset:.22em;text-decoration-color:#40786f}a:hover,a:focus-visible{color:var(--chalk)}
+nav{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:1.15rem}
+nav a{display:inline-block;border:1px solid #699791;background:#122e34;padding:9px 16px;text-decoration:none;font-weight:700;box-shadow:0 3px #08121a}
+nav a.play{color:#172124;background:var(--gold);border-color:#ffdfaa}
+p{margin:.54em 0}strong{color:var(--chalk)}
+ol{list-style:none;padding:0;margin:1rem 0 1.4rem;counter-reset:line}
+li{counter-increment:line;position:relative;padding:10px 0 12px 52px;border-top:1px solid var(--thin)}
+li:before{content:counter(line,decimal-leading-zero);font:700 17px monospace;position:absolute;left:0;top:15px;border:1px solid #a38051;padding:5px 7px;color:var(--gold);background:#15242a}
+li h3{font-size:18px;color:var(--gold)}li p{margin:.28em 0}
+details{border-top:1px solid var(--thin);padding:.6em 0}summary{font-weight:700;color:var(--jade);cursor:pointer;padding:.5em 0}
+footer{border-top:1px solid #9d7952;padding-top:1.25em;margin-top:2em;font-size:14px;color:#b7c7c9}
+@media (max-height:450px){body{padding-block:12px}header{padding:16px 22px}h1{font-size:24px}img{width:60px}nav{margin-top:.7rem}}
+@media(max-width:385px){nav a{font-size:15px;padding:9px}li{padding-left:45px}}
+</style>
+<header><img src="watch-192.png" width="78" height="78" alt="">
+<small>SCP FRONTIER　/　v0.0.24</small><h1>第九水閘・燈火港</h1>
+<p>白天帶居民往外開路，入夜讓他們守住水閘。撐過三夜，聚落就能繼續擴張。</p>
+<nav><a class="play" href="quay.html">從第一天玩</a><a href="quay.html?watch=4">第四天接班</a></nav>
+</header>
+<main>
+<h2>橫拖走路，從工車拖出建築</h2>
+<ol>
+<li><h3>今晚要救人，還是保住門栓？</h3><p>從空白處往右拖，推到窗亮就放手。燈車留在亮窗一側直到入夜，明早有兩人能幫忙，但會少一根門栓。入夜前退回門梁，能保住兩根門栓，明早只有一人。</p></li>
+<li><h3>天亮後，從車上挑一棟建築</h3><p>按住<strong>工場</strong>或<strong>哨樓</strong>往左右拖。拖著不放就會繼續走。看見地基後放手，居民就會去蓋。想撤回就拖回車轍。紅叉表示這裡不能蓋，放手不會用掉人手。</p></li>
+<li><h3>看哪邊需要幫忙</h3><p>工場往外鋪路，每晚備兩塊護板擋蟹。哨樓攔飛蛾，蓋在民宅外側才能先攔住牠們。守住亮窗，隔天能多一位幫手。你可以先去另一岸，不必站著等工人。</p></li>
+</ol>
+<details><summary>工車和建築上方的架子有什麼差別？</summary>
+<p>從下排工車拖出建築會派一位待命居民。走到建築旁從上排拖，會調走在那裡工作的人。放手後舊址立即停工，可以把人調回原址復工。</p>
+<p>上方的「居民」是總人數，「待命」是還能派出去的人數。入夜後右邊改顯示閘槍剩幾發。地圖上的小三角是你的位置，巡到兩岸就能看見當晚來襲的飛蛾與蟹。</p></details>
+<details><summary>往外走，怎麼開渡口、通車和收容？</summary>
+<p>工場鋪到避難艇時，有人會自己上岸。紫光那一岸鋪到第二段，居民會自動收容這一局的異常，能力會幫你施工或守夜。</p>
+<p>河岸鋪完三段，保留同岸一間工場，再拖工場到淺灘就能建渡口。第一船木料到岸後，往前走就能過河。渡工會繼續鋪路、運回護板。</p>
+<p>鐵路岸鋪好一段，工場繼續運轉，巡防車就能帶一發閘槍守內街。第四夜起守好通車的鐵路街，有機會補回一根門栓，每局一次。</p></details>
+<details><summary>四人都在忙，還能招師徒嗎？</summary>
+<p>可以。走近雙尾旗，從下排拖出建築，放在有效空地。師徒兩人會一起加入，師傅開工，搭檔待命。師傅能開作坊，搭檔能蓋工場或立哨。只路過、點一下或取消都不會招人。</p>
+<p>紅被屋在外海飛蛾的路上。想接回屋裡的住戶，除了把哨樓建在來襲方向，還得留渡工接人。若飛蛾改從內灣出發，太遠的外哨就會錯過。哨樓在陸上有兩發，在棧道上有三發。</p></details>
+<details><summary>鹽戶和車匠到岸，為什麼人數沒變？</summary>
+<p>船和火車接來的是等你招募的人家。河岸的網坊接鹽戶，鐵路岸的枕木坊接車匠。同岸工場供板，首批貨要合做八秒。保住供應到隔晨，鐵路也要通車，走近新旗再派工才會加入。</p>
+<p>每坊每天用一塊板。現成屋架可把施工縮短到兩秒，仍要等工人走到。街道延伸、客戶入戶後，留下屋架可在入夜增添攤位。停供會暫停接人和市集，居民和已蓋的街道仍在。</p></details>
+<details><summary>電腦操作、暫停和重開</summary>
+<p>滑鼠按住左右拖動，或用 A、D 和方向鍵移動，按住 Shift 快跑。派工用滑鼠從工車拖出建築。右上角或 Esc 暫停，暫停時把重開拉桿拖到底再放手，才會另開新局。</p>
+<p>前三夜失守須重來。守過三夜之後，失守可左右橫拖回到當天清晨。<strong>關頁或重新整理會清除本局進度。</strong></p></details>
+<p><a href="quay.html?seed=20738">從頭玩第四天接班的地圖</a>　<a href="borough.html">上一版燈火港</a></p>
+</main>
+<footer>© 2026 Poyueh · <a href="https://github.com/Poyueh/scp-frontier-demo">SCP Frontier</a>。本次改編重繪港區介面，加入派工預覽與居民回報。三種收容物是本作原創設定。世界觀源自 <a href="https://scp-wiki.wikidot.com/">SCP Wiki 及其作者</a>，為非官方衍生作品。肩章改編自 far2、Aelanna 及 SCP Wiki 團隊的<a href="https://scp-wiki.wikidot.com/art:foundation-icons">基金會標誌</a>。遊戲、圖示及手冊依 <a href="CC-BY-SA-3.0.txt">CC BY-SA 3.0</a> 分享，獨立授權元件除外。<br>
+<a href="LICENSE.txt">授權說明</a>　<a href="credits.html">製作與出處</a>　<a href="GODOT-NOTICES.txt">Godot</a>　<a href="FONT-LICENSES.txt">字型</a></footer>
+</html>
+
+

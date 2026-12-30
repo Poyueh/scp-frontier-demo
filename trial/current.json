@@ -1060,6 +1060,50 @@
           "sha256": "947ddf67d39753b5bf0b9ca3c5da29798b9863d613d7ae1b1ac75da57e5e6b85"
         }
       ]
+    },
+    "quay.html": {
+      "mode": "file",
+      "sha256": "7cbb7fbfcf4c77607d11da328124e813d212b6cc1f54d46d54c667ac1bd656fc",
+      "size": 10512,
+      "payloads": [
+        {
+          "path": "payload/quay-7cbb7fbfcf4c77607d11da32.bin",
+          "sha256": "7cbb7fbfcf4c77607d11da328124e813d212b6cc1f54d46d54c667ac1bd656fc"
+        }
+      ]
+    },
+    "quay-a88a7ae3.pck": {
+      "mode": "file",
+      "sha256": "7dd8e22f1fc33d155c14c3b1f0d6bd94473a4e4328aef5a1c1c959b5591e1518",
+      "size": 679360,
+      "payloads": [
+        {
+          "path": "payload/quay-7dd8e22f1fc33d155c14c3b1.bin",
+          "sha256": "7dd8e22f1fc33d155c14c3b1f0d6bd94473a4e4328aef5a1c1c959b5591e1518"
+        }
+      ]
+    },
+    "quay-guide.html": {
+      "mode": "file",
+      "sha256": "51bf6d0680b19409af481890d29302e9addc4d932315b38f31f6d08689d92178",
+      "size": 7758,
+      "payloads": [
+        {
+          "path": "payload/quay-51bf6d0680b19409af481890.bin",
+          "sha256": "51bf6d0680b19409af481890d29302e9addc4d932315b38f31f6d08689d92178"
+        }
+      ]
+    },
+    "quay-app.json": {
+      "mode": "file",
+      "sha256": "0378143c9cdfdf33141deaf91776b5fe4b23dc7d0572a27a21b1437596f4d3bc",
+      "size": 668,
+      "payloads": [
+        {
+          "path": "payload/quay-0378143c9cdfdf33141deaf9.bin",
+          "sha256": "0378143c9cdfdf33141deaf91776b5fe4b23dc7d0572a27a21b1437596f4d3bc"
+        }
+      ]
     }
   }
 }
