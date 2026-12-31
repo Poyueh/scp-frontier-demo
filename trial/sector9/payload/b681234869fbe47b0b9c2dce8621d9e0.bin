@@ -1,0 +1,10 @@
+{
+  "version": "0.0.27",
+  "build": "r556-echo",
+  "mix": 3,
+  "edition": "demo",
+  "sha256": "87ea8425e5e223f12cc371590663607b17ea5216e8f735cb485a7a1ce75d4775",
+  "loader": 3,
+  "classic_sha256": "4a7d649d81f9d5b2c3f18074bf87162bca64992a93cf0993a3a5bf719d9a86af",
+  "bytes": 38356340
+}

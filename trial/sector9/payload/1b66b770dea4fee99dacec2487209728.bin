@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>第九水閘 · SCP Frontier</title>
+<style>
+:root{color-scheme:dark;--gold:#f5ce89;--pale:#e6edda;--cool:#91e9da;--edge:#36545c}
+*{box-sizing:border-box}body{margin:0;background:#09151e;color:var(--pale);font:16px/1.56 system-ui,"PingFang TC","Microsoft JhengHei",sans-serif}
+main{max-width:1140px;margin:auto;padding:clamp(12px,2vw,26px)}
+h1,h2,p{margin:0}h1{font-size:clamp(19px,2.3vw,27px);color:var(--gold);line-height:1.24;letter-spacing:.025em}h2{font-size:17px;line-height:1.32;color:var(--gold)}
+.lead{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:0 0 14px}.lead span{padding-left:12px;border-left:1px solid #496369;color:#bdcfce;font-size:14px;max-width:75%}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(4,minmax(0,1fr))}
+article{overflow:hidden;background:linear-gradient(152deg,#19333f,#0e202a);box-shadow:inset 0 0 0 1px #31545d;border-bottom:2px solid #486268}
+figure{position:relative;height:142px;overflow:hidden;margin:1px 1px 0;isolation:isolate;background:#0a1c26}
+figure img{position:absolute;width:844px;height:390px;image-rendering:pixelated;top:-128px;left:min(-78px,calc(50% - var(--focus)));max-width:none}
+figure span{position:absolute;bottom:0;left:0;padding:1px 9px 2px;background:#09202cf0;border-top:1px solid #52717c;border-right:1px solid #52717c;font:600 13px/1.6 ui-monospace,monospace;color:var(--cool)}
+article div{padding:13px}article p{font-size:15px;margin-top:6px;color:#d2e1dd}
+dl{display:grid;grid-template-columns:135px 1fr;margin:16px 0 0;font-size:15px;gap:0 12px}dt,dd{margin:0;padding:10px 0;border-top:1px solid var(--edge)}dt{font-weight:650;color:var(--cool)}
+footer{padding-top:18px;color:#92aeb2;font-size:13px}a{color:var(--gold);text-underline-offset:3px}a:focus-visible{outline:2px solid var(--cool)}
+@media(max-width:985px){.grid{grid-template-columns:1fr 1fr}figure{height:134px}figure img{top:-135px}article div{padding:10px 12px}.lead{gap:6px}.lead span{max-width:100%}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.lead span{padding:0;border:0}dl{display:block}dt{padding-bottom:0}dd{padding-top:4px;border:0}}
+</style>
+</head>
+<body>
+<main id="field-book" data-version="v0.0.27 · ECHO">
+<div class="field-edition" hidden></div>
+<div class="lead"><h1></h1><span></span></div>
+<section class="grid"></section>
+<dl></dl>
+<footer>SCP Frontier · Poyueh　<a href="LICENSE.txt" target="_blank" rel="noopener">CC BY-SA 3.0</a>　<a href="GODOT-NOTICES.txt" target="_blank" rel="noopener">Godot</a>　<a href="FONT-LICENSES.txt" target="_blank" rel="noopener">Noto</a></footer>
+</main>
+<script>
+const pages={
+zh_TW:{
+lang:"zh-Hant",name:"第九水閘",heading:"第九水閘  /  殘響",lead:"廣播在冒用你的聲音。先替前哨通電，別替它開門。",
+steps:[
+["刷卡通電","免費","走到閃電標記的讀卡機旁。往下滑或按 E，等紅燈轉綠。你有 8 點補給。"],
+["配發工具箱","2 點","在工程站下滑按住或長按 E，投滿兩格。一名居民會自行領取工具箱，你可以先去巡岸。"],
+["選一岸清障","1 點","在廢機組旁委託清障。工程員拆完後，靠近他收回 2 點。第一次完工，無人機會封存借聲者的殘響。"],
+["把防線往外推","1 點","在空出的地基築牆。廣播桿會把同岸外圍最近的待援者引來。靠近他再付 1 點，就能招募。"]],
+rows:[
+["今晚守哪岸","每天最先清完的工地會接通廣播。入夜後，該岸第一隻逼近防線的普通異變體會回頭追聲一次。另一岸得靠你和守軍。"],
+["隔天換岸","想改守西岸，就讓西岸先完工。夜裡完工要到清晨才接通。沒有新工地就沿用原岸。殘響只是一段錄音，借聲者仍在外面。"],
+["外勤與補給","外勤員白天回收失聯訊標，夜裡持槍警戒。靠近他們接收補給。投滿所有格子才成交，中途停手可回原地取回。"],
+["手機","左右拖曳移動，拉遠按住衝刺。下滑交付，點右下角開槍。取得電磁脈衝後，雙指上滑可打斷敵人蓄勢。"],
+["電腦","用 A、D 或方向鍵移動。同方向連按兩次並按住衝刺。E 交付，長按連續投入。J 或滑鼠左鍵射擊，K 放出電磁脈衝。"],
+["存檔","左上選單或 Esc 可暫停、查地圖及存檔。回到同一裝置、同一瀏覽器繼續。"]]},
+zh_CN:{
+lang:"zh-Hans",name:"第九水闸",heading:"第九水闸  /  残响",lead:"广播在冒用你的声音。先给前哨通电，别替它开门。",
+steps:[
+["刷卡通电","免费","走到闪电标记的读卡器旁。下滑或按 E，等红灯转绿。你有 8 点补给。"],
+["配发工具箱","2 点","在工程站下滑按住或长按 E，投满两格。一名居民会自行领取工具箱，你可以先去巡岸。"],
+["选一岸清障","1 点","在废机组旁委托清障。工程员拆完后，靠近他收回 2 点。首次完工，无人机会封存借声者的残响。"],
+["把防线往外推","1 点","在空出的地基筑墙。广播杆会把同岸外围最近的待援者引来。靠近他再付 1 点就能招募。"]],
+rows:[
+["今晚守哪岸","每天最先清完的工地会接通广播。入夜后，该岸第一只逼近防线的普通异变体会回头追声一次。另一岸得靠你和守军。"],
+["隔天换岸","想改守西岸，就让西岸先完工。夜里完工要到清晨才接通。没有新工地就沿用原岸。残响只是一段录音，借声者仍在外面。"],
+["外勤与补给","外勤员白天回收失联信标，夜里持枪警戒。靠近他们接收补给。投满所有格子才成交，中途停手可回原地取回。"],
+["手机","左右拖动移动，拉远按住冲刺。下滑交付，点右下角开枪。取得电磁脉冲后，双指上滑可打断敌人蓄势。"],
+["电脑","用 A、D 或方向键移动。同方向连按两次并按住冲刺。E 交付，长按连续投入。J 或鼠标左键射击，K 释放电磁脉冲。"],
+["存档","左上菜单或 Esc 可暂停、查看地图及存档。回到同一设备、同一浏览器继续。"]]},
+en:{
+lang:"en",name:"Floodgate 09",heading:"Floodgate 09  /  Echo",lead:"The PA is using your voice. Restore power. Keep the gate closed.",
+steps:[
+["Scan your badge","Free","Find the reader under the lightning bolt. Swipe down or press E. The lamp turns green. You start with 8 supply points."],
+["Issue a toolbox","2 points","At Engineering, hold your downward swipe or hold E to fill both slots. A resident takes the toolbox while you scout."],
+["Pick a bank","1 point","Order the wreck cleared. Collect 2 points from the engineer after the job. At the first clearance your drone contains an echo of the stolen voice."],
+["Extend the line","1 point","Build a wall on the exposed footing. The speaker calls the nearest available survivor beyond the site on that bank. Pay 1 to recruit them."]],
+rows:[
+["Night watch","The first site cleared each day links its bank to the PA. At night the first ordinary intruder near that front turns to follow the voice once. The other bank needs guards."],
+["Switch banks","Clear the west bank first tomorrow to cover it instead. Overnight jobs link at dawn. With no new job the link holds. The Echo Thief itself is still at large."],
+["Field operations","Agents recover lost beacons by day and guard the line by night. Approach to collect supplies. Fill every slot to confirm an order. Recover partial payments on site."],
+["Touch","Drag left or right to move. Drag farther and hold to sprint. Swipe down to pay. Tap the sidearm to shoot. Once equipped, swipe up with two fingers to fire an EMP."],
+["Desktop","Move with A and D or the arrow keys. Double-tap and hold a direction to sprint. Hold E to pay. Press J or left-click to shoot. Use K for EMP."],
+["Save","The upper-left menu or Esc pauses play and opens the map and save options. Resume on this device in the same browser."]]}
+}
+const key=new URLSearchParams(location.search).get("lang")||"zh_TW"
+const p=Object.hasOwn(pages,key)?pages[key]:pages.en
+document.documentElement.lang=p.lang
+document.title="SCP Frontier · "+p.name
+document.querySelector(".field-edition").textContent=p.name
+document.querySelector("h1").textContent=p.heading
+document.querySelector(".lead span").textContent=p.lead
+function item(parent,tag,text){
+ const node=document.createElement(tag)
+ if(text)node.textContent=text
+ parent.append(node)
+ return node
+}
+p.steps.forEach(([name,cost,description],i)=>{
+ const a=item(document.querySelector(".grid"),"article")
+ const figure=item(a,"figure")
+ const img=item(figure,"img")
+ img.alt=name
+ img.src="radio-"+["at","tools","near","built"][i]+".png"
+ img.style.setProperty("--focus",[251,274,289,308][i]+"px")
+ item(figure,"span","0"+(i+1)+"  /  "+cost)
+ const box=item(a,"div")
+ item(box,"h2",name)
+ item(box,"p",description)
+})
+for(const [name,content] of p.rows){const dl=document.querySelector("dl");item(dl,"dt",name);item(dl,"dd",content)}
+document.addEventListener("ck-guide-enter",()=>scrollTo(0,0))
+</script>
+</body>
+</html>
