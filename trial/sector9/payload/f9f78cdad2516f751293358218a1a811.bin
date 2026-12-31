@@ -1,0 +1,10 @@
+{
+  "version": "0.0.26",
+  "build": "r556",
+  "mix": 2,
+  "edition": "demo",
+  "sha256": "a70b1f9bb57eff4c7b253aff530c16f5f2dc3597978c40cca4253efc5b72df4c",
+  "loader": 3,
+  "classic_sha256": "4a7d649d81f9d5b2c3f18074bf87162bca64992a93cf0993a3a5bf719d9a86af",
+  "bytes": 38185460
+}
