@@ -1,0 +1,379 @@
+{
+  "format": 1,
+  "version": "0.0.26",
+  "baseline_repository": "Poyueh/scp-frontier-demo",
+  "baseline_tag": "v0.0.16",
+  "baseline_archive": {
+    "name": "SCP-Frontier-Web-0.0.16.zip",
+    "size": 44388088,
+    "sha256": "c0b4997848b3cd478bc21d04c89bb245d85aa24378e6222008daf6fac2a8546b"
+  },
+  "baseline_files": {
+    "CC-BY-SA-3.0.txt": "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f",
+    "DEJAVU-LICENSE.txt": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+    "FONT-LICENSES.txt": "514c13518ff2d44517f47c700d7137a8699977f3207be38092a154ebd217f7d4",
+    "GODOT-NOTICES.txt": "3ffe1d3b19a3e2bcdeb9e0607046170d610c0016403534a3eeb720166b2d690c",
+    "LICENSE.txt": "c358936fe7116c8acd933217c4cf8e6a5305ba3a033961def13f32fd2bdab399",
+    "README.txt": "596c39dff0c3841d5ab23863ab5bd7fcb3501f15ff52cd6da24d445e7d05b57c",
+    "credits.html": "a224f2715a8e53aca26cbd3c9fdf438f1b8d004c682e675ed1354cdbce2b9f8a",
+    "frame-pacing.js": "4e97ca8b7351c5c0b1576e49590eed3d5c94056ec26eeeb3995b79aa2d9b8ef0",
+    "fullscreen.js": "d09585acd74c5a0d598dcf9773d701185fad7e84b9d372ca581db07ad87ade32",
+    "guide-reader.css": "ef1b454dda28e6ddc8752566f1db78b5f305859365dad63f8c427d0f886d0056",
+    "guide-reader.js": "120e10c1f9922f569cf5904b93ec217ff9341b867a1118c41240266dffa8e6f5",
+    "guide.html": "0f2c2c6b15192fcae5dd1c17c348c6e614c1cd33491e14e9d5799768736f46b4",
+    "index-v0.0.16.pck": "cf0164f6458e094a35ca49331db01ad6b9bdf2a15daf19e23fac07c0bd1f6d27",
+    "index.apple-touch-icon.png": "8b27baa71165048c2755ac552c56747af770c0c404a33c2de5894a3ee8c99818",
+    "index.audio.position.worklet.js": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8",
+    "index.audio.worklet.js": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3",
+    "index.html": "7de8f369f6380a49099cc1ce6eca363efb2f92fd6719e38152b12a4d12222973",
+    "index.icon.png": "de594d7f200721789d3d43c5bbeb633fbd8ca8cb11bc0bab69b88e361582470e",
+    "index.js": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba",
+    "index.png": "1d6f02efc53ad765123b93c78956d21e1a875d48cc4f1608c2ef4967a06242b8",
+    "index.wasm": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0",
+    "loading-illustration.css": "2640082ea303c7cc6923136e73a52d7211ba85aaa14ffb9af1071dff082c1d62",
+    "orientation.css": "804cf01b26b54d07555998aaa401973ab487718c09a82e6f88bcea13af5e0baa",
+    "orientation.js": "fd72fabc4cca096d00b1e5125442c7fc34621ec3f49da3de9369ce83642e9523",
+    "phone-display.js": "d7a4c88afedaa4d3f04138309a91ad2ddae059c11a99a1db10316667c174460f",
+    "social/scp-frontier-brand.png": "aecb68975af10e993670b8793ec615643db0d8c100594f5077cc4054455a9952",
+    "spec/index.html": "2cf521738281f0d811945749cb6557d37b01e6bb43149fd75d371547d68883a9",
+    "spec/manifest.json": "747d21005c0105d5a30bcfba60259699b0cb3db0fafdf263d816763eb2759826",
+    "spec/reader.js": "6cc33a6ae719d50267acced5b925c88847b45550adfa92b61b9200a10fec7a4d",
+    "spec/style.css": "db898ef6d830f3adb0dd712ae7f57c6148a9ed2d2a5a002dd0a0b26ad89d30ef",
+    "touch-guard.css": "4521dadc9ae7fa48b7220e1062a7c546a3736ee92b58f9b7a54e8426f6d308d8",
+    "touch-guard.js": "dc541ee252d0382ede2dff3d2ae1c5da503bf9ce80c428689052fd8a9f92979e"
+  },
+  "files": {
+    "CC-BY-SA-3.0.txt": {
+      "mode": "keep",
+      "size": 22240,
+      "sha256": "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f"
+    },
+    "FONT-LICENSES.txt": {
+      "mode": "keep",
+      "size": 12507,
+      "sha256": "514c13518ff2d44517f47c700d7137a8699977f3207be38092a154ebd217f7d4"
+    },
+    "GODOT-NOTICES.txt": {
+      "mode": "keep",
+      "size": 98267,
+      "sha256": "3ffe1d3b19a3e2bcdeb9e0607046170d610c0016403534a3eeb720166b2d690c"
+    },
+    "LICENSE.txt": {
+      "mode": "file",
+      "size": 2371,
+      "sha256": "93cbda6a9ed8f8df474078f0d8867e1ed052ffc7ea5ad2d2e6598a18a7e1edcc",
+      "payloads": [
+        {
+          "path": "payload/93cbda6a9ed8f8df474078f0d8867e1e.bin",
+          "sha256": "93cbda6a9ed8f8df474078f0d8867e1ed052ffc7ea5ad2d2e6598a18a7e1edcc"
+        }
+      ]
+    },
+    "build-info.json": {
+      "mode": "file",
+      "size": 157,
+      "sha256": "6026f46f4105467c537794227cdf5b5dfb98a16b309f44cc175cbd5a07aab451",
+      "payloads": [
+        {
+          "path": "payload/6026f46f4105467c537794227cdf5b5d.bin",
+          "sha256": "6026f46f4105467c537794227cdf5b5dfb98a16b309f44cc175cbd5a07aab451"
+        }
+      ]
+    },
+    "credits.html": {
+      "mode": "file",
+      "size": 818,
+      "sha256": "b6e3686eaba75717eafb8ce10cdf37d2c29439f2c5972976b5be933c3a1f0c81",
+      "payloads": [
+        {
+          "path": "payload/b6e3686eaba75717eafb8ce10cdf37d2.bin",
+          "sha256": "b6e3686eaba75717eafb8ce10cdf37d2c29439f2c5972976b5be933c3a1f0c81"
+        }
+      ]
+    },
+    "field-at.png": {
+      "mode": "file",
+      "size": 480574,
+      "sha256": "d925362d6ab71c8922bc18bd863bd897ce0ded4942e3284d0b01b50800d51dd7",
+      "payloads": [
+        {
+          "path": "payload/d925362d6ab71c8922bc18bd863bd897.bin",
+          "sha256": "d925362d6ab71c8922bc18bd863bd897ce0ded4942e3284d0b01b50800d51dd7"
+        }
+      ]
+    },
+    "field-built.png": {
+      "mode": "file",
+      "size": 467805,
+      "sha256": "0d102b9787eaa301aa81c5df3243237b1891717d005f365627834806c66e4d6a",
+      "payloads": [
+        {
+          "path": "payload/0d102b9787eaa301aa81c5df3243237b.bin",
+          "sha256": "0d102b9787eaa301aa81c5df3243237b1891717d005f365627834806c66e4d6a"
+        }
+      ]
+    },
+    "field-near.png": {
+      "mode": "file",
+      "size": 453511,
+      "sha256": "d03dfd43add5dd9eef5d951da84121386bf77f3f7f8febad9cd5c7411e0c55f0",
+      "payloads": [
+        {
+          "path": "payload/d03dfd43add5dd9eef5d951da8412138.bin",
+          "sha256": "d03dfd43add5dd9eef5d951da84121386bf77f3f7f8febad9cd5c7411e0c55f0"
+        }
+      ]
+    },
+    "field-tools.png": {
+      "mode": "file",
+      "size": 454454,
+      "sha256": "0e8087fb7c4a422b90153fd6ff9cb6a79c586056ea7db833379e529a20739e15",
+      "payloads": [
+        {
+          "path": "payload/0e8087fb7c4a422b90153fd6ff9cb6a7.bin",
+          "sha256": "0e8087fb7c4a422b90153fd6ff9cb6a79c586056ea7db833379e529a20739e15"
+        }
+      ]
+    },
+    "frame-pacing.js": {
+      "mode": "file",
+      "size": 848,
+      "sha256": "6cca948c379080fc1a56d5644904629c2ec606e2e06f8662ad7aff93ec3f2e1e",
+      "payloads": [
+        {
+          "path": "payload/6cca948c379080fc1a56d5644904629c.bin",
+          "sha256": "6cca948c379080fc1a56d5644904629c2ec606e2e06f8662ad7aff93ec3f2e1e"
+        }
+      ]
+    },
+    "fullscreen.js": {
+      "mode": "keep",
+      "size": 1000,
+      "sha256": "d09585acd74c5a0d598dcf9773d701185fad7e84b9d372ca581db07ad87ade32"
+    },
+    "guide-reader.css": {
+      "mode": "file",
+      "size": 2690,
+      "sha256": "e3f5e757c85641638a83ef57ad0593dae4b2cedc5a1d7b06d7da0daf0c77484f",
+      "payloads": [
+        {
+          "path": "payload/e3f5e757c85641638a83ef57ad0593da.bin",
+          "sha256": "e3f5e757c85641638a83ef57ad0593dae4b2cedc5a1d7b06d7da0daf0c77484f"
+        }
+      ]
+    },
+    "guide-reader.js": {
+      "mode": "file",
+      "size": 5637,
+      "sha256": "bfe29c563777841f48f403d5e88f33ed81ad81563cab84838c7e04afe041eb0e",
+      "payloads": [
+        {
+          "path": "payload/bfe29c563777841f48f403d5e88f33ed.bin",
+          "sha256": "bfe29c563777841f48f403d5e88f33ed81ad81563cab84838c7e04afe041eb0e"
+        }
+      ]
+    },
+    "guide.html": {
+      "mode": "file",
+      "size": 8768,
+      "sha256": "b0e7aae5295f1a6618f17472d1affdf4c72f0c0c83f7178a589f3f10b8a87c91",
+      "payloads": [
+        {
+          "path": "payload/b0e7aae5295f1a6618f17472d1affdf4.bin",
+          "sha256": "b0e7aae5295f1a6618f17472d1affdf4c72f0c0c83f7178a589f3f10b8a87c91"
+        }
+      ]
+    },
+    "index.apple-touch-icon.png": {
+      "mode": "file",
+      "size": 9321,
+      "sha256": "90694f978a2dcf474079bf1d07e0e7e11a1de610ad78de14a5535f3a57b44d21",
+      "payloads": [
+        {
+          "path": "payload/90694f978a2dcf474079bf1d07e0e7e1.bin",
+          "sha256": "90694f978a2dcf474079bf1d07e0e7e11a1de610ad78de14a5535f3a57b44d21"
+        }
+      ]
+    },
+    "index.audio.position.worklet.js": {
+      "mode": "keep",
+      "size": 2973,
+      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+    },
+    "index.audio.worklet.js": {
+      "mode": "keep",
+      "size": 7298,
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+    },
+    "index.html": {
+      "mode": "file",
+      "size": 6882,
+      "sha256": "c9e14a114d462ef9ac73445dc27622250a83aa4c7869405c4c6453aaee771743",
+      "payloads": [
+        {
+          "path": "payload/c9e14a114d462ef9ac73445dc2762225.bin",
+          "sha256": "c9e14a114d462ef9ac73445dc27622250a83aa4c7869405c4c6453aaee771743"
+        }
+      ]
+    },
+    "index.icon.png": {
+      "mode": "file",
+      "size": 2974,
+      "sha256": "83338926eafbed827abdd336bd8e6a53148d62ba8c8a651590bea3e730920446",
+      "payloads": [
+        {
+          "path": "payload/83338926eafbed827abdd336bd8e6a53.bin",
+          "sha256": "83338926eafbed827abdd336bd8e6a53148d62ba8c8a651590bea3e730920446"
+        }
+      ]
+    },
+    "index.js": {
+      "mode": "file",
+      "size": 280531,
+      "sha256": "a283c9d0d128ef5aa786248f8de369e65c856fd8e3ad6c430dd568c4da0f632d",
+      "payloads": [
+        {
+          "path": "payload/a283c9d0d128ef5aa786248f8de369e6.bin",
+          "sha256": "a283c9d0d128ef5aa786248f8de369e65c856fd8e3ad6c430dd568c4da0f632d"
+        }
+      ]
+    },
+    "index.pck": {
+      "mode": "file",
+      "size": 90804968,
+      "sha256": "51fadccd89afb18b62d57a9d935ad1edd520aba5a686836a5469596fe551168d",
+      "payloads": [
+        {
+          "path": "payload/e7f7e0063bd1e37523613e7a0ae4e902.bin",
+          "sha256": "e7f7e0063bd1e37523613e7a0ae4e9026ce192d1e71e900048fb0c1cdd0786c6"
+        },
+        {
+          "path": "payload/5ea7be9850eb11e6069ca1c1ede97868.bin",
+          "sha256": "5ea7be9850eb11e6069ca1c1ede9786873943d47e9f7cf3b4775302a198e3273"
+        },
+        {
+          "path": "payload/1264cbcd2453e6662d0bf3250692e277.bin",
+          "sha256": "1264cbcd2453e6662d0bf3250692e2770c9961639ea84df9ecea52a768fce044"
+        },
+        {
+          "path": "payload/e0fa80a4194e7eee78ccc4c279808b6e.bin",
+          "sha256": "e0fa80a4194e7eee78ccc4c279808b6e8fdc27929ea4af1fbac7571bde922320"
+        },
+        {
+          "path": "payload/c0bb6ebf2188536d9785fc0b2fee96e9.bin",
+          "sha256": "c0bb6ebf2188536d9785fc0b2fee96e9f3bc15d2dc501cb783243bb05127f76c"
+        },
+        {
+          "path": "payload/0a84ff1d8ae84f5f518f9eae777bfdb3.bin",
+          "sha256": "0a84ff1d8ae84f5f518f9eae777bfdb3fd65bab5d8fc5b4e8562399e6c005e3d"
+        },
+        {
+          "path": "payload/3c98b46a610ed68b5b00c99da4fd6c1b.bin",
+          "sha256": "3c98b46a610ed68b5b00c99da4fd6c1bf9526ecec834acd35fae2385cce84dcf"
+        },
+        {
+          "path": "payload/389e67c349611723b73ad50c1ff318d8.bin",
+          "sha256": "389e67c349611723b73ad50c1ff318d882b7be28697f8b6117155d60407d128d"
+        }
+      ]
+    },
+    "index.png": {
+      "mode": "file",
+      "size": 2974,
+      "sha256": "83338926eafbed827abdd336bd8e6a53148d62ba8c8a651590bea3e730920446",
+      "payloads": [
+        {
+          "path": "payload/83338926eafbed827abdd336bd8e6a53.bin",
+          "sha256": "83338926eafbed827abdd336bd8e6a53148d62ba8c8a651590bea3e730920446"
+        }
+      ]
+    },
+    "index.wasm": {
+      "mode": "keep",
+      "size": 39514754,
+      "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
+    },
+    "loading-illustration.css": {
+      "mode": "file",
+      "size": 1922,
+      "sha256": "6196a92e610def6132cd4b5f11bbb474b2816c613d4f78ab1a7a3a8e4f3fd3c5",
+      "payloads": [
+        {
+          "path": "payload/6196a92e610def6132cd4b5f11bbb474.bin",
+          "sha256": "6196a92e610def6132cd4b5f11bbb474b2816c613d4f78ab1a7a3a8e4f3fd3c5"
+        }
+      ]
+    },
+    "orientation.css": {
+      "mode": "file",
+      "size": 4936,
+      "sha256": "dc127b92e051d622f6eb26342814df393652f15b28c83c56754701cb1d8852ed",
+      "payloads": [
+        {
+          "path": "payload/dc127b92e051d622f6eb26342814df39.bin",
+          "sha256": "dc127b92e051d622f6eb26342814df393652f15b28c83c56754701cb1d8852ed"
+        }
+      ]
+    },
+    "orientation.js": {
+      "mode": "file",
+      "size": 6314,
+      "sha256": "13e93495a3066bc4919368700e1c007bf33f155a07b0e6d74e059113e65c8e51",
+      "payloads": [
+        {
+          "path": "payload/13e93495a3066bc4919368700e1c007b.bin",
+          "sha256": "13e93495a3066bc4919368700e1c007bf33f155a07b0e6d74e059113e65c8e51"
+        }
+      ]
+    },
+    "phone-display.js": {
+      "mode": "keep",
+      "size": 529,
+      "sha256": "d7a4c88afedaa4d3f04138309a91ad2ddae059c11a99a1db10316667c174460f"
+    },
+    "reservoir.png": {
+      "mode": "file",
+      "size": 2348990,
+      "sha256": "b8d4ff80fd82c8a347f90901e991f80831523085a66483aa5d38c6772040e15e",
+      "payloads": [
+        {
+          "path": "payload/b8d4ff80fd82c8a347f90901e991f808.bin",
+          "sha256": "b8d4ff80fd82c8a347f90901e991f80831523085a66483aa5d38c6772040e15e"
+        }
+      ]
+    },
+    "sector-title.svg": {
+      "mode": "file",
+      "size": 3266,
+      "sha256": "74ffa434ed3c47f7465365bf2062a5f16515e1061cdb4ab9aae6d5d6ba6cc6c8",
+      "payloads": [
+        {
+          "path": "payload/74ffa434ed3c47f7465365bf2062a5f1.bin",
+          "sha256": "74ffa434ed3c47f7465365bf2062a5f16515e1061cdb4ab9aae6d5d6ba6cc6c8"
+        }
+      ]
+    },
+    "touch-guard.css": {
+      "mode": "file",
+      "size": 537,
+      "sha256": "80fb86be8cda381fe617429347e330c516d19877aecf25d3256ad959523f2e00",
+      "payloads": [
+        {
+          "path": "payload/80fb86be8cda381fe617429347e330c5.bin",
+          "sha256": "80fb86be8cda381fe617429347e330c516d19877aecf25d3256ad959523f2e00"
+        }
+      ]
+    },
+    "touch-guard.js": {
+      "mode": "file",
+      "size": 1707,
+      "sha256": "c8d17a5ab58aa0e0130f79ed26c012c51f06ca252d74548b547b942a82d211e6",
+      "payloads": [
+        {
+          "path": "payload/c8d17a5ab58aa0e0130f79ed26c012c5.bin",
+          "sha256": "c8d17a5ab58aa0e0130f79ed26c012c51f06ca252d74548b547b942a82d211e6"
+        }
+      ]
+    }
+  }
+}

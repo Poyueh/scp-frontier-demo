@@ -1,0 +1,41 @@
+SCP Frontier / Floodgate 09 • Web demo 0.0.26, r556
+Copyright 2026 Poyueh. An unofficial SCP Foundation derivative game.
+
+This adaptation uses Poyueh’s Cyber Kingdom r556 first-area gameplay,
+SCP Frontier Gate Nine artwork, new presentation and the field guide.
+Existing SCP Frontier content is licensed under Creative Commons Attribution-ShareAlike 3.0
+Unported (CC BY-SA 3.0), except the separately licensed third-party components
+identified below. You may share and adapt this game, including commercially,
+under that license. Retain attribution, identify changes and share adaptations
+under the same license. No additional DRM or noncommercial restriction is added.
+
+License: https://creativecommons.org/licenses/by-sa/3.0/
+Full license: CC-BY-SA-3.0.txt
+Attribution: SCP Frontier by Poyueh,
+https://github.com/Poyueh/scp-frontier-demo
+
+SCP Foundation concepts originate from the SCP Wiki and its authors:
+https://scp-wiki.wikidot.com/
+The setting and containment-zone fiction are an unofficial game adaptation.
+The first-night commander's shoulder patch adapts the SCP Logo by far2,
+Aelanna and SCP Wiki staff. Poyueh adapted its three-arrow design for the
+red outpost mantle. The logo and the adaptation are licensed CC BY-SA 3.0.
+Source: https://scp-wiki.wikidot.com/art:foundation-icons
+This release uses original game illustrations and includes no article photographs.
+It does not claim any specific numbered anomaly's complete canonical abilities.
+Historical v0.0.1–v0.0.4 SCP-280 attribution remains with
+those earlier distributions, which are not rewritten by this release.
+This game is not endorsed by the SCP Wiki.
+
+Third-party exceptions:
+- Godot Engine and bundled components retain MIT and their respective licenses.
+  See GODOT-NOTICES.txt. https://godotengine.org/license/
+- Noto Sans TC and Noto Sans SC retain SIL Open Font License 1.1.
+  See FONT-LICENSES.txt. https://github.com/notofonts/noto-cjk
+
+This notice does not grant a blanket
+license to unreleased development repositories, Cyber Kingdom as a separate
+work, or materials excluded from this distribution. Repository privacy does not
+restrict the rights granted above in the published adaptation.
+
+Floodgate 09 audio: original instrumental scores, reservoir ambience and industrial foley created with Sound, edited and mixed with Poyueh’s existing game effects for this adaptation.

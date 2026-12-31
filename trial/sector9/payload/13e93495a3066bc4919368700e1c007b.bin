@@ -1,0 +1,126 @@
+/* A one-time suggestion for portrait mobile web visitors; rotation is never forced. */
+(() => {
+  const copy = {
+    zh_TW: ['橫向遊玩體驗更佳', '橫拿手機，指揮官和場景看得更清楚。', '繼續直向遊玩', '遊戲已就緒'],
+    zh_CN: ['横屏游玩体验更佳', '横拿手机，指挥官和场景看得更清楚。', '继续竖屏游玩', '游戏已就绪'],
+    en: ['Better in landscape', 'Turn your device for a larger view of the commander and scenery.', 'Continue in portrait', 'Ready']
+  };
+  function localeOf(value) {
+    const code = String(value || '').toLowerCase().replace(/-/g, '_');
+    if (code.startsWith('zh')) {
+      if (code.includes('hant') || /(^|_)(tw|hk|mo)(_|$)/.test(code)) return 'zh_TW';
+      return 'zh_CN';
+    }
+    return 'en';
+  }
+  let locale = localeOf((navigator.languages && navigator.languages[0]) || navigator.language);
+  let overlay = null;
+  function updateText() {
+    if (!overlay) return;
+    const words = copy[locale];
+    overlay.querySelector('.orientation-title').textContent = words[0];
+    overlay.querySelector('.orientation-text').textContent = words[1];
+    overlay.querySelector('.orientation-continue').textContent = words[2];
+    if (!document.querySelector('#status')?.isConnected) overlay.querySelector('.orientation-phase').textContent = words[3];
+    overlay.setAttribute('lang', locale.replace('_', '-'));
+  }
+  window.CyberKingdomOrientation = Object.freeze({
+    isWaiting() { return overlay !== null; },
+    setLocale(value) { locale = localeOf(value); updateText(); }
+  });
+  function isMobile() {
+    const agent = navigator.userAgent || '';
+    return /Android|iPhone|iPad|iPod|Mobile/i.test(agent) ||
+      (/Macintosh/i.test(agent) && navigator.maxTouchPoints > 1);
+  }
+  const portrait = () => window.innerHeight > window.innerWidth;
+  function start() {
+    const status = document.querySelector('#status');
+    if (!isMobile() || !portrait() || status?.dataset.failed) return;
+    const canvas = document.querySelector('canvas');
+    const priorInert = Boolean(canvas?.inert);
+    if (canvas) canvas.inert = true;
+    overlay = document.createElement('div');
+    overlay.className = 'orientation-overlay';
+    overlay.setAttribute('role', 'dialog');
+    overlay.setAttribute('aria-modal', 'true');
+    overlay.setAttribute('aria-labelledby', 'orientation-title');
+    overlay.setAttribute('aria-describedby', 'orientation-text');
+    overlay.innerHTML = `<span class="orientation-build-version"></span><div class="orientation-content">
+      <img class="orientation-crest" src="sector-title.svg" alt="SCP Frontier" draggable="false">
+      <div class="orientation-emblem" aria-hidden="true">
+        <svg viewBox="0 0 160 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="80" cy="60" r="54" stroke="#5d8589" stroke-opacity=".55" stroke-dasharray="2 5"/>
+          <path class="orientation-arc" d="M26 59a54 54 0 0 1 90-39"/>
+          <path class="orientation-arrow" d="m114 8 4 15-16-2"/>
+          <path d="m18 74 2 5 5 2-5 2-2 5-2-5-5-2 5-2zm124-47 2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#a7e9dc"/>
+          <g class="orientation-device"><rect x="57" y="16" width="46" height="84" rx="7"/><path d="M73 24h14M76 92h8"/><path class="orientation-gem" d="m80 39 12 17-12 21-12-21z"/><path class="orientation-facet" d="M80 39v38L68 56z"/></g>
+        </svg>
+      </div>
+      <h1 id="orientation-title" class="orientation-title"></h1>
+      <p id="orientation-text" class="orientation-text"></p>
+      <button type="button" class="orientation-continue"></button>
+      <span class="orientation-phase"></span>
+    </div>`;
+    const version = document.querySelector('#status-version');
+    if (version) overlay.querySelector('.orientation-build-version').textContent = version.textContent;
+    document.body.appendChild(overlay);
+    updateText();
+    const button = overlay.querySelector('.orientation-continue');
+    const phase = overlay.querySelector('.orientation-phase');
+    const progress = document.querySelector('#status-phase');
+    const changes = new MutationObserver(sync);
+    function sync() {
+      if (!overlay) return;
+      if (status?.dataset.failed) {
+        // Do not cover an unsupported browser notice or the engine retry.
+        dismiss();
+        const retry = document.querySelector('#status-retry');
+        (retry && !retry.hidden ? retry : document.querySelector('#status-notice'))?.focus({preventScroll: true});
+        return;
+      }
+      if (!status?.isConnected) {
+        changes.disconnect();
+        phase.textContent = copy[locale][3];
+        return;
+      }
+      const next = progress?.textContent || '';
+      if (phase.textContent !== next) phase.textContent = next;
+    }
+    function holdFocus(event) {
+      if (event.key === 'Tab') {
+        event.preventDefault();
+        button.focus({preventScroll: true});
+      } else if (event.key === 'Escape' && !event.repeat) {
+        event.preventDefault();
+        dismiss();
+      } else if (!['Enter', ' '].includes(event.key)) return;
+      event.stopImmediatePropagation();
+    }
+    function dismiss() {
+      if (!overlay) return;
+      changes.disconnect();
+      window.removeEventListener('keydown', holdFocus, true);
+      if (canvas) canvas.inert = priorInert;
+      overlay.remove();
+      overlay = null;
+      window.removeEventListener('resize', rotated);
+      window.removeEventListener('orientationchange', rotated);
+      document.querySelector('canvas')?.focus({preventScroll: true});
+    }
+    function rotated() { if (!portrait()) dismiss(); }
+    button.addEventListener('click', event => { event.stopPropagation(); dismiss(); });
+    window.addEventListener('keydown', holdFocus, true);
+    window.addEventListener('resize', rotated);
+    window.addEventListener('orientationchange', rotated);
+    button.focus({preventScroll: true});
+    if (status) {
+      // Share the engine's progress. Watch until it finishes, not for the whole game.
+      changes.observe(status, {attributes: true, attributeFilter: ['data-failed'], childList: true, subtree: true});
+      changes.observe(document.body, {childList: true});
+    }
+    sync();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, {once: true});
+  else start();
+})();

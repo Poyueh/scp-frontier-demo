@@ -1,0 +1,83 @@
+/* Same crest and warm primary action as the title. Leave rotation optional. */
+.orientation-overlay {
+  --sky: #0a1c30;
+  position: fixed; inset: 0; z-index: 2147483647;
+  display: flex; flex-direction: column; box-sizing: border-box; overflow-y: auto;
+  padding: max(48px, calc(env(safe-area-inset-top) + 32px)) max(16px, env(safe-area-inset-right))
+           max(18px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  color: #fff2d3; font-family: system-ui, -apple-system, sans-serif;
+  text-align: center; overscroll-behavior: contain; touch-action: pan-y;
+  background:
+    radial-gradient(ellipse at 50% 43%, #19515a99, transparent 53%),
+    radial-gradient(ellipse at 50% 12%, #183956, transparent 74%),
+    linear-gradient(#060f20, var(--sky) 58%, #071422);
+}
+.orientation-overlay::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .62;
+  background:
+    radial-gradient(circle at 31px 85px, #d4dbcc 1px, transparent 1.4px) 0 0 / 187px 239px,
+    radial-gradient(circle at 117px 34px, #7dc1d4 .75px, transparent 1.25px) 0 0 / 157px 191px,
+    radial-gradient(circle at 55px 27px, #a4c9db .6px, transparent 1px) 0 0 / 87px 119px;
+  -webkit-mask-image: linear-gradient(black, #000a 50%, #0001 86%);
+  mask-image: linear-gradient(black, #000a 50%, #0001 86%);
+}
+.orientation-content {
+  position: relative; width: min(100%, 350px); flex: none; margin: auto;
+  display: flex; flex-direction: column; align-items: center;
+}
+.orientation-crest {
+  display: block; width: min(80%, 35vh, 278px); height: auto;
+  margin-bottom: clamp(18px, 4.2vh, 44px); filter: drop-shadow(0 5px 8px #031221aa);
+}
+.orientation-emblem {
+  width: min(43%, 20vh, 158px); aspect-ratio: 4 / 3; margin-bottom: clamp(12px, 2.4vh, 24px);
+  filter: drop-shadow(0 0 10px #58f8d13d);
+}
+.orientation-emblem svg { display: block; width: 100%; height: 100%; }
+.orientation-device { transform-origin: 80px 58px; animation: orientation-turn 3.2s ease-in-out infinite; }
+.orientation-device rect { fill: #102a32; stroke: #b7f6ea; stroke-width: 3; }
+.orientation-device path { stroke: #a2e9da; stroke-width: 3; stroke-linecap: round; }
+.orientation-device .orientation-gem { fill: #50eace; stroke: #aafff0; stroke-width: 1.5; }
+.orientation-device .orientation-facet { fill: #d5fff5; stroke: none; }
+.orientation-arc, .orientation-arrow { stroke: #f6cb88; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.orientation-title { margin: 0 0 8px; font-size: clamp(21px, 6vw, 26px); line-height: 1.3; letter-spacing: .025em; font-weight: 700; }
+.orientation-text { margin: 0 0 clamp(19px, 4.2vh, 36px); color: #c3dbdf; line-height: 1.55; font-size: 16px; max-width: 19em; text-wrap: balance; }
+.orientation-continue {
+  -webkit-appearance: none; appearance: none; position: relative; cursor: pointer;
+  width: min(90%, 296px); min-height: 54px; padding: 11px 26px 12px;
+  border: 1px solid #f6d698; box-shadow: inset 0 0 0 2px #a47041, inset 0 -4px #af7140;
+  color: #261907; background: linear-gradient(#fff2c2, #edc079 54%, #dfa661);
+  font: inherit; font-size: 17px; line-height: 1.3; font-weight: 700;
+  clip-path: polygon(7px 0, calc(100% - 7px) 0, 100% 7px, 100% calc(100% - 7px), calc(100% - 7px) 100%, 7px 100%, 0 calc(100% - 7px), 0 7px);
+  touch-action: manipulation;
+}
+.orientation-continue::before, .orientation-continue::after {
+  content: ""; position: absolute; top: 50%; height: 6px; width: 6px; background: #7b512c;
+  transform: translateY(-50%) rotate(45deg); box-shadow: inset 0 0 0 1px #7b512c, inset 0 0 0 2px #ffecba;
+}
+.orientation-continue::before { left: 14px; }
+.orientation-continue::after { right: 14px; }
+.orientation-continue:active { background: #dea260; }
+.orientation-continue:focus-visible { outline: 3px solid #075365; outline-offset: -6px; }
+.orientation-phase {
+  margin-top: clamp(16px, 3vh, 32px); display: flex; align-items: center; gap: 12px; min-height: 20px;
+  font-size: 14px; font-variant-numeric: tabular-nums; color: #a5e4df;
+}
+.orientation-phase::before, .orientation-phase::after {
+  content: ""; height: 1px; width: clamp(28px, 13vw, 56px);
+  background: linear-gradient(to right, transparent, #c5a864);
+}
+.orientation-phase::after { transform: scaleX(-1); }
+@keyframes orientation-turn { 0%, 15% { transform: rotate(0deg); } 49%, 84% { transform: rotate(90deg); } 100% { transform: rotate(0deg); } }
+@media (max-height: 570px) {
+  .orientation-crest { width: min(68%, 30vh); margin-bottom: 13px; }
+  .orientation-emblem { width: 17vh; margin-bottom: 10px; }
+  .orientation-text { font-size: 15px; margin-bottom: 16px; }
+}
+@media (max-height: 420px) {
+  .orientation-crest { display: none; }
+  .orientation-continue { min-height: 48px; font-size: 16px; }
+  .orientation-title { font-size: 19px; }
+  .orientation-phase { margin-top: 10px; }
+}
+@media (prefers-reduced-motion: reduce) { .orientation-device { animation: none; transform: rotate(90deg); } }

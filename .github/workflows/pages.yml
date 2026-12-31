@@ -2,7 +2,7 @@ name: Deploy SCP Frontier release
 on:
   push:
     branches: [main]
-    paths: ['trial/current.json']
+    paths: ['trial/current.json', 'trial/sector9/current.json']
   workflow_dispatch:
     inputs:
       tag:
@@ -45,6 +45,7 @@ jobs:
             python3 -c 'import sys,urllib.request; repo,tag,name=sys.argv[1:]; urllib.request.urlretrieve("https://github.com/"+repo+"/releases/download/"+tag+"/"+name,"release/"+name)' "$BASELINE_REPO" "$RELEASE_TAG" "$ARCHIVE_NAME"
             python3 -m unittest discover -s tools -p 'test_*.py'
             python3 tools/apply_trial.py --baseline-archive "release/$ARCHIVE_NAME" --site _site --request trial/current.json
+            python3 tools/apply_trial.py --baseline-archive "release/$ARCHIVE_NAME" --site _site/sector9 --request trial/sector9/current.json
             gh release download v0.0.2 --repo "$GITHUB_REPOSITORY" --dir release --pattern SCP-Frontier-Web-0.0.2.zip --clobber
             mkdir -p _site/legacy
             python3 tools/apply_trial.py --baseline-archive release/SCP-Frontier-Web-0.0.2.zip --site _site/legacy/v0.0.4 --request trial/legacy-v004/current.json

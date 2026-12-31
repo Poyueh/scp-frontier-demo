@@ -1,0 +1,122 @@
+/* Web-only reader. Godot opens it from the start menu or already-paused campaign menu. */
+(() => {
+  const dialog = document.createElement('dialog');
+  dialog.id = 'player-guide';
+  dialog.setAttribute('aria-labelledby', 'player-guide-title');
+  dialog.innerHTML = `
+    <header class="guide-toolbar">
+      <div class="guide-heading">
+        <span id="player-guide-title">指揮官手冊</span>
+        <span class="guide-edition"></span>
+      </div>
+      <button type="button" class="guide-close" aria-label="關閉指南，回到遊戲選單" title="關閉指南（Esc）" autofocus>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </header>
+    <p class="guide-loading" role="status">正在開啟手冊…</p>
+    <iframe title="SCP Frontier 玩家圖文指南" referrerpolicy="same-origin"></iframe>`;
+  document.body.append(dialog);
+  const frame = dialog.querySelector('iframe');
+  const closeButton = dialog.querySelector('button');
+  const loading = dialog.querySelector('.guide-loading');
+  const edition = dialog.querySelector('.guide-edition');
+  const canvas = document.querySelector('canvas');
+
+  let focusedLocale = null;
+  let pendingMoves = [];
+
+  function enter(page) {
+    const moves = pendingMoves;
+    pendingMoves = [];
+    page?.dispatchEvent(new CustomEvent('ck-guide-enter', {detail:{moves}}));
+  }
+
+  // Godot activates a Button on release. Waiting for the next render tick
+  // lets a fast follow-up arrow move the selection behind the new dialog.
+  // Only intercept accept on the canvas while the guide itself is focused.
+  canvas?.addEventListener('keydown', event => {
+    if (!focusedLocale || dialog.open || event.isComposing ||
+        event.metaKey || event.ctrlKey || event.altKey || !['Enter',' '].includes(event.key)) return;
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    if (!event.repeat) window.CyberKingdomGuide.open(focusedLocale);
+  }, true);
+
+  function close() {
+    if (!dialog.open) return;
+    pendingMoves = [];
+    dialog.close();
+    canvas?.focus({ preventScroll: true });
+    // Keep Godot paused; the player explicitly resumes using the existing menu.
+  }
+
+  function onKey(event) {
+    if (!dialog.open) return;
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      close();
+    } else if (!loading.hidden && ['ArrowLeft','ArrowRight','Home','End'].includes(event.key) &&
+               !event.isComposing && !event.metaKey && !event.ctrlKey && !event.altKey) {
+      // Keep navigation only. Never replay a selection, payment or dismiss.
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      if (pendingMoves.length < 32) pendingMoves.push(event.key);
+    } else {
+      // Browser scrolling/tabbing still works; keys never reach the game canvas.
+      event.stopPropagation();
+    }
+  }
+  dialog.addEventListener('keydown', onKey);
+  dialog.addEventListener('keyup', event => event.stopPropagation());
+  dialog.addEventListener('cancel', event => { event.preventDefault(); close(); });
+  closeButton.addEventListener('click', close);
+  frame.addEventListener('load', () => {
+    // A language link navigates the same open guide. Give only a fresh
+    // visit the default tab and any pending arrows from the game.
+    const opening = !loading.hidden;
+    loading.hidden = true;
+    // Only Escape leaves the reader. Capturing every key here would
+    // prevent the embedded tablist from receiving arrows, Home or End.
+    const page = frame.contentDocument;
+    page?.addEventListener('keydown', event => {
+      if (event.key === 'Escape') onKey(event);
+    }, true);
+    syncToolbar(page?.documentElement.lang || 'en');
+    // Read the guide we actually loaded, including after a language switch.
+    // This never claims an older, cached guide is the build running behind it.
+    const label = page?.querySelector?.('.field-edition')?.textContent;
+    const version = page?.querySelector?.('#field-book')?.dataset.version;
+    edition.textContent = [label,version].filter(Boolean).join(' · ');
+    if (opening && dialog.open && !page?.location.hash) enter(page);
+  });
+
+  function syncToolbar(language) {
+    const code = { 'zh-Hant':'zh_TW', 'zh-Hans':'zh_CN', zh_TW:'zh_TW', zh_CN:'zh_CN' }[language] || 'en';
+    const copy = {
+      zh_TW:['指揮官手冊','關閉指南，回到遊戲選單','正在開啟手冊…'],
+      zh_CN:['指挥官手册','关闭指南，返回游戏菜单','正在打开手册…'],
+      en:["Commander's Field Guide",'Close guide and return to menu','Opening guide…']
+    }[code];
+    dialog.querySelector('#player-guide-title').textContent = copy[0];
+    closeButton.setAttribute('aria-label',copy[1]); closeButton.title=copy[1]+' (Esc)';
+    loading.textContent=copy[2]; frame.title=copy[0];
+  }
+
+  window.CyberKingdomGuide = Object.freeze({
+    setFocus(locale) { focusedLocale = locale; },
+    open(locale = 'en') {
+      if (dialog.open) return;
+      const code = ['zh_TW','zh_CN','en'].includes(locale) ? locale : 'en';
+      syncToolbar(code);
+      const source = 'guide.html?lang='+code;
+      // Language links inside the reader change location without updating src.
+      const current = frame.contentDocument?.location;
+      const viewed = current && new URLSearchParams(current.search).get('lang');
+      if (viewed !== code) { edition.textContent = ''; loading.hidden = false; frame.src = source; }
+      dialog.showModal();
+      closeButton.focus({ preventScroll: true });
+      if (viewed === code) enter(frame.contentDocument);
+    }
+  });
+})();

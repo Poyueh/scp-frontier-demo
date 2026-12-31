@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>第九水閘 · SCP Frontier</title>
+<style>
+:root{color-scheme:dark;--gold:#f5ce89;--pale:#e6edda;--cool:#91e9da;--edge:#36545c}
+*{box-sizing:border-box}body{margin:0;background:#09151e;color:var(--pale);font:16px/1.56 system-ui,"PingFang TC","Microsoft JhengHei",sans-serif}
+main{max-width:1140px;margin:auto;padding:clamp(12px,2vw,26px)}
+h1,h2,p{margin:0}h1{font-size:clamp(19px,2.3vw,27px);color:var(--gold);line-height:1.24;letter-spacing:.025em}h2{font-size:17px;line-height:1.32;color:var(--gold)}
+.lead{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:0 0 14px}.lead span{padding-left:12px;border-left:1px solid #496369;color:#bdcfce;font-size:14px;max-width:75%}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(4,minmax(0,1fr))}
+article{overflow:hidden;background:linear-gradient(152deg,#19333f,#0e202a);box-shadow:inset 0 0 0 1px #31545d;border-bottom:2px solid #486268}
+figure{position:relative;height:142px;overflow:hidden;margin:1px 1px 0;isolation:isolate;background:#0a1c26}
+figure img{position:absolute;width:844px;height:390px;image-rendering:pixelated;top:-128px;left:min(-78px,calc(50% - var(--focus)));max-width:none}
+figure span{position:absolute;bottom:0;left:0;padding:1px 9px 2px;background:#09202cf0;border-top:1px solid #52717c;border-right:1px solid #52717c;font:600 13px/1.6 ui-monospace,monospace;color:var(--cool)}
+article div{padding:13px}article p{font-size:15px;margin-top:6px;color:#d2e1dd}
+dl{display:grid;grid-template-columns:135px 1fr;margin:16px 0 0;font-size:15px;gap:0 12px}dt,dd{margin:0;padding:10px 0;border-top:1px solid var(--edge)}dt{font-weight:650;color:var(--cool)}
+footer{padding-top:18px;color:#92aeb2;font-size:13px}a{color:var(--gold);text-underline-offset:3px}a:focus-visible{outline:2px solid var(--cool)}
+@media(max-width:985px){.grid{grid-template-columns:1fr 1fr}figure{height:134px}figure img{top:-135px}article div{padding:10px 12px}.lead{gap:6px}.lead span{max-width:100%}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.lead span{padding:0;border:0}dl{display:block}dt{padding-bottom:0}dd{padding-top:4px;border:0}}
+</style>
+</head>
+<body>
+<main id="field-book" data-version="v0.0.26 · r556">
+<div class="field-edition" hidden></div>
+<div class="lead"><h1></h1><span></span></div>
+<section class="grid"></section>
+<dl></dl>
+<footer>SCP Frontier · Poyueh　<a href="LICENSE.txt" target="_blank" rel="noopener">CC BY-SA 3.0</a>　<a href="GODOT-NOTICES.txt" target="_blank" rel="noopener">Godot</a>　<a href="FONT-LICENSES.txt" target="_blank" rel="noopener">Noto</a></footer>
+</main>
+<script>
+const pages={
+zh_TW:{
+lang:"zh-Hant",name:"第九水閘",heading:"讓前哨恢復運作",lead:"左右拖曳或用 A、D 移動。靠近目標，等它亮起再下令。",
+steps:[
+["拔刀通電","免費","走到閃電標誌下，往下滑或按 E。鋼架頂上的燈亮了，工場就能做工具。"],
+["請居民接手","2 晶","在錘架下滑按住，或按住 E。投滿兩格就有一把錘。看見「居民已領錘」就能走，架上空著也沒關係。"],
+["委託砍樹","1 晶","到營區外第一棵能砍的樹旁。樹亮時投入一晶。工程員完工後，走近他領取兩晶。獵人帶回的收入另算。"],
+["把防線推遠","1 晶","在樹樁付一晶蓋護欄。弓兵會回防。接著可以加固這一側、回主機升級農具，或去另一岸找人。"]],
+rows:[
+["收支","所有格子投滿才成交。中途停手，就回原地取回能晶。身上裝不下時，工程員會先保管剩下的。"],
+["手機","拖得更遠並按住就能衝刺。下滑或點底部按鈕互動。通電後點右下角的刀攻擊。取得雷弧後，雙指向上滑可打斷敵人蓄勢。"],
+["電腦","A、D 或方向鍵左右移動。同方向連按兩次並按住可衝刺。按 E 互動，長按可連續投入。按 J 或滑鼠左鍵揮刀，取得雷弧後按 K。"],
+["往外探索","探索圖只記下見過的地點。界外的資源要等防線推進才能開採。找到生還者，封住裂口，守住借聲者的夜襲。"],
+["回來繼續","左上選單或 Esc 可暫停、查地圖及手動存檔。用同一台電腦、同一瀏覽器和相同網址繼續。"]]},
+zh_CN:{
+lang:"zh-Hans",name:"第九水闸",heading:"让前哨恢复运作",lead:"左右拖动或用 A、D 移动。靠近目标，等它亮起再下令。",
+steps:[
+["拔刀通电","免费","走到闪电标志下，向下滑动或按 E。钢架顶上的灯亮了，工场就能制作工具。"],
+["请居民接手","2 晶","在锤架下滑按住，或按住 E。投满两格就有一把锤。看到「居民已领锤」就能走，架上空着也没关系。"],
+["委托砍树","1 晶","到营区外第一棵能砍的树旁。树亮时投入一晶。工程员完工后，走近他领取两晶。猎人带回的收入另算。"],
+["把防线推远","1 晶","在树桩付一晶盖护栏。弓兵会回防。接着可以加固这一侧、回主机升级农具，或去另一岸找人。"]],
+rows:[
+["收支","所有格子投满才成交。中途停手，就回原地取回能晶。背包装不下时，工程员会先保管剩余的。"],
+["手机","拖得更远并按住就能冲刺。下滑或点底部按钮互动。通电后点右下角的刀攻击。取得雷弧后，双指上滑可打断敌人蓄力。"],
+["电脑","A、D 或方向键左右移动。同方向连按两次并按住可冲刺。按 E 互动，长按可连续投入。按 J 或鼠标左键挥刀，取得雷弧后按 K。"],
+["向外探索","探索图只记下见过的地点。界外资源要等防线推进才能开采。找到幸存者，封住裂口，守住借声者的夜袭。"],
+["回来继续","左上菜单或 Esc 可暂停、查看地图及手动存档。使用同一台电脑、同一浏览器和相同网址继续。"]]},
+en:{
+lang:"en",name:"Floodgate 09",heading:"Restore the outpost",lead:"Drag sideways or use A and D. Move close and wait for the target to light up.",
+steps:[
+["Restore power","Free","Stand under the lightning bolt. Swipe down or press E. The overhead lamp lights up and the workshops open."],
+["Equip a resident","2 crystals","Swipe down and hold at the hammer rack, or hold E. Fill both slots for one hammer. An empty rack after pickup means your engineer has it."],
+["Order logging","1 crystal","Pay at the first highlighted tree outside camp. Approach the engineer after the job to collect two crystals. Hunting pays separately."],
+["Expand the line","1 crystal","Pay at the stump to build a barricade. Archers return to defend it. Reinforce this side, upgrade for farm tools or search the other bank."]],
+rows:[
+["Payments","Fill every slot to place an order. Collect interrupted payments where you left them. Engineers keep any crystals that do not fit in your pouch."],
+["Touch","Drag farther and hold to sprint. Swipe down or tap the bottom action to interact. Tap the blade to attack. After unlocking Arc, swipe up with two fingers to interrupt an enemy."],
+["Keyboard","Use A and D or the arrow keys. Double-tap a direction and hold to sprint. Press E to interact or hold it for multiple payments. Attack with J or left click. Press K for Arc once unlocked."],
+["Exploration","The map records your discoveries. Push the perimeter outward to work beyond it. Recruit survivors, seal breaches and defend against the Echo Thief."],
+["Return","Open the top-left menu or press Esc to pause, inspect the map or save. Return on the same computer, browser and origin."]]}
+}
+const key=new URLSearchParams(location.search).get("lang")||"zh_TW"
+const p=Object.hasOwn(pages,key)?pages[key]:pages.en
+document.documentElement.lang=p.lang
+document.title="SCP Frontier · "+p.name
+document.querySelector(".field-edition").textContent=p.name
+document.querySelector("h1").textContent=p.heading
+document.querySelector(".lead span").textContent=p.lead
+function item(parent,tag,text){
+ const node=document.createElement(tag)
+ if(text)node.textContent=text
+ parent.append(node)
+ return node
+}
+p.steps.forEach(([name,cost,description],i)=>{
+ const a=item(document.querySelector(".grid"),"article")
+ const figure=item(a,"figure")
+ const img=item(figure,"img")
+ img.alt=name
+ img.src="field-"+["at","tools","near","built"][i]+".png"
+ img.style.setProperty("--focus",[251,274,294,280][i]+"px")
+ item(figure,"span","0"+(i+1)+"  /  "+cost)
+ const box=item(a,"div")
+ item(box,"h2",name)
+ item(box,"p",description)
+})
+for(const [name,content] of p.rows){const dl=document.querySelector("dl");item(dl,"dt",name);item(dl,"dd",content)}
+document.addEventListener("ck-guide-enter",()=>scrollTo(0,0))
+</script>
+</body>
+</html>
