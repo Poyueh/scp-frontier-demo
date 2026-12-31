@@ -1,0 +1,7 @@
+{
+  "version": "0.0.26",
+  "build": "r556",
+  "mix": 2,
+  "edition": "demo",
+  "sha256": "4a7d649d81f9d5b2c3f18074bf87162bca64992a93cf0993a3a5bf719d9a86af"
+}
