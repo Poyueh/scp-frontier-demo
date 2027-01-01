@@ -1,0 +1,10 @@
+{
+  "version": "0.0.28",
+  "build": "r556-field.2",
+  "mix": 3,
+  "edition": "demo",
+  "sha256": "26ff3c3de6edc7bad7b9a0a0db16b7dc9c7f297a093aefba1befeca8fb163edf",
+  "loader": 3,
+  "classic_sha256": "4a7d649d81f9d5b2c3f18074bf87162bca64992a93cf0993a3a5bf719d9a86af",
+  "bytes": 38428300
+}
