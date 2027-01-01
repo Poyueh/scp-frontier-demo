@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "0.0.28",
+  "version": "0.0.29",
   "baseline_repository": "Poyueh/scp-frontier-demo",
   "baseline_tag": "v0.0.16",
   "baseline_archive": {
@@ -60,34 +60,34 @@
     },
     "LICENSE.txt": {
       "mode": "file",
-      "size": 3086,
-      "sha256": "7b49ecc50533e85d00c2bf89b559d3a0ad9295377dfd31a57ab0a20fc5814863",
+      "size": 3232,
+      "sha256": "af16066bd6fec30d4e50a5332943047b78f8f442761ada6f325efb8ecf3307e8",
       "payloads": [
         {
-          "path": "payload/7b49ecc50533e85d00c2bf89b559d3a0.bin",
-          "sha256": "7b49ecc50533e85d00c2bf89b559d3a0ad9295377dfd31a57ab0a20fc5814863"
+          "path": "payload/af16066bd6fec30d4e50a5332943047b.bin",
+          "sha256": "af16066bd6fec30d4e50a5332943047b78f8f442761ada6f325efb8ecf3307e8"
         }
       ]
     },
     "build-info.json": {
       "mode": "file",
-      "size": 290,
-      "sha256": "76a471e7dbcfee4f4405644718926418c8a7c726d33db25b678d5a1f67c51c43",
+      "size": 289,
+      "sha256": "1582fbaecbbfcf6aecc1176ee66a12eccbe97536e44b359e11003e96ffa14309",
       "payloads": [
         {
-          "path": "payload/76a471e7dbcfee4f4405644718926418.bin",
-          "sha256": "76a471e7dbcfee4f4405644718926418c8a7c726d33db25b678d5a1f67c51c43"
+          "path": "payload/1582fbaecbbfcf6aecc1176ee66a12ec.bin",
+          "sha256": "1582fbaecbbfcf6aecc1176ee66a12eccbe97536e44b359e11003e96ffa14309"
         }
       ]
     },
     "credits.html": {
       "mode": "file",
-      "size": 826,
-      "sha256": "9021712aedf9c4d613bfdbc248a160dc4a99ba74bbbf3cdc908629814cc4fc46",
+      "size": 820,
+      "sha256": "837aedfe7cad7bf502146dd3ad512c2799e3f9d5ac9462577a66d65e9a86a6cf",
       "payloads": [
         {
-          "path": "payload/9021712aedf9c4d613bfdbc248a160dc.bin",
-          "sha256": "9021712aedf9c4d613bfdbc248a160dc4a99ba74bbbf3cdc908629814cc4fc46"
+          "path": "payload/837aedfe7cad7bf502146dd3ad512c27.bin",
+          "sha256": "837aedfe7cad7bf502146dd3ad512c2799e3f9d5ac9462577a66d65e9a86a6cf"
         }
       ]
     },
@@ -207,12 +207,12 @@
     },
     "index.html": {
       "mode": "file",
-      "size": 8922,
-      "sha256": "47fab2c70ba294704ce02b83b4a33fb6362f1071691e06fceb5eb6665d6d5d1d",
+      "size": 8921,
+      "sha256": "228f6efc41501f766214837e810ed51416e1508bebfdeb5e9e7742ecc36dae74",
       "payloads": [
         {
-          "path": "payload/47fab2c70ba294704ce02b83b4a33fb6.bin",
-          "sha256": "47fab2c70ba294704ce02b83b4a33fb6362f1071691e06fceb5eb6665d6d5d1d"
+          "path": "payload/228f6efc41501f766214837e810ed514.bin",
+          "sha256": "228f6efc41501f766214837e810ed51416e1508bebfdeb5e9e7742ecc36dae74"
         }
       ]
     },
@@ -867,6 +867,83 @@
         {
           "path": "payload/6f58d9c4d51e0561579b25023dde0b70.bin",
           "sha256": "6f58d9c4d51e0561579b25023dde0b70cf0da7c658fa2d3ef38c935461ceab2b"
+        }
+      ]
+    },
+    "boot-73ddc05e939c50823462.js": {
+      "mode": "file",
+      "size": 287079,
+      "sha256": "73ddc05e939c50823462990fe9702e6e978d9daffb7564bf351b574cad6dd219",
+      "payloads": [
+        {
+          "path": "payload/73ddc05e939c50823462990fe9702e6e.bin",
+          "sha256": "73ddc05e939c50823462990fe9702e6e978d9daffb7564bf351b574cad6dd219"
+        }
+      ]
+    },
+    "field2.html": {
+      "mode": "file",
+      "size": 8922,
+      "sha256": "47fab2c70ba294704ce02b83b4a33fb6362f1071691e06fceb5eb6665d6d5d1d",
+      "payloads": [
+        {
+          "path": "payload/47fab2c70ba294704ce02b83b4a33fb6.bin",
+          "sha256": "47fab2c70ba294704ce02b83b4a33fb6362f1071691e06fceb5eb6665d6d5d1d"
+        }
+      ]
+    },
+    "manual-029.html": {
+      "mode": "file",
+      "size": 14503,
+      "sha256": "1fd719ee6a6912a7c5861a2c410575ab97283b4c334e77782def1b807bb39286",
+      "payloads": [
+        {
+          "path": "payload/1fd719ee6a6912a7c5861a2c410575ab.bin",
+          "sha256": "1fd719ee6a6912a7c5861a2c410575ab97283b4c334e77782def1b807bb39286"
+        }
+      ]
+    },
+    "reader-029.js": {
+      "mode": "file",
+      "size": 5642,
+      "sha256": "a20f685e657fb4790d64b9ae1b11b3eb6bd4d4c94f28f04a843be9a855884523",
+      "payloads": [
+        {
+          "path": "payload/a20f685e657fb4790d64b9ae1b11b3eb.bin",
+          "sha256": "a20f685e657fb4790d64b9ae1b11b3eb6bd4d4c94f28f04a843be9a855884523"
+        }
+      ]
+    },
+    "s9-05eec71d98797636bdf888d0.pck": {
+      "mode": "file",
+      "size": 4194304,
+      "sha256": "05eec71d98797636bdf888d00095bfcdea3d6614bca272a3ebd35f3c89b3e317",
+      "payloads": [
+        {
+          "path": "payload/05eec71d98797636bdf888d00095bfcd.bin",
+          "sha256": "05eec71d98797636bdf888d00095bfcdea3d6614bca272a3ebd35f3c89b3e317"
+        }
+      ]
+    },
+    "s9-d6e152c388a44371d49ea936.pck": {
+      "mode": "file",
+      "size": 3081424,
+      "sha256": "d6e152c388a44371d49ea936bff7b679f9288caf1fed78866fa6ad0ccd209dba",
+      "payloads": [
+        {
+          "path": "payload/d6e152c388a44371d49ea936bff7b679.bin",
+          "sha256": "d6e152c388a44371d49ea936bff7b679f9288caf1fed78866fa6ad0ccd209dba"
+        }
+      ]
+    },
+    "s9-e8ccf2f5490126d93f19d8db.pck": {
+      "mode": "file",
+      "size": 1875456,
+      "sha256": "e8ccf2f5490126d93f19d8db4d391a1ba2d5cc76e5604bbe9aeb35f23914b403",
+      "payloads": [
+        {
+          "path": "payload/e8ccf2f5490126d93f19d8db4d391a1b.bin",
+          "sha256": "e8ccf2f5490126d93f19d8db4d391a1ba2d5cc76e5604bbe9aeb35f23914b403"
         }
       ]
     }

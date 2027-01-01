@@ -1,0 +1,10 @@
+{
+  "version": "0.0.29",
+  "build": "r556-signal",
+  "mix": 3,
+  "edition": "demo",
+  "sha256": "c09fcb9cef5d31203cecf7f541bf8c9d6395bec17322658f7ec8c45a3d3f9e5c",
+  "loader": 3,
+  "classic_sha256": "4a7d649d81f9d5b2c3f18074bf87162bca64992a93cf0993a3a5bf719d9a86af",
+  "bytes": 38511312
+}
