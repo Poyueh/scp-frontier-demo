@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+	<head>
+		<meta charset="utf-8"><link rel="preload" as="script" href="boot-0e94836238de6d2c1181.js">
+		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, viewport-fit=cover">
+		<title>SCP Frontier · 第九水閘</title><meta name="theme-color" content="#081b25">
+		<style>
+html, body, #canvas {
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+body {
+	color: white;
+	background-color: black;
+	overflow: hidden;
+	touch-action: none;
+}
+
+#canvas {
+	display: block;
+}
+
+#canvas:focus {
+	outline: none;
+}
+
+#status, #status-splash, #status-progress {
+	position: absolute;
+	left: 0;
+	right: 0;
+}
+
+#status, #status-splash {
+	top: 0;
+	bottom: 0;
+}
+
+#status {
+	background-color: #101826;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	visibility: hidden;
+}
+
+#status-splash {
+	max-height: 100%;
+	max-width: 100%;
+	margin: auto;
+}
+
+#status-splash.show-image--false {
+	display: none;
+}
+
+#status-splash.fullsize--true {
+	height: 100%;
+	width: 100%;
+	object-fit: contain;
+}
+
+#status-splash.use-filter--false {
+	image-rendering: pixelated;
+}
+
+#status-progress, #status-notice {
+	display: none;
+}
+
+#status-progress {
+	bottom: 10%;
+	width: 50%;
+	margin: 0 auto;
+}
+
+#status-notice {
+	background-color: #5b3943;
+	border-radius: 0.5rem;
+	border: 1px solid #9b3943;
+	color: #e0e0e0;
+	font-family: 'Noto Sans', 'Droid Sans', Arial, sans-serif;
+	line-height: 1.3;
+	margin: 0 2rem;
+	overflow: hidden;
+	padding: 1rem;
+	text-align: center;
+	z-index: 1;
+}
+		</style>
+		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
+<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><script src="phone-display.js"></script><script src="frame-pacing.js"></script><link rel="stylesheet" href="touch-guard.css"><script src="touch-guard.js"></script><link rel="stylesheet" href="orientation.css"><script src="orientation.js" defer></script><script src="fullscreen.js"></script><link rel="stylesheet" href="guide-reader.css"><style>#status{isolation:isolate;background:#08151d none center center/cover no-repeat;image-rendering:pixelated;color:#ffedc7;overflow:hidden;position:fixed;inset:0}
+#status::before{position:absolute;z-index:-1;inset:0;content:"";background:linear-gradient(180deg,#02142177 0%,#03152110 55%,#02111de6 100%)}
+#status #status-splash{width:min(65vw,75vh,640px);height:auto;max-height:53vh;inset:42% auto auto 50%;margin:0;position:absolute;object-fit:contain;transform:translate(-50%,-50%);filter:drop-shadow(0 6px 15px #02171e80)}
+#status-progress,#status #status-progress{position:absolute;inset:auto 0 14vh 0;margin:auto;min-width:185px;width:min(62vw,480px);height:9px;border:2px solid #101d20;outline:1px solid #ce9956;background:#081721;appearance:none;accent-color:#edaa4e;border-radius:0;color:#ffcc77}
+#status-progress::-webkit-progress-bar{background:#081926}
+#status-progress::-webkit-progress-value{background:linear-gradient(90deg,#ca4a2c,#ffb34d 58%,#fff0ba)}
+#status-phase,#status-version{font:600 clamp(13px,2.7vh,17px)/1.5 system-ui,sans-serif;letter-spacing:2px;position:absolute;text-align:center;text-shadow:0 2px 3px #001520;z-index:5}
+#status-phase{bottom:19vh;left:0;right:0}
+#status-version{top:max(14px,env(safe-area-inset-top));right:max(18px,env(safe-area-inset-right));padding:2px 8px;color:#ffd584;background:#091a21db;border-bottom:2px solid #b97340;font-variant-numeric:tabular-nums;letter-spacing:1px;font-size:clamp(12px,2.5vh,16px)}
+#status[data-failed] #status-phase,#status[data-failed] #status-splash{display:none}
+#status #status-notice{font:16px/1.5 system-ui;color:#fff;background:#0a1c24ef;border:1px solid #c88449;position:absolute;inset:12vh 8vw;max-height:76vh;overflow:auto}
+.orientation-overlay{background:#0b2533!important}
+.orientation-crest{filter:drop-shadow(0 5px 12px #0c152b)!important}
+@media(prefers-reduced-motion:reduce){#status *{animation:none!important}}
+</style><script src="reader-028.js" defer></script>
+	</head>
+	<body>
+		<canvas id="canvas">
+			Your browser does not support the canvas tag.
+		</canvas>
+
+		<noscript>
+			Your browser does not support JavaScript.
+		</noscript>
+
+		<div id="status"><span id="status-version">v0.0.28 · FIELD</span><span id="status-phase" role="status">第九水閘　建立通訊</span>
+			<img id="status-splash" class="show-image--true fullsize--true use-filter--false" src="sector-title.svg" alt="SCP Frontier">
+			<progress id="status-progress"></progress>
+			<div id="status-notice"></div>
+		</div>
+
+		<script src="boot-0e94836238de6d2c1181.js"></script>
+		<script>
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":38428012,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_THREADS_ENABLED = false;
+const engine = new Engine(GODOT_CONFIG);
+const phaseLabel = document.getElementById("status-phase");
+const lang = (navigator.language || "").toLowerCase();
+const phrases=lang.startsWith("zh") ? (/hant|tw|hk|mo/.test(lang) ? ["第九水閘　建立通訊","清點裝備","啟動前哨"] : ["第九水闸　建立通讯","清点装备","启动前哨"]) : ["FLOODGATE 09  /  CONNECTING","LOADING SUPPLIES","STARTING UP"];
+phaseLabel.textContent=phrases[0];
+
+(function () {
+	const statusOverlay = document.getElementById('status');
+	const statusProgress = document.getElementById('status-progress');
+	const statusNotice = document.getElementById('status-notice');
+
+	let initializing = true;
+	let statusMode = '';
+
+	function setStatusMode(mode) {
+		if (statusMode === mode || !initializing) {
+			return;
+		}
+		if (mode === 'hidden') {
+			if (statusOverlay.dataset.cover) URL.revokeObjectURL(statusOverlay.dataset.cover);
+			statusOverlay.remove();
+			initializing = false;
+			return;
+		}
+		if(mode==='notice')statusOverlay.dataset.failed='true';
+		statusOverlay.style.visibility = 'visible';
+		statusProgress.style.display = mode === 'progress' ? 'block' : 'none';
+		statusNotice.style.display = mode === 'notice' ? 'block' : 'none';
+		statusMode = mode;
+	}
+
+	function setStatusNotice(text) {
+		while (statusNotice.lastChild) {
+			statusNotice.removeChild(statusNotice.lastChild);
+		}
+		const lines = text.split('\n');
+		lines.forEach((line) => {
+			statusNotice.appendChild(document.createTextNode(line));
+			statusNotice.appendChild(document.createElement('br'));
+		});
+	}
+
+	function displayFailureNotice(err) {
+		console.error(err);
+		if (err instanceof Error) {
+			setStatusNotice(err.message);
+		} else if (typeof err === 'string') {
+			setStatusNotice(err);
+		} else {
+			setStatusNotice('An unknown error occurred.');
+		}
+		setStatusMode('notice');
+		initializing = false;
+	}
+
+	const missing = Engine.getMissingFeatures({
+		threads: GODOT_THREADS_ENABLED,
+	});
+
+	if (missing.length !== 0) {
+		if (GODOT_CONFIG['serviceWorker'] && GODOT_CONFIG['ensureCrossOriginIsolationHeaders'] && 'serviceWorker' in navigator) {
+			let serviceWorkerRegistrationPromise;
+			try {
+				serviceWorkerRegistrationPromise = navigator.serviceWorker.getRegistration();
+			} catch (err) {
+				serviceWorkerRegistrationPromise = Promise.reject(new Error('Service worker registration failed.'));
+			}
+			// There's a chance that installing the service worker would fix the issue
+			Promise.race([
+				serviceWorkerRegistrationPromise.then((registration) => {
+					if (registration != null) {
+						return Promise.reject(new Error('Service worker already exists.'));
+					}
+					return registration;
+				}).then(() => engine.installServiceWorker()),
+				// For some reason, `getRegistration()` can stall
+				new Promise((resolve) => {
+					setTimeout(() => resolve(), 2000);
+				}),
+			]).then(() => {
+				// Reload if there was no error.
+				window.location.reload();
+			}).catch((err) => {
+				console.error('Error while registering service worker:', err);
+			});
+		} else {
+			// Display the message as usual
+			const missingMsg = 'Error\nThe following features required to run Godot projects on the Web are missing:\n';
+			displayFailureNotice(missingMsg + missing.join('\n'));
+		}
+	} else {
+		setStatusMode('progress');
+		engine.startGame({
+			'onProgress': function (current, total) {
+				if (current > 0 && total > 0) {
+					statusProgress.value = current;
+					statusProgress.max = total;
+                    phaseLabel.textContent=current>=total?phrases[2]:phrases[1]+'   '+Math.floor(100*current/total)+'%';
+				} else {
+					statusProgress.removeAttribute('value');
+					statusProgress.removeAttribute('max');
+				}
+			},
+		}).then(() => {
+			setStatusMode('hidden');
+		}, displayFailureNotice);
+	}
+}());
+		</script>
+	</body>
+</html>
+

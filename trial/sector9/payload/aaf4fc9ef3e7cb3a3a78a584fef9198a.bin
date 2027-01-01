@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>第九水閘 · SCP Frontier</title>
+<style>
+:root{color-scheme:dark;--gold:#f5ce89;--pale:#e6edda;--cool:#91e9da;--edge:#36545c}
+*{box-sizing:border-box}body{margin:0;background:#09151e;color:var(--pale);font:16px/1.56 system-ui,"PingFang TC","Microsoft JhengHei",sans-serif}
+main{max-width:1140px;margin:auto;padding:clamp(12px,2vw,26px)}
+h1,h2,p{margin:0}h1{font-size:clamp(19px,2.3vw,27px);color:var(--gold);line-height:1.24;letter-spacing:.025em}h2{font-size:17px;line-height:1.32;color:var(--gold)}
+.lead{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:0 0 14px}.lead span{padding-left:12px;border-left:1px solid #496369;color:#bdcfce;font-size:14px;max-width:75%}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(4,minmax(0,1fr))}
+article{overflow:hidden;background:linear-gradient(152deg,#19333f,#0e202a);box-shadow:inset 0 0 0 1px #31545d;border-bottom:2px solid #486268}
+figure{position:relative;height:142px;overflow:hidden;margin:1px 1px 0;isolation:isolate;background:#0a1c26}
+figure img{position:absolute;width:844px;height:390px;object-fit:cover;image-rendering:pixelated;top:-128px;left:min(-78px,calc(50% - var(--focus)));max-width:none}
+article:nth-child(n+3) figure img{inset:0;width:100%;height:100%;object-position:50% 60%}
+figure span{position:absolute;bottom:0;left:0;padding:1px 9px 2px;background:#09202cf0;border-top:1px solid #52717c;border-right:1px solid #52717c;font:600 13px/1.6 ui-monospace,monospace;color:var(--cool)}
+article div{padding:13px}article p{font-size:15px;margin-top:6px;color:#d2e1dd}
+dl{display:grid;grid-template-columns:135px 1fr;margin:16px 0 0;font-size:15px;gap:0 12px}dt,dd{margin:0;padding:10px 0;border-top:1px solid var(--edge)}dt{font-weight:650;color:var(--cool)}
+footer{padding-top:18px;color:#92aeb2;font-size:13px}a{color:var(--gold);text-underline-offset:3px}a:focus-visible{outline:2px solid var(--cool)}
+@media(max-width:985px){.grid{grid-template-columns:1fr 1fr}figure{height:134px}figure img{top:-135px}article div{padding:10px 12px}.lead{gap:6px}.lead span{max-width:100%}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.lead span{padding:0;border:0}dl{display:block}dt{padding-bottom:0}dd{padding-top:4px;border:0}}
+</style>
+</head>
+<body>
+<main id="field-book" data-version="v0.0.28 · FIELD">
+<div class="field-edition" hidden></div>
+<div class="lead"><h1></h1><span></span></div>
+<section class="grid"></section>
+<dl></dl>
+<footer>SCP Frontier · Poyueh　<a href="LICENSE.txt" target="_blank" rel="noopener">CC BY-SA 3.0</a>　<a href="GODOT-NOTICES.txt" target="_blank" rel="noopener">Godot</a>　<a href="FONT-LICENSES.txt" target="_blank" rel="noopener">Noto</a></footer>
+</main>
+<script>
+const pages={
+zh_TW:{
+lang:"zh-Hant",name:"第九水閘",heading:"第九水閘  /  野外收容",lead:"你停下來了。水面上那串腳印，怎麼還在往前走？",
+steps:[
+["刷卡通電","免費","你有 8 點補給。走到閃電標記下的讀卡機旁，下滑或按 E 通電。"],
+["配發工具箱","2 點","在工程站下滑按住或長按 E，投滿兩格。居民會自行領取。普通清障付 1 點，完工找工程員領 2 點。"],
+["循跡找源頭","免費查看","清障只開路。水裡有什麼在岸上找不到？走近異常，先看工單和路線。走開不扣點。"],
+["借用並收容","不另收費","在源頭下滑或按 E，借用時一併收容。招人、築西牆或回收各 1 點。「換防」免費，也算借用。"]],
+rows:[
+["全營共用兩件","任選兩件常駐。遇到第三件會先顯示替換對象。交付後，次晨才換掉最早啟用的那件。今晚的護運和敵人路線不變。"],
+["保留現有組合","離開源頭，到待援者或工地旁照常下單。直接招募、清障或築牆都不會換件。"],
+["殘響","斷電的號角每天還能播音一次。白天借聲招人，或留到夜裡引開一隻普通異變體。搭配倒橋時，殘響守東牆。"],
+["倒橋","新居民回營、工班跨岸都能走捷徑。兩岸裂口都開著時，每夜西岸第一隻普通異變體會改攻東牆。"],
+["拆機築西牆","西牆地基還有殘機時，在倒橋付 1 點就能拆機兼築牆。殘機用來打地基，不另領 2 點。"],
+["影牆","漂木撞到什麼才停下來？影牆讓工程員能回收更遠的機組，卻擋不住岸上的敵人。"],
+["倒橋＋影牆","兩件都生效後，白天可在倒橋付 1 點派一名外勤員去沙洲回收。他要護運過夜，次晨帶回 2 點。這趟只能派一次。"],
+["營地與補給","在清出的地基付 1 點築牆。外勤員白天回收失聯訊標，夜裡回防。靠近居民領取補給點。投滿才下單，中途停手可原地取回。"],
+["手機","左右拖曳移動，拉遠按住衝刺。靠近後下滑或點底部按鈕交付。點右下手槍射擊。取得電磁脈衝後，雙指上滑可打斷蓄勢。"],
+["電腦","A、D 或方向鍵移動。同方向連按兩次並按住衝刺。E 交付，長按連投。J 或滑鼠左鍵射擊，K 釋放電磁脈衝。"],
+["存檔","左上選單或 Esc 可暫停、查地圖及存檔。回到同一裝置、同一瀏覽器繼續。"]]},
+zh_CN:{
+lang:"zh-Hans",name:"第九水闸",heading:"第九水闸  /  野外收容",lead:"你停下来了。水面上那串脚印，怎么还在往前走？",
+steps:[
+["刷卡通电","免费","你有 8 点补给。走到闪电标记下的读卡器旁，下滑或按 E 通电。"],
+["配发工具箱","2 点","在工程站下滑按住或长按 E，投满两格。居民会自行领取。普通清障付 1 点，完工找工程员领 2 点。"],
+["循迹找源头","免费查看","清障只开路。水里有什么在岸上找不到？走近异常，先看工单和路线。走开不扣点。"],
+["借用并收容","不另收费","在源头下滑或按 E，借用时一并收容。招人、筑西墙或回收各 1 点。「换防」免费，也算借用。"]],
+rows:[
+["全营共用两件","任选两件常驻。遇到第三件会先显示替换对象。交付后，次晨才换掉最早启用的那件。今晚的护运和敌人路线不变。"],
+["保留现有组合","离开源头，到待援者或工地旁照常下单。直接招募、清障或筑墙都不会换件。"],
+["残响","断电的号角每天还能播音一次。白天借声招人，或留到夜里引开一只普通异变体。搭配倒桥时，残响守东墙。"],
+["倒桥","新居民回营、工班跨岸都能走捷径。两岸裂口都开着时，每夜西岸第一只普通异变体会改攻东墙。"],
+["拆机筑西墙","西墙地基还有残机时，在倒桥付 1 点就能拆机兼筑墙。残机用来打地基，不另领 2 点。"],
+["影墙","浮木撞到什么才停下来？影墙让工程员能回收更远的机组，却挡不住岸上的敌人。"],
+["倒桥＋影墙","两件都生效后，白天可在倒桥付 1 点派一名外勤员去沙洲回收。他要护运过夜，次晨带回 2 点。这趟只能派一次。"],
+["营地与补给","在清出的地基付 1 点筑墙。外勤员白天回收失联信标，夜里回防。靠近居民领取补给点。投满才下单，中途停手可原地取回。"],
+["手机","左右拖动移动，拉远按住冲刺。靠近后下滑或点底部按钮交付。点右下手枪射击。获得电磁脉冲后，双指上滑可打断蓄势。"],
+["电脑","A、D 或方向键移动。同方向连按两次并按住冲刺。E 交付，长按连投。J 或鼠标左键射击，K 释放电磁脉冲。"],
+["存档","左上菜单或 Esc 可暂停、查看地图及存档。回到同一设备、同一浏览器继续。"]]},
+en:{
+lang:"en",name:"Floodgate 09",heading:"Floodgate 09  /  Field Containment",lead:"You stopped walking. Why are the footprints still crossing the water?",
+steps:[
+["Scan your badge","Free","You start with 8 supply points. Stand by the reader under the lightning bolt. Swipe down or press E to restore power."],
+["Issue a toolbox","2 points","Swipe down and hold or hold E at the workshop. A resident takes the toolbox. Regular clearance costs 1. Collect 2 from the engineer."],
+["Follow the trail","Free preview","Clearing opens a path. What’s in the water but missing from the bank? Preview the job and route at the source. Walk away for free."],
+["Use and contain","No extra fee","Swipe down or press E at the source. Recruit, build the west wall or salvage for 1 point. “Relieve watch” is free. Any of these jobs contains the anomaly."]],
+rows:[
+["Two per outpost","Any two can stay active. A third shows which one it will replace. Accept the job to swap out the oldest at dawn. Tonight’s escorts and enemy routes stay in place."],
+["Keep your pair","Walk away from the source. Recruit directly at a survivor or pay at a worksite as usual. Regular jobs leave your pair intact."],
+["Echo","One broadcast a day. Recruit by day or lure one ordinary mutant at night. With Mirror span active, the Echo guards the east wall."],
+["Mirror span","Recruits heading home and crews crossing the river get a shortcut. With both breaches open, the first ordinary mutant from the west attacks the east wall each night."],
+["Rebuild west wall","Wreckage on the west wall site? Pay 1 point at the bridge to clear it and build the wall in one job. The wreck becomes the foundation, so there’s no 2-point payout."],
+["Shade","What stopped that driftwood? Engineers can salvage wrecks beyond their usual reach. The shadow won't stop enemies on land."],
+["Span + Shade","With both active, pay 1 point at the bridge by day for a one-time island salvage run. One field agent escorts the cargo overnight and returns with 2 points at dawn."],
+["Camp supplies","Build a wall on a cleared site for 1 point. Agents recover lost beacons by day and guard at night. Approach residents to collect supplies. Fill all slots to order or collect partial payments on site."],
+["Touch","Drag sideways to move. Drag farther and hold to sprint. Swipe down nearby or tap the bottom button to pay. Tap the pistol to fire. Once equipped, swipe up with two fingers to interrupt a charge with EMP."],
+["Desktop","Move with A and D or the arrow keys. Double-tap and hold a direction to sprint. Press E to pay, or hold to fill the slots. Press J or left-click to shoot. Press K for EMP."],
+["Save","Open the top-left menu or press Esc to pause, check the map or save. Resume on the same device and browser."]]}
+}
+const key=new URLSearchParams(location.search).get("lang")||"zh_TW"
+const p=Object.hasOwn(pages,key)?pages[key]:pages.en
+document.documentElement.lang=p.lang
+document.title="SCP Frontier · "+p.name
+document.querySelector(".field-edition").textContent=p.name
+document.querySelector("h1").textContent=p.heading
+document.querySelector(".lead span").textContent=p.lead
+function item(parent,tag,text){
+ const node=document.createElement(tag)
+ if(text)node.textContent=text
+ parent.append(node)
+ return node
+}
+p.steps.forEach(([name,cost,description],i)=>{
+ const a=item(document.querySelector(".grid"),"article")
+ const figure=item(a,"figure")
+ const img=item(figure,"img")
+ img.alt=name
+ img.src=["field28-at.png","field28-tools.png","field28-near.png","field28-built.png"][i]
+ if(i<2)img.style.setProperty("--focus",[251,274][i]+"px")
+ item(figure,"span","0"+(i+1)+"  /  "+cost)
+ const box=item(a,"div")
+ item(box,"h2",name)
+ item(box,"p",description)
+})
+for(const [name,content] of p.rows){const dl=document.querySelector("dl");item(dl,"dt",name);item(dl,"dd",content)}
+document.addEventListener("ck-guide-enter",()=>scrollTo(0,0))
+</script>
+</body>
+</html>
